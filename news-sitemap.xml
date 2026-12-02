@@ -1,6 +1,270 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://mhtrendscoop.github.io/news/unga-backs-end-israel-unlawful-presence-palestine-151-8/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T14:00:00+05:00</news:publication_date>
+      <news:title>UN Assembly Votes 151–8 to End Israel&#x27;s &#x27;Unlawful Presence&#x27; in Palestine</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/unga-backs-end-israel-unlawful-presence-palestine-151-8/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T14:00:00+05:00</news:publication_date>
+      <news:title>اقوام متحدہ کی جنرل اسمبلی نے 151 ووٹوں سے فلسطین میں اسرائیل کی &#x27;غیر قانونی موجودگی&#x27; ختم کرنے کا مطالبہ کر دیا</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/unga-backs-end-israel-unlawful-presence-palestine-151-8/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T14:00:00+05:00</news:publication_date>
+      <news:title>संयुक्त राष्ट्र महासभा ने 151–8 के मत से फ़िलिस्तीन में इसराइल की &#x27;गैरक़ानूनी उपस्थिति&#x27; समाप्त करने का आह्वान किया</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/unga-backs-end-israel-unlawful-presence-palestine-151-8/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T14:00:00+05:00</news:publication_date>
+      <news:title>الجمعية العامة للأمم المتحدة تصوّت 151 مقابل 8 لإنهاء الوجود الإسرائيلي &quot;غير القانوني&quot; في فلسطين</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/china-extends-visa-free-entry-49-countries-2028/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T13:15:00+05:00</news:publication_date>
+      <news:title>China extends visa-free entry for 49 countries until the end of 2028</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/china-extends-visa-free-entry-49-countries-2028/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T13:15:00+05:00</news:publication_date>
+      <news:title>چین نے 49 ممالک کے لیے ویزا فری داخلہ 2028 کے آخر تک بڑھا دیا</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/china-extends-visa-free-entry-49-countries-2028/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T13:15:00+05:00</news:publication_date>
+      <news:title>चीन ने 49 देशों के लिए वीज़ा-मुक्त प्रवेश 2028 के अंत तक बढ़ाया</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/china-extends-visa-free-entry-49-countries-2028/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T13:15:00+05:00</news:publication_date>
+      <news:title>الصين تمدد الدخول دون تأشيرة لمواطني 49 دولة حتى نهاية 2028</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/us-army-inquiry-iranian-drone-killed-six-soldiers-kuwait-evaded-defences/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:45:00+05:00</news:publication_date>
+      <news:title>US Army inquiry finds Iranian drone that killed six soldiers in Kuwait evaded defences</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/us-army-inquiry-iranian-drone-killed-six-soldiers-kuwait-evaded-defences/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:45:00+05:00</news:publication_date>
+      <news:title>امریکی فوج کی تحقیقات: کویت میں چھ فوجیوں کو ہلاک کرنے والا ایرانی ڈرون دفاعی نظام سے بچ نکلا</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/us-army-inquiry-iranian-drone-killed-six-soldiers-kuwait-evaded-defences/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:45:00+05:00</news:publication_date>
+      <news:title>अमेरिकी सेना की जांच: कुवैत में छह सैनिकों को मारने वाला ईरानी ड्रोन रक्षा प्रणाली से बच निकला</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/us-army-inquiry-iranian-drone-killed-six-soldiers-kuwait-evaded-defences/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:45:00+05:00</news:publication_date>
+      <news:title>تحقيق للجيش الأمريكي: طائرة مسيرة إيرانية قتلت ستة جنود في الكويت أفلتت من الدفاعات</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/saudi-arabia-qatar-sign-defence-cooperation-agreement-riyadh/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:15:00+05:00</news:publication_date>
+      <news:title>Saudi Arabia and Qatar Sign Defence Cooperation Agreement Amid Rising Gulf Tensions</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/saudi-arabia-qatar-sign-defence-cooperation-agreement-riyadh/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:15:00+05:00</news:publication_date>
+      <news:title>خلیجی کشیدگی کے دوران سعودی عرب اور قطر کے درمیان دفاعی تعاون کا معاہدہ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/saudi-arabia-qatar-sign-defence-cooperation-agreement-riyadh/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:15:00+05:00</news:publication_date>
+      <news:title>खाड़ी में बढ़ते तनाव के बीच सऊदी अरब और कतर ने रक्षा सहयोग समझौते पर हस्ताक्षर किए</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/saudi-arabia-qatar-sign-defence-cooperation-agreement-riyadh/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:15:00+05:00</news:publication_date>
+      <news:title>السعودية وقطر توقعان اتفاقية تعاون دفاعي وسط تصاعد التوترات في الخليج</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/cambodia-vows-help-citizens-forced-fight-ukraine/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:15:00+05:00</news:publication_date>
+      <news:title>Cambodia Vows to Rescue Citizens Tricked Into Fighting in Ukraine War</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/cambodia-vows-help-citizens-forced-fight-ukraine/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:15:00+05:00</news:publication_date>
+      <news:title>کمبوڈیا نے یوکرین جنگ میں لڑنے پر مجبور کیے گئے شہریوں کو بچانے کا عزم کیا</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/cambodia-vows-help-citizens-forced-fight-ukraine/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:15:00+05:00</news:publication_date>
+      <news:title>कंबोडिया ने यूक्रेन युद्ध में लड़ने को मजबूर किए गए नागरिकों को बचाने का संकल्प लिया</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/cambodia-vows-help-citizens-forced-fight-ukraine/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:15:00+05:00</news:publication_date>
+      <news:title>كمبوديا تتعهد بإنقاذ مواطنيها الذين تم خداعهم للقتال في حرب أوكرانيا</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/malaysia-air-force-officers-drug-smuggling-syndicate-22-arrested/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T11:13:00+05:00</news:publication_date>
+      <news:title>Malaysian air force officers among 22 arrested in drug-smuggling syndicate using military planes</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/malaysia-air-force-officers-drug-smuggling-syndicate-22-arrested/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T11:13:00+05:00</news:publication_date>
+      <news:title>ملیشیا میں فوجی طیاروں سے منشیات کی اسمگلنگ، فضائیہ کے افسران سمیت 22 افراد گرفتار</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/malaysia-air-force-officers-drug-smuggling-syndicate-22-arrested/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T11:13:00+05:00</news:publication_date>
+      <news:title>मलेशिया में सैन्य विमानों से नशीली दवाओं की तस्करी, वायुसेना अधिकारियों समेत 22 गिरफ्तार</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/malaysia-air-force-officers-drug-smuggling-syndicate-22-arrested/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T11:13:00+05:00</news:publication_date>
+      <news:title>اعتقال 22 شخصاً بينهم ضباط في القوات الجوية الماليزية بتهمة تهريب المخدرات بطائرات عسكرية</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mhtrendscoop.github.io/news/gunmen-kill-six-anti-narcotics-force-personnel-balochistan-washuk/</loc>
     <news:news>
       <news:publication>
@@ -1680,7 +1944,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-01T20:35:00+05:00</news:publication_date>
-      <news:title>More than 100 dead as migrant boat capsizes off Mauritania, sources say</news:title>
+      <news:title>At least 224 dead as migrant boat capsizes off Mauritania, official tells BBC</news:title>
     </news:news>
   </url>
   <url>
@@ -1691,7 +1955,7 @@
         <news:language>ur</news:language>
       </news:publication>
       <news:publication_date>2026-12-01T20:35:00+05:00</news:publication_date>
-      <news:title>موریطانیہ کے قریب تارکین وطن کی کشتی ڈوبنے سے 100 سے زائد افراد ہلاک، ذرائع</news:title>
+      <news:title>موریطانیہ کے قریب تارکین وطن کی کشتی الٹنے سے کم از کم 224 افراد ہلاک، اہلکار نے بی بی سی کو بتایا</news:title>
     </news:news>
   </url>
   <url>
@@ -1702,7 +1966,7 @@
         <news:language>hi</news:language>
       </news:publication>
       <news:publication_date>2026-12-01T20:35:00+05:00</news:publication_date>
-      <news:title>मॉरिटानिया के पास प्रवासी नाव डूबने से 100 से अधिक की मौत, सूत्रों का दावा</news:title>
+      <news:title>मॉरिटानिया के पास प्रवासी नाव पलटने से कम से कम 224 की मौत, अधिकारी ने बीबीसी को बताया</news:title>
     </news:news>
   </url>
   <url>
@@ -1713,7 +1977,7 @@
         <news:language>ar</news:language>
       </news:publication>
       <news:publication_date>2026-12-01T20:35:00+05:00</news:publication_date>
-      <news:title>أكثر من 100 قتيل في غرق قارب مهاجرين قبالة موريتانيا، بحسب مصادر</news:title>
+      <news:title>مقتل 224 شخصا على الأقل بعد انقلاب قارب مهاجرين قبالة موريتانيا، وفق مسؤول للـ بي بي سي</news:title>
     </news:news>
   </url>
   <url>
@@ -2208,7 +2472,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-01T16:10:00+05:00</news:publication_date>
-      <news:title>Russia strikes Kyiv and cities across Ukraine, closing bridges and cutting power in nine regions</news:title>
+      <news:title>Russian daytime barrage kills six across Ukraine and damages British ambassador&#x27;s Kyiv residence</news:title>
     </news:news>
   </url>
   <url>
@@ -2219,7 +2483,7 @@
         <news:language>ur</news:language>
       </news:publication>
       <news:publication_date>2026-12-01T16:10:00+05:00</news:publication_date>
-      <news:title>روس کے کیف اور یوکرین کے دیگر شہروں پر حملے، پل بند، نو علاقوں میں بجلی معطل</news:title>
+      <news:title>روس کے دن کے وقت حملے میں یوکرین بھر میں چھ افراد ہلاک، کیف میں برطانوی سفیر کی رہائش گاہ کو نقصان</news:title>
     </news:news>
   </url>
   <url>
@@ -2230,7 +2494,7 @@
         <news:language>hi</news:language>
       </news:publication>
       <news:publication_date>2026-12-01T16:10:00+05:00</news:publication_date>
-      <news:title>रूस के कीव और यूक्रेन के अन्य शहरों पर हमले, पुल बंद, नौ क्षेत्रों में बिजली गुल</news:title>
+      <news:title>रूस के दिन के हमले में यूक्रेन भर में छह मरे, कीव में ब्रिटिश राजदूत के निवास को नुकसान</news:title>
     </news:news>
   </url>
   <url>
@@ -2241,7 +2505,7 @@
         <news:language>ar</news:language>
       </news:publication>
       <news:publication_date>2026-12-01T16:10:00+05:00</news:publication_date>
-      <news:title>روسيا تضرب كييف ومدناً أوكرانية أخرى وتغلق الجسور وتقطع الكهرباء عن تسع مناطق</news:title>
+      <news:title>وابل روسي نهاري يقتل ستة في أنحاء أوكرانيا ويلحق أضرارا بمقر إقامة السفير البريطاني في كييف</news:title>
     </news:news>
   </url>
   <url>
@@ -2824,7 +3088,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-01T12:05:00+05:00</news:publication_date>
-      <news:title>Los Angeles Braces for Life-Threatening Storm After 5.0 Earthquake</news:title>
+      <news:title>One Presumed Dead as &#x27;Once-in-a-Decade&#x27; Storm Floods Southern California</news:title>
     </news:news>
   </url>
   <url>
@@ -2835,7 +3099,7 @@
         <news:language>ur</news:language>
       </news:publication>
       <news:publication_date>2026-12-01T12:05:00+05:00</news:publication_date>
-      <news:title>لاس اینجلس میں 5.0 شدت کے زلزلے کے بعد جان لیوا طوفان کا خطرہ</news:title>
+      <news:title>جنوبی کیلیفورنیا میں &#x27;دہائی میں ایک بار&#x27; آنے والے طوفان سے ایک شخص ہلاک ہونے کا خدشہ</news:title>
     </news:news>
   </url>
   <url>
@@ -2846,7 +3110,7 @@
         <news:language>hi</news:language>
       </news:publication>
       <news:publication_date>2026-12-01T12:05:00+05:00</news:publication_date>
-      <news:title>5.0 तीव्रता के भूकंप के बाद लॉस एंजिल्स में जानलेवा तूफ़ान का ख़तरा</news:title>
+      <news:title>दक्षिणी कैलिफ़ोर्निया में &#x27;दशक में एक बार&#x27; आने वाले तूफ़ान से एक व्यक्ति के मारे जाने की आशंका</news:title>
     </news:news>
   </url>
   <url>
@@ -2857,7 +3121,7 @@
         <news:language>ar</news:language>
       </news:publication>
       <news:publication_date>2026-12-01T12:05:00+05:00</news:publication_date>
-      <news:title>لوس أنجلوس تستعد لعاصفة تهدد الحياة بعد زلزال بقوة 5.0 درجات</news:title>
+      <news:title>شخص يُفترض أنه توفي مع فيضان عاصفة &quot;تحدث مرة كل عقد&quot; في جنوب كاليفورنيا</news:title>
     </news:news>
   </url>
   <url>
@@ -6070,534 +6334,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T15:10:00+05:00</news:publication_date>
       <news:title>أكثر من 257 ألف نازح في ولاية النيل الأزرق بالسودان، بحسب وكالة الهجرة</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/myanmar-school-bus-plunges-ravine-24-killed-mandalay/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T13:45:00+05:00</news:publication_date>
-      <news:title>School Bus Plunges Into Ravine in Myanmar, Killing 24 Students and Staff</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/myanmar-school-bus-plunges-ravine-24-killed-mandalay/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T13:45:00+05:00</news:publication_date>
-      <news:title>میانمار میں اسکول بس کھائی میں جا گری، 24 طلبہ و عملہ ہلاک</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/myanmar-school-bus-plunges-ravine-24-killed-mandalay/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T13:45:00+05:00</news:publication_date>
-      <news:title>म्यांमार में स्कूल बस खाई में गिरी, 24 छात्र और स्टाफ की मौत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/myanmar-school-bus-plunges-ravine-24-killed-mandalay/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T13:45:00+05:00</news:publication_date>
-      <news:title>حافلة مدرسية تسقط في وادٍ في ميانمار وتقتل 24 طالبًا وموظفًا</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/uk-victims-drugged-raped-husbands-strangers-epidemic/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T13:00:00+05:00</news:publication_date>
-      <news:title>UK Victims Demand Urgent Reform as Husbands Drug and Rape Wives in Online &#x27;Epidemic&#x27;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/uk-victims-drugged-raped-husbands-strangers-epidemic/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T13:00:00+05:00</news:publication_date>
-      <news:title>برطانیہ: شوہر نشہ دے کر بیویوں سے زیادتی کرتے رہے، متاثرہ خواتین کا فوری اصلاحات کا مطالبہ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/uk-victims-drugged-raped-husbands-strangers-epidemic/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T13:00:00+05:00</news:publication_date>
-      <news:title>ब्रिटेन: पति नशा देकर पत्नियों से करते रहे दुष्कर्म, पीड़ित महिलाओं ने तत्काल सुधार की मांग की</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/uk-victims-drugged-raped-husbands-strangers-epidemic/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T13:00:00+05:00</news:publication_date>
-      <news:title>ضحايا في بريطانيا يطالبن بإصلاحات عاجلة بعد تعرضهن للتخدير والاعتداء على أيدي أزواجهن في &quot;وباء&quot; متصاعد</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/china-telecom-xing4-ai-model-huawei-ascend-chips/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T12:45:00+05:00</news:publication_date>
-      <news:title>China Telecom Trains 285-Billion-Parameter AI Model Entirely on Huawei Chips</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/china-telecom-xing4-ai-model-huawei-ascend-chips/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T12:45:00+05:00</news:publication_date>
-      <news:title>چائنا ٹیلی کام نے 285 ارب پیرامیٹرز کا اے آئی ماڈل مکمل طور پر ہواوے چپس پر تربیت دے دیا</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/china-telecom-xing4-ai-model-huawei-ascend-chips/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T12:45:00+05:00</news:publication_date>
-      <news:title>चाइना टेलीकॉम ने 285 अरब पैरामीटर वाला एआई मॉडल पूरी तरह हुआवेई चिप्स पर प्रशिक्षित किया</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/china-telecom-xing4-ai-model-huawei-ascend-chips/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T12:45:00+05:00</news:publication_date>
-      <news:title>تشاينا تيليكوم تدرّب نموذج ذكاء اصطناعي من 285 مليار معلمة بالكامل على رقائق هواوي</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/rwanda-launches-lenacapavir-hiv-prevention-injection/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T12:00:00+05:00</news:publication_date>
-      <news:title>Rwanda Launches Twice-Yearly HIV Prevention Injection Lenacapavir</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/rwanda-launches-lenacapavir-hiv-prevention-injection/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T12:00:00+05:00</news:publication_date>
-      <news:title>روانڈا نے ایچ آئی وی سے بچاؤ کا چھ ماہ میں ایک بار لگنے والا انجکشن لینا کیپاویر متعارف کرا دیا</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/rwanda-launches-lenacapavir-hiv-prevention-injection/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T12:00:00+05:00</news:publication_date>
-      <news:title>रवांडा ने एचआईवी से बचाव का छह महीने में एक बार लगने वाला इंजेक्शन लेनाकापाविर शुरू किया</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/rwanda-launches-lenacapavir-hiv-prevention-injection/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T12:00:00+05:00</news:publication_date>
-      <news:title>رواندا تطلق حقنة ليناكابافير للوقاية من فيروس نقص المناعة البشرية مرتين في السنة</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/taiwan-china-fake-facebook-accounts-influence-operation/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T12:00:00+05:00</news:publication_date>
-      <news:title>Taiwan Says Chinese Operatives Built 20,000 Fake Facebook Accounts Using Stolen Photos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/taiwan-china-fake-facebook-accounts-influence-operation/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T12:00:00+05:00</news:publication_date>
-      <news:title>تائیوان کا کہنا ہے کہ چینی ایجنٹوں نے چوری شدہ تصاویر سے 20,000 جعلی فیس بک اکاؤنٹس بنائے</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/taiwan-china-fake-facebook-accounts-influence-operation/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T12:00:00+05:00</news:publication_date>
-      <news:title>ताइवान का कहना है कि चीनी एजेंटों ने चुराई गई तस्वीरों से 20,000 फ़र्ज़ी फ़ेसबुक अकाउंट बनाए</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/taiwan-china-fake-facebook-accounts-influence-operation/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T12:00:00+05:00</news:publication_date>
-      <news:title>تايوان تقول إن عملاء صينيين أنشأوا 20 ألف حساب وهمي على فيسبوك باستخدام صور مسروقة</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/google-admits-account-ban-mistake-sms-recovery/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T12:00:00+05:00</news:publication_date>
-      <news:title>Google Admits Viral Account Ban Was a Mistake, Expands SMS Recovery</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/google-admits-account-ban-mistake-sms-recovery/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T12:00:00+05:00</news:publication_date>
-      <news:title>گوگل نے تسلیم کیا کہ وائرل اکاؤنٹ بندش غلطی تھی، ایس ایم ایس بحالی میں توسیع کرے گا</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/google-admits-account-ban-mistake-sms-recovery/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T12:00:00+05:00</news:publication_date>
-      <news:title>गूगल ने माना वायरल अकाउंट बैन ग़लती थी, SMS रिकवरी का विस्तार करेगा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/google-admits-account-ban-mistake-sms-recovery/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T12:00:00+05:00</news:publication_date>
-      <news:title>غوغل تعترف بأن حظر الحساب الذي انتشر على نطاق واسع كان خطأً وتوسّع الاسترداد عبر الرسائل النصية</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/us-destroys-irgc-sea-drone-hormuz-mine-laying/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T11:30:00+05:00</news:publication_date>
-      <news:title>US Destroys Iranian Sea Drone in Strait of Hormuz as Mine-Laying Attempt Is Foiled</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/us-destroys-irgc-sea-drone-hormuz-mine-laying/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T11:30:00+05:00</news:publication_date>
-      <news:title>امریکا نے آبنائے ہرمز میں ایرانی سمندری ڈرون تباہ کر دیا، بارودی سرنگیں بچھانے کی کوشش ناکام</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/us-destroys-irgc-sea-drone-hormuz-mine-laying/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T11:30:00+05:00</news:publication_date>
-      <news:title>अमेरिका ने होर्मुज़ जलडमरूमध्य में ईरानी समुद्री ड्रोन को नष्ट किया, बारूदी सुरंग बिछाने का प्रयास विफल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/us-destroys-irgc-sea-drone-hormuz-mine-laying/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T11:30:00+05:00</news:publication_date>
-      <news:title>الولايات المتحدة تدمر مسيّرة بحرية إيرانية في مضيق هرمز وتحبط محاولة لزرع ألغام بحرية</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/fernando-muslera-retires-40-copa-libertadores-final/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T11:30:00+05:00</news:publication_date>
-      <news:title>Uruguay Legend Fernando Muslera Retires at 40 After Copa Libertadores Final Farewell</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/fernando-muslera-retires-40-copa-libertadores-final/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T11:30:00+05:00</news:publication_date>
-      <news:title>یوروگوئے کے عظیم گول کیپر فرنینڈو مسلیرا نے 40 سال کی عمر میں فٹبال کو خیرباد کہہ دیا</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/fernando-muslera-retires-40-copa-libertadores-final/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T11:30:00+05:00</news:publication_date>
-      <news:title>उरुग्वे के महान गोलकीपर फ़र्नांडो मुसलेरा ने 40 साल की उम्र में फ़ुटबॉल को अलविदा कहा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/fernando-muslera-retires-40-copa-libertadores-final/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T11:30:00+05:00</news:publication_date>
-      <news:title>أسطورة أوروغواي فرناندو موسليرا يعتزل كرة القدم عن 40 عاماً بعد نهائي كوبا ليبرتادوريس</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/ubtech-walker-s3-industrial-humanoid-30-second-battery-swap/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T11:30:00+05:00</news:publication_date>
-      <news:title>China&#x27;s UBTECH Launches Walker S3 Industrial Humanoid With 30-Second Battery Swap</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/ubtech-walker-s3-industrial-humanoid-30-second-battery-swap/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T11:30:00+05:00</news:publication_date>
-      <news:title>چین کی یو بی ٹیک نے واکر ایس 3 صنعتی ہیومنائڈ روبوٹ پیش کر دیا، 30 سیکنڈ میں بیٹری تبدیل</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/ubtech-walker-s3-industrial-humanoid-30-second-battery-swap/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T11:30:00+05:00</news:publication_date>
-      <news:title>चीन की यूबीटेक ने वॉकर S3 औद्योगिक ह्यूमनॉइड रोबोट पेश किया, 30 सेकंड में बैटरी बदलेगी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/ubtech-walker-s3-industrial-humanoid-30-second-battery-swap/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T11:30:00+05:00</news:publication_date>
-      <news:title>شركة UBTECH الصينية تطلق الروبوت البشري الصناعي Walker S3 ببطارية تُستبدل في 30 ثانية</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/rba-warns-ai-raises-financial-system-risks/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T11:00:00+05:00</news:publication_date>
-      <news:title>Australia&#x27;s Central Bank Warns AI Is Raising Financial System Risks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/rba-warns-ai-raises-financial-system-risks/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T11:00:00+05:00</news:publication_date>
-      <news:title>آسٹریلیا کے مرکزی بینک نے خبردار کیا — اے آئی مالیاتی نظام کے خطرات بڑھا رہی ہے</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/rba-warns-ai-raises-financial-system-risks/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T11:00:00+05:00</news:publication_date>
-      <news:title>ऑस्ट्रेलिया के केंद्रीय बैंक ने चेतावनी दी — AI वित्तीय प्रणाली के जोखिम बढ़ा रही है</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/rba-warns-ai-raises-financial-system-risks/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T11:00:00+05:00</news:publication_date>
-      <news:title>البنك المركزي الأسترالي يحذر: الذكاء الاصطناعي يرفع مخاطر النظام المالي</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/filipinos-tricked-russian-military-training-ukraine-war/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T11:00:00+05:00</news:publication_date>
-      <news:title>Filipinos Say They Were Tricked into Russian Military Training for Ukraine War</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/filipinos-tricked-russian-military-training-ukraine-war/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T11:00:00+05:00</news:publication_date>
-      <news:title>فلپائنیوں کا کہنا ہے انہیں دھوکے سے روس کی فوجی تربیت میں ڈال دیا گیا</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/filipinos-tricked-russian-military-training-ukraine-war/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T11:00:00+05:00</news:publication_date>
-      <news:title>फिलिपिनो का कहना है कि उन्हें धोखे से रूसी सैन्य प्रशिक्षण में डाल दिया गया</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/filipinos-tricked-russian-military-training-ukraine-war/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T11:00:00+05:00</news:publication_date>
-      <news:title>فلبينيون يقولون إنهم خُدعوا للانضمام إلى التدريب العسكري الروسي لحرب أوكرانيا</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/amazon-to-sell-trainium-ai-chips-external-customers/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T11:00:00+05:00</news:publication_date>
-      <news:title>Amazon to Sell Its Trainium AI Chips to Outside Customers, Report Says</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/amazon-to-sell-trainium-ai-chips-external-customers/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T11:00:00+05:00</news:publication_date>
-      <news:title>رپورٹ: ایمازون اپنے ٹرینیم اے آئی چپس باہر کے صارفین کو بیچے گا</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/amazon-to-sell-trainium-ai-chips-external-customers/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T11:00:00+05:00</news:publication_date>
-      <news:title>रिपोर्ट: Amazon अपने Trainium AI चिप्स बाहरी ग्राहकों को बेचेगा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/amazon-to-sell-trainium-ai-chips-external-customers/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T11:00:00+05:00</news:publication_date>
-      <news:title>تقرير: أمازون ستبيع رقائق تراينيوم للذكاء الاصطناعي لعملاء خارجيين</news:title>
     </news:news>
   </url>
 </urlset>
