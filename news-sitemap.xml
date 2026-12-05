@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://mhtrendscoop.github.io/news/gambia-votes-barrow-seeks-third-term-marble-ballot-election/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T20:05:00+05:00</news:publication_date>
+      <news:title>Gambians Vote With Marbles as Barrow Seeks a Third Term</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/gambia-votes-barrow-seeks-third-term-marble-ballot-election/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T20:05:00+05:00</news:publication_date>
+      <news:title>گیمبیا میں کانچ کی گولیوں سے ووٹنگ، صدر بارو تیسری مدت کے لیے میدان میں</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/gambia-votes-barrow-seeks-third-term-marble-ballot-election/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T20:05:00+05:00</news:publication_date>
+      <news:title>गैम्बिया में कंचों से वोटिंग, बारो तीसरे कार्यकाल की दौड़ में</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/gambia-votes-barrow-seeks-third-term-marble-ballot-election/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T20:05:00+05:00</news:publication_date>
+      <news:title>غامبيا تصوّت بالكرات الزجاجية وبورو يسعى لولاية ثالثة</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mhtrendscoop.github.io/news/us-labor-department-launches-nationwide-h-1b-perm-audit/</loc>
     <news:news>
       <news:publication>
@@ -6136,50 +6180,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T20:40:00+05:00</news:publication_date>
       <news:title>مركبة يوروبا كليبر التابعة لناسا تمرّ قرب الأرض في طريقها إلى المشتري</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/fbi-links-vikash-yadav-to-raw-pannun-assassination-plot/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T19:30:00+05:00</news:publication_date>
-      <news:title>FBI says Pannun plot accused Vikash Yadav worked for India&#x27;s Cabinet Secretariat as accomplice jailed for 19 years</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/fbi-links-vikash-yadav-to-raw-pannun-assassination-plot/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T19:30:00+05:00</news:publication_date>
-      <news:title>ایف بی آئی: پنوں کے قتل کی سازش کے ملزم وکاش یادو بھارت کی کابینہ سیکریٹریٹ میں ملازم تھے، ساتھی کو 19 سال کی سزا</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/fbi-links-vikash-yadav-to-raw-pannun-assassination-plot/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T19:30:00+05:00</news:publication_date>
-      <news:title>एफबीआई: पन्नून हत्या साजिश के आरोपी विकास यादव भारत के कैबिनेट सचिवालय में कार्यरत थे, साथी को 19 साल की सजा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/fbi-links-vikash-yadav-to-raw-pannun-assassination-plot/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T19:30:00+05:00</news:publication_date>
-      <news:title>مكتب التحقيقات الفيدرالي: فيكاش ياداف المتهم في مؤامرة اغتيال بانون كان موظفاً في أمانة مجلس الوزراء الهندي، وسجن شريكه 19 عاماً</news:title>
     </news:news>
   </url>
 </urlset>
