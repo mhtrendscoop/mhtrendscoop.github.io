@@ -1,6 +1,402 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://mhtrendscoop.github.io/news/sri-lanka-arrests-120-cyber-scam-centre-raid-colombo/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T15:05:00+05:00</news:publication_date>
+      <news:title>Sri Lanka arrests 120 foreigners in raid on suspected cyber scam centre in Colombo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/sri-lanka-arrests-120-cyber-scam-centre-raid-colombo/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T15:05:00+05:00</news:publication_date>
+      <news:title>سری لنکا میں سائبر اسکیم سینٹر پر چھاپہ، 120 غیر ملکی گرفتار</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/sri-lanka-arrests-120-cyber-scam-centre-raid-colombo/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T15:05:00+05:00</news:publication_date>
+      <news:title>श्रीलंका में साइबर स्कैम सेंटर पर छापा, 120 विदेशी गिरफ्तार</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/sri-lanka-arrests-120-cyber-scam-centre-raid-colombo/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T15:05:00+05:00</news:publication_date>
+      <news:title>سريلانكا تعتقل 120 أجنبياً في مداهمة لمركز احتيال إلكتروني في كولومبو</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/cia-chief-ratcliffe-iran-lose-all-oil-revenue-year-end-blockade/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T14:00:00+05:00</news:publication_date>
+      <news:title>CIA chief says Iran will lose all oil revenue by year&#x27;s end as US blockade tightens</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/cia-chief-ratcliffe-iran-lose-all-oil-revenue-year-end-blockade/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T14:00:00+05:00</news:publication_date>
+      <news:title>سی آئی اے سربراہ: امریکی ناکہ بندی سے ایران کی تیل کی آمدنی سال کے آخر تک ختم ہو جائے گی</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/cia-chief-ratcliffe-iran-lose-all-oil-revenue-year-end-blockade/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T14:00:00+05:00</news:publication_date>
+      <news:title>सीआईए प्रमुख: अमेरिकी नाकाबंदी से ईरान की तेल आय साल के अंत तक खत्म हो जाएगी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/cia-chief-ratcliffe-iran-lose-all-oil-revenue-year-end-blockade/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T14:00:00+05:00</news:publication_date>
+      <news:title>مدير وكالة المخابرات المركزية: إيران ستفقد كل عائدات النفط بنهاية العام بسبب الحصار الأمريكي</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/meta-removed-1-5-million-australian-teen-accounts-social-media-ban/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T13:30:00+05:00</news:publication_date>
+      <news:title>Meta removed 1.5 million Australian teen accounts under world-first under-16 social media ban</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/meta-removed-1-5-million-australian-teen-accounts-social-media-ban/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T13:30:00+05:00</news:publication_date>
+      <news:title>میٹا نے آسٹریلیا میں 16 سال سے کم عمر کے بچوں کے 15 لاکھ سوشل میڈیا اکاؤنٹس بند کر دیے</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/meta-removed-1-5-million-australian-teen-accounts-social-media-ban/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T13:30:00+05:00</news:publication_date>
+      <news:title>मेटा ने ऑस्ट्रेलिया में 16 साल से कम उम्र के 15 लाख किशोर खाते बंद किए</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/meta-removed-1-5-million-australian-teen-accounts-social-media-ban/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T13:30:00+05:00</news:publication_date>
+      <news:title>ميتا تحذف 1.5 مليون حساب لمراهقين أستراليين بموجب حظر وسائل التواصل الاجتماعي لمن هم دون 16 عاماً</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/three-migrants-die-english-channel-crossings-two-days/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T13:30:00+05:00</news:publication_date>
+      <news:title>Three migrants, including an 11-year-old girl, die in English Channel crossings in two days</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/three-migrants-die-english-channel-crossings-two-days/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T13:30:00+05:00</news:publication_date>
+      <news:title>انگلش چینل عبور کرنے کی کوشش میں دو دن میں تین تارکین وطن ہلاک، جن میں 11 سالہ لڑکی بھی شامل</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/three-migrants-die-english-channel-crossings-two-days/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T13:30:00+05:00</news:publication_date>
+      <news:title>इंग्लिश चैनल पार करने की कोशिश में दो दिन में तीन प्रवासी मारे गए, जिनमें 11 साल की लड़की भी शामिल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/three-migrants-die-english-channel-crossings-two-days/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T13:30:00+05:00</news:publication_date>
+      <news:title>مقتل ثلاثة مهاجرين بينهم طفلة في الحادية عشرة أثناء محاولة عبور القناة الإنجليزية خلال يومين</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/israel-strike-hamas-military-chief-nafez-sabih-gaza/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T13:00:00+05:00</news:publication_date>
+      <news:title>Israel says it killed Hamas military chief Nafez Sabih in Gaza strike, hitting group&#x27;s top command</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/israel-strike-hamas-military-chief-nafez-sabih-gaza/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T13:00:00+05:00</news:publication_date>
+      <news:title>اسرائیل کا کہنا ہے کہ اس نے غزہ حملے میں حماس کے عسکری سربراہ نافذ صبیح کو ہلاک کر دیا</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/israel-strike-hamas-military-chief-nafez-sabih-gaza/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T13:00:00+05:00</news:publication_date>
+      <news:title>इज़रायल का दावा: ग़ज़ा हमले में हमास के सैन्य प्रमुख नाफ़ेज़ सबीह मारे गए</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/israel-strike-hamas-military-chief-nafez-sabih-gaza/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T13:00:00+05:00</news:publication_date>
+      <news:title>إسرائيل تقول إنها قتلت القائد العسكري لحماس نافذ صبيح في غارة على غزة</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/us-expands-military-presence-greenland-arctic-deal/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T13:00:00+05:00</news:publication_date>
+      <news:title>US expands military presence in Greenland under Arctic deal with Denmark</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/us-expands-military-presence-greenland-arctic-deal/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T13:00:00+05:00</news:publication_date>
+      <news:title>امریکہ گرین لینڈ میں اپنی فوجی موجودگی بڑھا رہا ہے، آرکٹک معاہدے کے تحت</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/us-expands-military-presence-greenland-arctic-deal/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T13:00:00+05:00</news:publication_date>
+      <news:title>अमेरिका आर्कटिक समझौते के तहत ग्रीनलैंड में सैन्य उपस्थिति बढ़ा रहा है</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/us-expands-military-presence-greenland-arctic-deal/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T13:00:00+05:00</news:publication_date>
+      <news:title>الولايات المتحدة توسّع وجودها العسكري في غرينلاند بموجب اتفاق أمني قطبي</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/china-fires-water-cannon-philippine-vessel-south-china-sea/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T12:30:00+05:00</news:publication_date>
+      <news:title>China fires water cannon at Philippine coast guard ship in South China Sea; US condemns move</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/china-fires-water-cannon-philippine-vessel-south-china-sea/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T12:30:00+05:00</news:publication_date>
+      <news:title>چین نے جنوبی بحیرہ چین میں فلپائن کے کوسٹ گارڈ جہاز پر واٹر کینن چلا دی؛ امریکہ نے مذمت کی</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/china-fires-water-cannon-philippine-vessel-south-china-sea/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T12:30:00+05:00</news:publication_date>
+      <news:title>चीन ने दक्षिण चीन सागर में फिलीपीन तटरक्षक जहाज पर वॉटर कैनन चलाई; अमेरिका ने निंदा की</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/china-fires-water-cannon-philippine-vessel-south-china-sea/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T12:30:00+05:00</news:publication_date>
+      <news:title>الصين تطلق مدافع المياه على سفينة خفر سواحل فلبينية في بحر الصين الجنوبي؛ والولايات المتحدة تدين الخطوة</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/canada-beats-jamaica-3-1-concacaf-w-championship-title/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:30:00+05:00</news:publication_date>
+      <news:title>Canada beats Jamaica 3-1 to win CONCACAF W Championship after 16 years</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/canada-beats-jamaica-3-1-concacaf-w-championship-title/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:30:00+05:00</news:publication_date>
+      <news:title>کینیڈا نے جمیکا کو 3-1 سے ہرا کر 16 سال بعد کونکاکاف ویمنز چیمپئن شپ جیت لی</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/canada-beats-jamaica-3-1-concacaf-w-championship-title/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:30:00+05:00</news:publication_date>
+      <news:title>कनाडा ने जमैका को 3-1 से हराकर 16 साल बाद कॉनकाकैफ महिला चैंपियनशिप जीती</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/canada-beats-jamaica-3-1-concacaf-w-championship-title/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:30:00+05:00</news:publication_date>
+      <news:title>كندا تفوز على جامايكا 3-1 وتتوج بلقب بطولة الكونكاكاف للسيدات بعد 16 عاماً</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/escaped-man-eater-tiger-traced-vandalur-zoo-chennai/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:30:00+05:00</news:publication_date>
+      <news:title>Escaped man-eater tiger traced inside Vandalur zoo campus in Chennai</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/escaped-man-eater-tiger-traced-vandalur-zoo-chennai/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:30:00+05:00</news:publication_date>
+      <news:title>چنئی کے چڑیا گھر سے فرار ہونے والا آدم خور شیر کیمپس کے اندر مل گیا</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/escaped-man-eater-tiger-traced-vandalur-zoo-chennai/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:30:00+05:00</news:publication_date>
+      <news:title>चेन्नई के चिड़ियाघर से भागा आदमखोर बाघ परिसर के अंदर मिला</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/escaped-man-eater-tiger-traced-vandalur-zoo-chennai/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:30:00+05:00</news:publication_date>
+      <news:title>العثور على نمر آكل للبشر هرب من حديقة حيوان في تشيناي داخل الحرم</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mhtrendscoop.github.io/news/lula-undergoes-surgery-cancerous-skin-lesion-removed/</loc>
     <news:news>
       <news:publication>
@@ -3858,7 +4254,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-04T23:55:00+05:00</news:publication_date>
-      <news:title>Odisha hooch tragedy toll rises to 37 as Crime Branch probe widens</news:title>
+      <news:title>Odisha hooch tragedy toll rises to 41, police say</news:title>
     </news:news>
   </url>
   <url>
@@ -3869,7 +4265,7 @@
         <news:language>ur</news:language>
       </news:publication>
       <news:publication_date>2026-12-04T23:55:00+05:00</news:publication_date>
-      <news:title>اوڈیشہ میں زہریلی شراب کا سانحہ: ہلاکتیں 37 ہو گئیں، کرائم برانچ کی تحقیقات جاری</news:title>
+      <news:title>اوڈیشہ میں زہریلی شراب کا سانحہ: ہلاکتیں 41 ہو گئیں، کرائم برانچ کی تحقیقات جاری</news:title>
     </news:news>
   </url>
   <url>
@@ -3880,7 +4276,7 @@
         <news:language>hi</news:language>
       </news:publication>
       <news:publication_date>2026-12-04T23:55:00+05:00</news:publication_date>
-      <news:title>ओडिशा में जहरीली शराब त्रासदी: मरने वालों की संख्या 37 हुई, क्राइम ब्रांच की जांच जारी</news:title>
+      <news:title>ओडिशा में जहरीली शराब त्रासदी: मरने वालों की संख्या 41 हुई, क्राइम ब्रांच की जांच जारी</news:title>
     </news:news>
   </url>
   <url>
@@ -3891,7 +4287,7 @@
         <news:language>ar</news:language>
       </news:publication>
       <news:publication_date>2026-12-04T23:55:00+05:00</news:publication_date>
-      <news:title>مأساة الخمور المغشوشة في أوديشا: الحصيلة ترتفع إلى 37 والتحقيق يتسع</news:title>
+      <news:title>مأساة الخمور المغشوشة في أوديشا: الحصيلة ترتفع إلى 41 والتحقيق يتسع</news:title>
     </news:news>
   </url>
   <url>
@@ -5080,490 +5476,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T15:41:00+05:00</news:publication_date>
       <news:title>مقتل خمسة أشخاص في حريق بمركز ساروف الروسي لأبحاث الأسلحة النووية</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/four-tigers-found-dead-maharashtra-sanctuary-poisoning-suspected/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T15:16:00+05:00</news:publication_date>
-      <news:title>Four tigers found dead in Maharashtra sanctuary as poisoning is suspected</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/four-tigers-found-dead-maharashtra-sanctuary-poisoning-suspected/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T15:16:00+05:00</news:publication_date>
-      <news:title>مہاراشٹر کی پناہ گاہ میں چار شیر مردہ پائے گئے، زہر دینے کا شبہ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/four-tigers-found-dead-maharashtra-sanctuary-poisoning-suspected/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T15:16:00+05:00</news:publication_date>
-      <news:title>महाराष्ट्र के अभयारण्य में चार बाघ मृत मिले, जहर देने का संदेह</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/four-tigers-found-dead-maharashtra-sanctuary-poisoning-suspected/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T15:16:00+05:00</news:publication_date>
-      <news:title>العثور على أربعة نمور نافقة في محمية بولاية ماهاراشترا مع الاشتباه في التسمم</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/isro-navic-nvs-03-operational-positioning-services-restored/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:47:00+05:00</news:publication_date>
-      <news:title>ISRO restores India&#x27;s NavIC navigation services as NVS-03 satellite goes operational</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/isro-navic-nvs-03-operational-positioning-services-restored/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:47:00+05:00</news:publication_date>
-      <news:title>این وی ایس-03 سیٹلائٹ فعال، بھارت کا نیویک نیویگیشن نظام بحال</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/isro-navic-nvs-03-operational-positioning-services-restored/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:47:00+05:00</news:publication_date>
-      <news:title>NVS-03 उपग्रह के चालू होने से भारत की NavIC नेविगेशन सेवा बहाल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/isro-navic-nvs-03-operational-positioning-services-restored/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:47:00+05:00</news:publication_date>
-      <news:title>الهند تستعيد خدمات نظام NavIC للملاحة مع تشغيل القمر الصناعي NVS-03</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/openai-behind-fourth-quarter-revenue-target-wsj-report/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:47:00+05:00</news:publication_date>
-      <news:title>OpenAI falls behind fourth-quarter revenue target, Wall Street Journal reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/openai-behind-fourth-quarter-revenue-target-wsj-report/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:47:00+05:00</news:publication_date>
-      <news:title>اوپن اے آئی چوتھی سہ ماہی کے ریونیو ہدف سے پیچھے، وال اسٹریٹ جرنل کی رپورٹ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/openai-behind-fourth-quarter-revenue-target-wsj-report/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:47:00+05:00</news:publication_date>
-      <news:title>OpenAI चौथी तिमाही के राजस्व लक्ष्य से पीछे, वॉल स्ट्रीट जर्नल की रिपोर्ट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/openai-behind-fourth-quarter-revenue-target-wsj-report/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:47:00+05:00</news:publication_date>
-      <news:title>أوبن أيه آي تتخلف عن هدف إيرادات الربع الرابع، وفقاً لتقرير وول ستريت جورنال</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/mistral-unveils-crashtral-ai-car-crash-simulation-model/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:15:00+05:00</news:publication_date>
-      <news:title>Mistral unveils Crashtral, an AI model that simulates car crashes in seconds</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/mistral-unveils-crashtral-ai-car-crash-simulation-model/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:15:00+05:00</news:publication_date>
-      <news:title>مسٹرال نے کریشٹرل متعارف کرا دیا، اے آئی ماڈل جو کار حادثے کی نقل سیکنڈوں میں کرتا ہے</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/mistral-unveils-crashtral-ai-car-crash-simulation-model/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:15:00+05:00</news:publication_date>
-      <news:title>मिस्ट्रल ने क्रैशट्रल पेश किया, एआई मॉडल जो कार दुर्घटना का अनुकरण सेकंडों में करता है</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/mistral-unveils-crashtral-ai-car-crash-simulation-model/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:15:00+05:00</news:publication_date>
-      <news:title>ميسترال تكشف عن &quot;كراشترال&quot;، نموذج ذكاء اصطناعي يحاكي حوادث السيارات في ثوانٍ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/china-tech-giants-shift-nvidia-budgets-domestic-chips-us-curbs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:15:00+05:00</news:publication_date>
-      <news:title>China&#x27;s tech giants shift AI chip budgets from Nvidia to domestic suppliers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/china-tech-giants-shift-nvidia-budgets-domestic-chips-us-curbs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:15:00+05:00</news:publication_date>
-      <news:title>چین کی بڑی ٹیک کمپنیاں این ویڈیا سے بجٹ ہٹا کر مقامی چپ سازوں کی طرف موڑ رہی ہیں</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/china-tech-giants-shift-nvidia-budgets-domestic-chips-us-curbs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:15:00+05:00</news:publication_date>
-      <news:title>चीन की बड़ी टेक कंपनियाँ एनवीडिया से बजट हटाकर घरेलू चिप निर्माताओं की ओर मोड़ रही हैं</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/china-tech-giants-shift-nvidia-budgets-domestic-chips-us-curbs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:15:00+05:00</news:publication_date>
-      <news:title>عمالقة التكنولوجيا في الصين يحوّلون ميزانيات رقائق الذكاء الاصطناعي من إنفيديا إلى مورّدين محليين</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/south-korea-court-cuts-yoon-sentence-23-years-drone-case/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T13:41:00+05:00</news:publication_date>
-      <news:title>South Korean court cuts ex-President Yoon&#x27;s jail term to 23 years in North Korea drone case</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/south-korea-court-cuts-yoon-sentence-23-years-drone-case/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T13:41:00+05:00</news:publication_date>
-      <news:title>جنوبی کوریا کی عدالت نے سابق صدر یون کی سزا کم کر کے 23 سال کر دی، شمالی کوریا ڈرون کیس میں فیصلہ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/south-korea-court-cuts-yoon-sentence-23-years-drone-case/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T13:41:00+05:00</news:publication_date>
-      <news:title>दक्षिण कोरिया की अदालत ने पूर्व राष्ट्रपति यून की सज़ा घटाकर 23 साल की, उत्तर कोरिया ड्रोन मामले में फैसला</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/south-korea-court-cuts-yoon-sentence-23-years-drone-case/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T13:41:00+05:00</news:publication_date>
-      <news:title>محكمة كورية جنوبية تخفّض حكم الرئيس السابق يون إلى 23 عاماً في قضية المسيّرات فوق كوريا الشمالية</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/google-releases-medgemma-2-open-healthcare-ai-model/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T13:41:00+05:00</news:publication_date>
-      <news:title>Google releases MedGemma 2, its most advanced open AI model for healthcare</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/google-releases-medgemma-2-open-healthcare-ai-model/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T13:41:00+05:00</news:publication_date>
-      <news:title>گوگل نے میڈ جیما 2 جاری کر دیا، صحت کے شعبے کے لیے اپنا سب سے جدید اوپن اے آئی ماڈل</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/google-releases-medgemma-2-open-healthcare-ai-model/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T13:41:00+05:00</news:publication_date>
-      <news:title>गूगल ने मेडजेम्मा 2 जारी किया, स्वास्थ्य क्षेत्र के लिए अपना सबसे उन्नत ओपन एआई मॉडल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/google-releases-medgemma-2-open-healthcare-ai-model/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T13:41:00+05:00</news:publication_date>
-      <news:title>غوغل تطلق &quot;ميد جيما 2&quot;، أكثر نماذجها المفتوحة تقدّماً في مجال الرعاية الصحية</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/trump-says-renewed-israeli-strikes-iran-make-sense-new-government/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T13:10:00+05:00</news:publication_date>
-      <news:title>Trump says renewed Israeli strikes on Iran &quot;would certainly make sense&quot; once a new government forms</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/trump-says-renewed-israeli-strikes-iran-make-sense-new-government/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T13:10:00+05:00</news:publication_date>
-      <news:title>ٹرمپ کا کہنا ہے کہ نئی حکومت بننے کے بعد ایران پر اسرائیلی حملے دوبارہ شروع کرنا &quot;بالکل سمجھ میں آتا ہے&quot;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/trump-says-renewed-israeli-strikes-iran-make-sense-new-government/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T13:10:00+05:00</news:publication_date>
-      <news:title>ट्रंप ने कहा, नई सरकार बनने के बाद ईरान पर इसराइली हमले फिर शुरू करना &quot;पूरी तरह समझ में आता है&quot;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/trump-says-renewed-israeli-strikes-iran-make-sense-new-government/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T13:10:00+05:00</news:publication_date>
-      <news:title>ترامب: استئناف الضربات الإسرائيلية على إيران بعد تشكيل حكومة جديدة &quot;منطقي تماماً&quot;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/democrat-jake-johnson-flips-minnesota-house-seat-democrats-260-seats/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T12:22:00+05:00</news:publication_date>
-      <news:title>Democrat Jake Johnson flips Minnesota seat in recount, giving Democrats a historic 260-seat House majority</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/democrat-jake-johnson-flips-minnesota-house-seat-democrats-260-seats/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T12:22:00+05:00</news:publication_date>
-      <news:title>ڈیموکریٹ جیک جانسن نے مینیسوٹا کی نشست دوبارہ گنتی میں جیت لی، ڈیموکریٹس کو ایوان میں 260 نشستوں کی تاریخی اکثریت مل گئی</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/democrat-jake-johnson-flips-minnesota-house-seat-democrats-260-seats/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T12:22:00+05:00</news:publication_date>
-      <news:title>डेमोक्रेट जेक जॉनसन ने मिनेसोटा सीट दोबारा गिनती में जीती, डेमोक्रेट्स को सदन में 260 सीटों का ऐतिहासिक बहुमत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/democrat-jake-johnson-flips-minnesota-house-seat-democrats-260-seats/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T12:22:00+05:00</news:publication_date>
-      <news:title>الديمقراطي جيك جونسون يقلب مقعد مينيسوتا بعد إعادة الفرز ويمنح الديمقراطيين أغلبية تاريخية من 260 مقعداً في مجلس النواب</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/serbia-sns-boycotts-presidential-election-student-list-clear/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T11:54:00+05:00</news:publication_date>
-      <news:title>Serbia&#x27;s ousted ruling party boycotts presidential election, clearing the way for student candidate</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/serbia-sns-boycotts-presidential-election-student-list-clear/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T11:54:00+05:00</news:publication_date>
-      <news:title>سربیا کی سابق حکمران جماعت نے صدارتی انتخاب کا بائیکاٹ کر دیا، طلبہ امیدوار کا راستہ صاف</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/serbia-sns-boycotts-presidential-election-student-list-clear/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T11:54:00+05:00</news:publication_date>
-      <news:title>सर्बिया की पूर्व सत्तारूढ़ पार्टी ने राष्ट्रपति चुनाव का बहिष्कार किया, छात्र उम्मीदवार का रास्ता साफ़</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/serbia-sns-boycotts-presidential-election-student-list-clear/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T11:54:00+05:00</news:publication_date>
-      <news:title>الحزب الحاكم السابق في صربيا يقاطع الانتخابات الرئاسية ويمهّد الطريق لمرشح الطلاب</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/eu-agrees-2027-migration-solidarity-pool-30000-relocations/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T11:54:00+05:00</news:publication_date>
-      <news:title>EU agrees 30,000 asylum relocations for 2027 — but actual pledges fall far short</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/eu-agrees-2027-migration-solidarity-pool-30000-relocations/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T11:54:00+05:00</news:publication_date>
-      <news:title>یورپی یونین نے 2027 کے لیے 30,000 پناہ گزینوں کی منتقلی پر اتفاق کر لیا — لیکن اصل وعدے کہیں کم</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/eu-agrees-2027-migration-solidarity-pool-30000-relocations/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T11:54:00+05:00</news:publication_date>
-      <news:title>EU ने 2027 के लिए 30,000 शरणार्थियों के स्थानांतरण पर सहमति दी — लेकिन असली वादे कहीं कम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/eu-agrees-2027-migration-solidarity-pool-30000-relocations/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T11:54:00+05:00</news:publication_date>
-      <news:title>الاتحاد الأوروبي يوافق على نقل 30 ألف طالب لجوء في 2027 — لكن التعهدات الفعلية أقل بكثير</news:title>
     </news:news>
   </url>
 </urlset>
