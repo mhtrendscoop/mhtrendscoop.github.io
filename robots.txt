@@ -38,5 +38,5 @@ Sitemap: https://mhtrendscoop.github.io/sitemap.xml
 Sitemap: https://mhtrendscoop.github.io/sitemap.xml
 Sitemap: https://mhtrendscoop.github.io/sitemap.xml
 Sitemap: https://mhtrendscoop.github.io/sitemap.xml
+Sitemap: https://mhtrendscoop.github.io/sitemap.xml
 Sitemap: https://mhtrendscoop.github.io/news-sitemap.xml
-Sitemap: https://mhtrendscoop.github.io/news-sitemap-2.xml
