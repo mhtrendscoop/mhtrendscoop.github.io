@@ -1,6 +1,930 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://mhtrendscoop.github.io/news/imf-says-pakistan-economy-stable-despite-middle-east-headwinds-growth-lags-population-dawn/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T02:26:00+05:00</news:publication_date>
+      <news:title>IMF Says Pakistan Economy Stable Despite Middle East Headwinds but Warns Growth Lags Rapidly Growing Population</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/imf-says-pakistan-economy-stable-despite-middle-east-headwinds-growth-lags-population-dawn/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T02:26:00+05:00</news:publication_date>
+      <news:title>آئی ایم ایف کا کہنا ہے کہ مشرق وسطیٰ کے دباؤ کے باوجود پاکستان کی معیشت مستحکم ہے مگر شرح نمو بڑھتی آبادی سے پیچھے ہے</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/imf-says-pakistan-economy-stable-despite-middle-east-headwinds-growth-lags-population-dawn/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T02:26:00+05:00</news:publication_date>
+      <news:title>आईएमएफ ने कहा मध्य पूर्व के दबाव के बावजूद पाकिस्तान की अर्थव्यवस्था स्थिर है लेकिन वृद्धि बढ़ती आबादी से पीछे है</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/imf-says-pakistan-economy-stable-despite-middle-east-headwinds-growth-lags-population-dawn/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T02:26:00+05:00</news:publication_date>
+      <news:title>صندوق النقد يقول إن اقتصاد باكستان مستقر رغم رياح الشرق الأوسط المعاكسة لكنه يحذر من أن النمو يتخلف عن السكان المتزايدين</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/us-homebuilder-sentiment-falls-15-year-low-december-nahb-wells-fargo-index-24-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T02:26:00+05:00</news:publication_date>
+      <news:title>US Homebuilder Sentiment Falls to 15-Year Low in December as High Mortgage Rates Freeze Buyer Demand</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/us-homebuilder-sentiment-falls-15-year-low-december-nahb-wells-fargo-index-24-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T02:26:00+05:00</news:publication_date>
+      <news:title>امریکا میں گھر بنانے والوں کا اعتماد دسمبر میں 15 سال کی کم ترین سطح پر آ گیا کیونکہ بلند مارگیج شرحوں نے خریداروں کی طلب منجمد کر دی</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/us-homebuilder-sentiment-falls-15-year-low-december-nahb-wells-fargo-index-24-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T02:26:00+05:00</news:publication_date>
+      <news:title>अमेरिका में घर निर्माताओं का भरोसा दिसंबर में 15 साल के निचले स्तर पर पहुंचा क्योंकि उच्च बंधक दरों ने खरीदार मांग जमा दी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/us-homebuilder-sentiment-falls-15-year-low-december-nahb-wells-fargo-index-24-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T02:26:00+05:00</news:publication_date>
+      <news:title>معنويات بناة المنازل في الولايات المتحدة تهبط إلى أدنى مستوى في 15 عاما في ديسمبر مع تجميد معدلات الرهن المرتفعة لطلب المشترين</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/ten-family-members-killed-car-plunges-canal-matiari-bhit-shah-sindh-dawn-ary/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T01:58:00+05:00</news:publication_date>
+      <news:title>Ten Family Members, Including Seven Children, Killed as Car Plunges Into Canal Near Bhit Shah in Sindh&#x27;s Matiari District</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/ten-family-members-killed-car-plunges-canal-matiari-bhit-shah-sindh-dawn-ary/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T01:58:00+05:00</news:publication_date>
+      <news:title>سندھ کے ضلع مٹیاری میں بھٹ شاہ کے قریب گاڑی نہر میں گرنے سے سات بچوں سمیت ایک ہی خاندان کے دس افراد جاں بحق</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/ten-family-members-killed-car-plunges-canal-matiari-bhit-shah-sindh-dawn-ary/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T01:58:00+05:00</news:publication_date>
+      <news:title>सिंध के मटियारी जिले में भिट शाह के पास कार नहर में गिरने से सात बच्चों समेत एक ही परिवार के दस सदस्य मारे गए</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/ten-family-members-killed-car-plunges-canal-matiari-bhit-shah-sindh-dawn-ary/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T01:58:00+05:00</news:publication_date>
+      <news:title>مقتل عشرة من عائلة واحدة بينهم سبعة أطفال بعد سقوط سيارتهم في قناة قرب بهيت شاه في منطقة ماتياري بالسند</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/epstein-files-law-take-effect-midnight-without-trump-action-challenge-doj-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T01:58:00+05:00</news:publication_date>
+      <news:title>New Epstein Files Law Set to Take Effect at Midnight in United States Without Action From President Donald Trump</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/epstein-files-law-take-effect-midnight-without-trump-action-challenge-doj-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T01:58:00+05:00</news:publication_date>
+      <news:title>ایپسٹین فائلوں سے متعلق نیا قانون صدر ڈونلڈ ٹرمپ کی کارروائی کے بغیر امریکا میں آدھی رات کو نافذ ہونے کے لیے تیار</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/epstein-files-law-take-effect-midnight-without-trump-action-challenge-doj-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T01:58:00+05:00</news:publication_date>
+      <news:title>एपस्टीन फाइलों पर नया कानून राष्ट्रपति डोनाल्ड ट्रंप की कार्रवाई के बिना अमेरिका में आधी रात को लागू होने को तैयार</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/epstein-files-law-take-effect-midnight-without-trump-action-challenge-doj-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T01:58:00+05:00</news:publication_date>
+      <news:title>قانون جديد بشأن ملفات إبستين سيدخل حيز التنفيذ عند منتصف الليل في الولايات المتحدة دون إجراء من الرئيس دونالد ترامب</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/us-supreme-court-vacates-ruling-against-alabama-republican-congressional-map-voting-rights-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T01:58:00+05:00</news:publication_date>
+      <news:title>US Supreme Court Vacates Ruling Against Alabama Republican Congressional Map That Eliminated a Predominantly Black District</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/us-supreme-court-vacates-ruling-against-alabama-republican-congressional-map-voting-rights-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T01:58:00+05:00</news:publication_date>
+      <news:title>امریکی سپریم کورٹ نے الاباما کے ریپبلکن کانگریسی نقشے کے خلاف فیصلہ کالعدم قرار دے دیا جس نے ایک سیاہ فام اکثریتی حلقہ ختم کیا تھا</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/us-supreme-court-vacates-ruling-against-alabama-republican-congressional-map-voting-rights-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T01:58:00+05:00</news:publication_date>
+      <news:title>अमेरिकी सुप्रीम कोर्ट ने अलबामा के रिपब्लिकन कांग्रेस मानचित्र के खिलाफ फैसला रद्द किया जिसने एक अश्वेत-बहुल जिला खत्म किया था</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/us-supreme-court-vacates-ruling-against-alabama-republican-congressional-map-voting-rights-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T01:58:00+05:00</news:publication_date>
+      <news:title>المحكمة العليا الأمريكية تلغي حكما ضد خريطة جمهورية للكونغرس في ألاباما ألغت دائرة ذات أغلبية سوداء</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/us-business-activity-slows-sharply-december-factory-output-contracts-first-time-18-months-sp-global-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T01:27:00+05:00</news:publication_date>
+      <news:title>US Business Activity Slows Sharply in December as Factory Output Contracts for First Time in Over 18 Months, Survey Shows</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/us-business-activity-slows-sharply-december-factory-output-contracts-first-time-18-months-sp-global-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T01:27:00+05:00</news:publication_date>
+      <news:title>دسمبر میں امریکی کاروباری سرگرمی تیزی سے سست، فیکٹری پیداوار 18 ماہ سے زائد عرصے میں پہلی بار سکڑ گئی، سروے</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/us-business-activity-slows-sharply-december-factory-output-contracts-first-time-18-months-sp-global-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T01:27:00+05:00</news:publication_date>
+      <news:title>दिसंबर में अमेरिकी कारोबारी गतिविधि तेजी से धीमी, फैक्टरी उत्पादन 18 महीने से अधिक समय में पहली बार सिकुड़ा, सर्वे</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/us-business-activity-slows-sharply-december-factory-output-contracts-first-time-18-months-sp-global-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T01:27:00+05:00</news:publication_date>
+      <news:title>نشاط الأعمال الأمريكي يتباطأ بشدة في ديسمبر وإنتاج المصانع ينكمش لأول مرة منذ أكثر من 18 شهرا، بحسب مسح</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/fifa-rework-peace-prize-after-first-award-donald-trump-scrutiny-infantino-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T01:27:00+05:00</news:publication_date>
+      <news:title>FIFA to Rework Its Peace Prize a Year After First Award to US President Donald Trump Drew Scrutiny</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/fifa-rework-peace-prize-after-first-award-donald-trump-scrutiny-infantino-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T01:27:00+05:00</news:publication_date>
+      <news:title>فیفا اپنا امن انعام ازسرنو ترتیب دے گا، امریکی صدر ڈونلڈ ٹرمپ کو پہلے ایوارڈ پر تنقید کے ایک سال بعد</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/fifa-rework-peace-prize-after-first-award-donald-trump-scrutiny-infantino-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T01:27:00+05:00</news:publication_date>
+      <news:title>फीफा अपने शांति पुरस्कार को नया रूप देगा, अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप को पहले पुरस्कार पर सवालों के एक साल बाद</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/fifa-rework-peace-prize-after-first-award-donald-trump-scrutiny-infantino-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T01:27:00+05:00</news:publication_date>
+      <news:title>فيفا يعيد صياغة جائزة السلام بعد عام من منحها الأول للرئيس الأمريكي دونالد ترامب وسط تدقيق</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/stellantis-delays-supplier-payments-into-2027-milan-shares-fall-11-percent-bloomberg-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T01:27:00+05:00</news:publication_date>
+      <news:title>Stellantis Delays Some Supplier Payments Into 2027 as Milan Shares Fall 11%, Bloomberg Reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/stellantis-delays-supplier-payments-into-2027-milan-shares-fall-11-percent-bloomberg-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T01:27:00+05:00</news:publication_date>
+      <news:title>بلومبرگ کے مطابق اسٹیلانٹس نے بعض سپلائر ادائیگیاں 2027 تک مؤخر کر دیں، میلان حصص 11 فیصد گر گئے</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/stellantis-delays-supplier-payments-into-2027-milan-shares-fall-11-percent-bloomberg-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T01:27:00+05:00</news:publication_date>
+      <news:title>ब्लूमबर्ग के अनुसार स्टेलेंटिस ने कुछ आपूर्तिकर्ता भुगतान 2027 तक टाले, मिलान शेयर 11 प्रतिशत गिरे</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/stellantis-delays-supplier-payments-into-2027-milan-shares-fall-11-percent-bloomberg-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T01:27:00+05:00</news:publication_date>
+      <news:title>بلومبرغ: ستيلانتس تؤجل بعض مدفوعات الموردين إلى 2027 وأسهم ميلانو تهبط 11 بالمئة</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/venezuela-frees-at-least-225-prisoners-foro-penal-pardon-papers-delcy-rodriguez-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T00:56:00+05:00</news:publication_date>
+      <news:title>Venezuela Frees at Least 225 Prisoners as Freed Detainees Say They Lack Pardon Papers, Rights Group Says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/venezuela-frees-at-least-225-prisoners-foro-penal-pardon-papers-delcy-rodriguez-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T00:56:00+05:00</news:publication_date>
+      <news:title>وینزویلا نے کم از کم 225 قیدی رہا کر دیے، رہا ہونے والوں کا کہنا ہے انہیں معافی کے کاغذات نہیں ملے، حقوق گروپ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/venezuela-frees-at-least-225-prisoners-foro-penal-pardon-papers-delcy-rodriguez-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T00:56:00+05:00</news:publication_date>
+      <news:title>वेनेजुएला ने कम से कम 225 कैदी रिहा किए, रिहा लोगों का कहना है उन्हें माफी के कागजात नहीं मिले, अधिकार समूह</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/venezuela-frees-at-least-225-prisoners-foro-penal-pardon-papers-delcy-rodriguez-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T00:56:00+05:00</news:publication_date>
+      <news:title>فنزويلا تفرج عن 225 سجينا على الأقل والمفرج عنهم يقولون إنهم يفتقرون إلى أوراق العفو، بحسب جماعة حقوقية</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/imf-mozambique-talks-possible-fund-supported-programme-continue-two-week-mission-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T00:56:00+05:00</news:publication_date>
+      <news:title>IMF and Mozambique Talks on Possible Fund-Supported Programme to Continue After Two-Week Mission</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/imf-mozambique-talks-possible-fund-supported-programme-continue-two-week-mission-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T00:56:00+05:00</news:publication_date>
+      <news:title>دو ہفتے کے مشن کے بعد آئی ایم ایف اور موزمبیق کے ممکنہ فنڈ پروگرام پر مذاکرات جاری رہیں گے</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/imf-mozambique-talks-possible-fund-supported-programme-continue-two-week-mission-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T00:56:00+05:00</news:publication_date>
+      <news:title>दो सप्ताह के मिशन के बाद आईएमएफ और मोजाम्बिक के संभावित फंड कार्यक्रम पर बातचीत जारी रहेगी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/imf-mozambique-talks-possible-fund-supported-programme-continue-two-week-mission-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T00:56:00+05:00</news:publication_date>
+      <news:title>محادثات صندوق النقد وموزمبيق بشأن برنامج محتمل مدعوم من الصندوق ستستمر بعد مهمة لأسبوعين</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/tesla-applied-driverless-vehicle-testing-permit-california-bloomberg-robotaxi-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T00:56:00+05:00</news:publication_date>
+      <news:title>Tesla Applied for Driverless Vehicle Testing Permit in California in Robotaxi Push, Bloomberg Reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/tesla-applied-driverless-vehicle-testing-permit-california-bloomberg-robotaxi-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T00:56:00+05:00</news:publication_date>
+      <news:title>بلومبرگ کے مطابق ٹیسلا نے روبوٹیکسی کوشش میں کیلیفورنیا میں بغیر ڈرائیور گاڑی جانچنے کے اجازت نامے کی درخواست دی</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/tesla-applied-driverless-vehicle-testing-permit-california-bloomberg-robotaxi-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T00:56:00+05:00</news:publication_date>
+      <news:title>ब्लूमबर्ग के अनुसार टेस्ला ने रोबोटैक्सी प्रयास में कैलिफोर्निया में ड्राइवरलेस वाहन परीक्षण परमिट के लिए आवेदन किया</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/tesla-applied-driverless-vehicle-testing-permit-california-bloomberg-robotaxi-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T00:56:00+05:00</news:publication_date>
+      <news:title>بلومبرغ: تسلا تقدمت بطلب تصريح اختبار مركبات ذاتية القيادة في كاليفورنيا ضمن دفع الروبوتاكسي</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/us-senate-majority-leader-john-thune-no-path-iran-war-restrictions-defense-bill-ndaa-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T00:27:00+05:00</news:publication_date>
+      <news:title>US Senate Majority Leader John Thune Says No Path for Iran War Restrictions in $1.15 Trillion Defense Bill Talks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/us-senate-majority-leader-john-thune-no-path-iran-war-restrictions-defense-bill-ndaa-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T00:27:00+05:00</news:publication_date>
+      <news:title>امریکی سینیٹ اکثریتی رہنما جان تھون نے کہا دفاعی بل مذاکرات میں ایران جنگ پر پابندیوں کا کوئی راستہ نہیں</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/us-senate-majority-leader-john-thune-no-path-iran-war-restrictions-defense-bill-ndaa-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T00:27:00+05:00</news:publication_date>
+      <news:title>अमेरिकी सीनेट बहुमत नेता जॉन थून ने कहा रक्षा विधेयक वार्ता में ईरान युद्ध प्रतिबंधों का कोई रास्ता नहीं</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/us-senate-majority-leader-john-thune-no-path-iran-war-restrictions-defense-bill-ndaa-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T00:27:00+05:00</news:publication_date>
+      <news:title>زعيم الأغلبية في مجلس الشيوخ الأمريكي جون ثون يقول لا طريق لقيود حرب إيران في محادثات مشروع الدفاع</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/us-justice-department-targeted-ai-powered-cyberattacks-microsoft-systems-forbes-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T00:27:00+05:00</news:publication_date>
+      <news:title>US Justice Department Targeted in AI-Powered Cyberattacks Exploiting Microsoft Systems, Forbes Reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/us-justice-department-targeted-ai-powered-cyberattacks-microsoft-systems-forbes-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T00:27:00+05:00</news:publication_date>
+      <news:title>فوربس کے مطابق امریکی محکمہ انصاف مائیکروسافٹ نظاموں کی کمزوری استعمال کرنے والے اے آئی سائبر حملوں کا نشانہ بنا</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/us-justice-department-targeted-ai-powered-cyberattacks-microsoft-systems-forbes-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T00:27:00+05:00</news:publication_date>
+      <news:title>फोर्ब्स के अनुसार अमेरिकी न्याय विभाग माइक्रोसॉफ्ट प्रणालियों का फायदा उठाने वाले एआई साइबर हमलों का निशाना बना</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/us-justice-department-targeted-ai-powered-cyberattacks-microsoft-systems-forbes-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T00:27:00+05:00</news:publication_date>
+      <news:title>فوربس: وزارة العدل الأمريكية استهدفت في هجمات إلكترونية مدعومة بالذكاء الاصطناعي تستغل أنظمة مايكروسوفت</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/federal-constitutional-court-moved-release-114-jui-f-workers-detained-mpo-haripur-kohat-dawn/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T00:27:00+05:00</news:publication_date>
+      <news:title>Federal Constitutional Court Moved for Release of 114 JUI-F Workers Detained Under MPO in Haripur and Kohat</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/federal-constitutional-court-moved-release-114-jui-f-workers-detained-mpo-haripur-kohat-dawn/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T00:27:00+05:00</news:publication_date>
+      <news:title>ہری پور اور کوہاٹ میں ایم پی او کے تحت قید 114 جے یو آئی کارکنوں کی رہائی کے لیے وفاقی آئینی عدالت سے رجوع</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/federal-constitutional-court-moved-release-114-jui-f-workers-detained-mpo-haripur-kohat-dawn/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T00:27:00+05:00</news:publication_date>
+      <news:title>हरिपुर और कोहाट में एमपीओ के तहत हिरासत में 114 जेयूआई कार्यकर्ताओं की रिहाई के लिए संघीय संवैधानिक न्यायालय का रुख</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/federal-constitutional-court-moved-release-114-jui-f-workers-detained-mpo-haripur-kohat-dawn/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T00:27:00+05:00</news:publication_date>
+      <news:title>التوجه إلى المحكمة الدستورية الاتحادية للإفراج عن 114 من عمال جمعية علماء الإسلام المحتجزين بموجب قانون النظام العام في هاريبور وكوهات</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/outgoing-un-chief-antonio-guterres-blames-major-powers-wars-final-press-conference-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:57:00+05:00</news:publication_date>
+      <news:title>Outgoing UN Chief Antonio Guterres Blames Major Powers for Wars in Final Press Conference Before December 31 Exit</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/outgoing-un-chief-antonio-guterres-blames-major-powers-wars-final-press-conference-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:57:00+05:00</news:publication_date>
+      <news:title>سبکدوش ہونے والے اقوام متحدہ کے سربراہ انتونیو گوتیرس نے آخری پریس کانفرنس میں بڑی طاقتوں کو جنگوں کا ذمہ دار ٹھہرایا</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/outgoing-un-chief-antonio-guterres-blames-major-powers-wars-final-press-conference-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:57:00+05:00</news:publication_date>
+      <news:title>निवर्तमान संयुक्त राष्ट्र प्रमुख एंटोनियो गुटेरेस ने अंतिम प्रेस कॉन्फ्रेंस में बड़ी शक्तियों को युद्धों के लिए दोषी ठहराया</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/outgoing-un-chief-antonio-guterres-blames-major-powers-wars-final-press-conference-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:57:00+05:00</news:publication_date>
+      <news:title>الأمين العام المنتهية ولايته أنطونيو غوتيريش يلوم القوى الكبرى على الحروب في مؤتمره الصحفي الأخير</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/pakistan-government-tables-two-more-khyber-pakhtunkhwa-ordinances-national-assembly-opposition-dawn/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:57:00+05:00</news:publication_date>
+      <news:title>Pakistan Government Tables Two More Khyber Pakhtunkhwa Ordinances in National Assembly Amid Opposition Protest in Islamabad</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/pakistan-government-tables-two-more-khyber-pakhtunkhwa-ordinances-national-assembly-opposition-dawn/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:57:00+05:00</news:publication_date>
+      <news:title>حکومت نے اسلام آباد میں قومی اسمبلی میں خیبر پختونخوا کے مزید دو آرڈیننس پیش کیے، اپوزیشن کا احتجاج</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/pakistan-government-tables-two-more-khyber-pakhtunkhwa-ordinances-national-assembly-opposition-dawn/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:57:00+05:00</news:publication_date>
+      <news:title>पाकिस्तान सरकार ने इस्लामाबाद में राष्ट्रीय विधानसभा में खैबर पख्तूनख्वा के दो और अध्यादेश पेश किए, विपक्ष का विरोध</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/pakistan-government-tables-two-more-khyber-pakhtunkhwa-ordinances-national-assembly-opposition-dawn/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:57:00+05:00</news:publication_date>
+      <news:title>الحكومة الباكستانية تعرض مرسومين آخرين لخيبر بختونخوا في الجمعية الوطنية وسط احتجاج المعارضة في إسلام آباد</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/spain-football-chief-rafael-louzan-says-not-hosting-2030-world-cup-final-unfair-unacceptable-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:57:00+05:00</news:publication_date>
+      <news:title>Spain Football Chief Rafael Louzan Says Not Hosting 2030 World Cup Final Would Be Unfair and Unacceptable</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/spain-football-chief-rafael-louzan-says-not-hosting-2030-world-cup-final-unfair-unacceptable-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:57:00+05:00</news:publication_date>
+      <news:title>اسپین فٹبال سربراہ رافیل لوزان نے کہا 2030 ورلڈ کپ فائنل کی میزبانی نہ ملنا غیر منصفانہ اور ناقابل قبول ہوگا</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/spain-football-chief-rafael-louzan-says-not-hosting-2030-world-cup-final-unfair-unacceptable-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:57:00+05:00</news:publication_date>
+      <news:title>स्पेन फुटबॉल प्रमुख राफेल लूजान ने कहा 2030 विश्व कप फाइनल की मेजबानी न मिलना अनुचित और अस्वीकार्य होगा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/spain-football-chief-rafael-louzan-says-not-hosting-2030-world-cup-final-unfair-unacceptable-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:57:00+05:00</news:publication_date>
+      <news:title>رئيس كرة القدم الإسبانية رافائيل لوزان يقول إن عدم استضافة نهائي كأس العالم 2030 سيكون غير عادل وغير مقبول</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/paris-saint-germain-beat-mamelodi-sundowns-2-0-retain-fifa-intercontinental-cup-qatar-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:27:00+05:00</news:publication_date>
+      <news:title>Paris Saint-Germain Beat Mamelodi Sundowns 2-0 in Qatar to Retain FIFA Intercontinental Cup</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/paris-saint-germain-beat-mamelodi-sundowns-2-0-retain-fifa-intercontinental-cup-qatar-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:27:00+05:00</news:publication_date>
+      <news:title>پیرس سینٹ جرمین نے قطر میں مامیلودی سن ڈاؤنز کو 2-0 سے ہرا کر فیفا انٹرکانٹیننٹل کپ برقرار رکھا</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/paris-saint-germain-beat-mamelodi-sundowns-2-0-retain-fifa-intercontinental-cup-qatar-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:27:00+05:00</news:publication_date>
+      <news:title>पेरिस सेंट-जर्मेन ने कतर में मामेलोदी सनडाउन्स को 2-0 से हराकर फीफा इंटरकॉन्टिनेंटल कप बरकरार रखा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/paris-saint-germain-beat-mamelodi-sundowns-2-0-retain-fifa-intercontinental-cup-qatar-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:27:00+05:00</news:publication_date>
+      <news:title>باريس سان جيرمان يهزم ماميلودي صن داونز 2-0 في قطر ويحتفظ بكأس القارات</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/pakistan-cuts-petrol-rs5-rs306-diesel-rs4-rs315-december-17-ogra-dawn/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:27:00+05:00</news:publication_date>
+      <news:title>Pakistan Cuts Petrol by Rs5 to Rs306 and Diesel by Rs4 to Rs315 per Litre for December 17</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/pakistan-cuts-petrol-rs5-rs306-diesel-rs4-rs315-december-17-ogra-dawn/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:27:00+05:00</news:publication_date>
+      <news:title>پاکستان نے 17 دسمبر کے لیے پیٹرول 5 روپے کم کر کے 306 اور ڈیزل 4 روپے کم کر کے 315 روپے فی لیٹر کر دیا</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/pakistan-cuts-petrol-rs5-rs306-diesel-rs4-rs315-december-17-ogra-dawn/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:27:00+05:00</news:publication_date>
+      <news:title>पाकिस्तान ने 17 दिसंबर के लिए पेट्रोल 5 रुपये घटाकर 306 और डीजल 4 रुपये घटाकर 315 रुपये प्रति लीटर किया</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/pakistan-cuts-petrol-rs5-rs306-diesel-rs4-rs315-december-17-ogra-dawn/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:27:00+05:00</news:publication_date>
+      <news:title>باكستان تخفض البنزين 5 روبيات إلى 306 والديزل 4 روبيات إلى 315 للتر في 17 ديسمبر</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/european-commission-adopts-simplified-state-aid-rules-innovation-energy-transition-2027-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:27:00+05:00</news:publication_date>
+      <news:title>European Commission Adopts Simplified State Aid Rules to Support Innovation and Energy Transition From 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/european-commission-adopts-simplified-state-aid-rules-innovation-energy-transition-2027-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:27:00+05:00</news:publication_date>
+      <news:title>یورپی کمیشن نے جدت اور توانائی منتقلی کے لیے 2027 سے آسان ریاستی امداد قوانین منظور کیے</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/european-commission-adopts-simplified-state-aid-rules-innovation-energy-transition-2027-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:27:00+05:00</news:publication_date>
+      <news:title>यूरोपीय आयोग ने नवाचार और ऊर्जा परिवर्तन के लिए 2027 से सरल राज्य सहायता नियम अपनाए</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/european-commission-adopts-simplified-state-aid-rules-innovation-energy-transition-2027-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:27:00+05:00</news:publication_date>
+      <news:title>المفوضية الأوروبية تعتمد قواعد مبسطة لمساعدات الدولة لدعم الابتكار وتحول الطاقة من 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/china-jails-south-korean-samsung-chip-engineer-nam-eight-years-espionage-cxmt-hefei-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T22:55:00+05:00</news:publication_date>
+      <news:title>China Jails South Korean Former Samsung Chip Engineer Nam for Eight Years on Espionage Charges in Hefei</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/china-jails-south-korean-samsung-chip-engineer-nam-eight-years-espionage-cxmt-hefei-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T22:55:00+05:00</news:publication_date>
+      <news:title>چین نے جنوبی کوریائی سابق سیمسنگ چپ انجینئر نام کو جاسوسی پر آٹھ سال قید سنا دی</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/china-jails-south-korean-samsung-chip-engineer-nam-eight-years-espionage-cxmt-hefei-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T22:55:00+05:00</news:publication_date>
+      <news:title>चीन ने दक्षिण कोरियाई पूर्व सैमसंग चिप इंजीनियर नाम को जासूसी पर आठ साल कैद सुनाई</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/china-jails-south-korean-samsung-chip-engineer-nam-eight-years-espionage-cxmt-hefei-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T22:55:00+05:00</news:publication_date>
+      <news:title>الصين تسجن مهندس رقائق كوري جنوبي سابق في سامسونغ ثماني سنوات بتهم التجسس في خفي</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mhtrendscoop.github.io/news/imf-says-kenya-growth-robust-debt-vulnerabilities-remain-no-new-programme-nairobi-reuters/</loc>
     <news:news>
       <news:publication>
@@ -746,930 +1670,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T20:26:00+05:00</news:publication_date>
       <news:title>أب لوفين تعرض نحو 1.5 مليار دولار لشراء شركة كريتيو الفرنسية لتقنية الإعلانات</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/bilawal-bhutto-zardari-meets-prime-minister-shehbaz-sharif-islamabad-new-provinces-debate-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:54:00+05:00</news:publication_date>
-      <news:title>Bilawal Bhutto-Zardari Meets Prime Minister Shehbaz Sharif in Islamabad as New Provinces Debate Rages</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/bilawal-bhutto-zardari-meets-prime-minister-shehbaz-sharif-islamabad-new-provinces-debate-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:54:00+05:00</news:publication_date>
-      <news:title>بلاول بھٹو زرداری کی اسلام آباد میں وزیراعظم شہباز شریف سے ملاقات، نئے صوبوں کی بحث جاری</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/bilawal-bhutto-zardari-meets-prime-minister-shehbaz-sharif-islamabad-new-provinces-debate-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:54:00+05:00</news:publication_date>
-      <news:title>बिलावल भुट्टो-ज़रदारी ने इस्लामाबाद में प्रधानमंत्री शहबाज़ शरीफ़ से मुलाकात की, नए प्रांतों पर बहस जारी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/bilawal-bhutto-zardari-meets-prime-minister-shehbaz-sharif-islamabad-new-provinces-debate-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:54:00+05:00</news:publication_date>
-      <news:title>بلاول بوتو زرداري يلتقي رئيس الوزراء شهباز شريف في إسلام آباد وسط جدل المحافظات الجديدة</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/meta-launches-teen-scroll-break-reminders-chronological-feed-controls-instagram-facebook-united-states-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:54:00+05:00</news:publication_date>
-      <news:title>Meta Launches Scroll-Break Reminders and Chronological Feed Controls for US Teens on Instagram and Facebook</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/meta-launches-teen-scroll-break-reminders-chronological-feed-controls-instagram-facebook-united-states-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:54:00+05:00</news:publication_date>
-      <news:title>میٹا نے امریکا میں نوجوانوں کے لیے انسٹاگرام اور فیس بک پر اسکرول بریک یاد دہانیاں شروع کر دیں</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/meta-launches-teen-scroll-break-reminders-chronological-feed-controls-instagram-facebook-united-states-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:54:00+05:00</news:publication_date>
-      <news:title>मेटा ने अमेरिका में किशोरों के लिए इंस्टाग्राम और फेसबुक पर स्क्रॉल-ब्रेक रिमाइंडर शुरू किए</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/meta-launches-teen-scroll-break-reminders-chronological-feed-controls-instagram-facebook-united-states-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:54:00+05:00</news:publication_date>
-      <news:title>ميتا تطلق تذكيرات استراحة التمرير وضوابط الخلاصة الزمنية للمراهقين في أمريكا على إنستغرام وفيسبوك</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/gilgit-baltistan-signs-deal-track-snow-leopards-prey-gps-satellite-collars-conservation-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:54:00+05:00</news:publication_date>
-      <news:title>Gilgit-Baltistan Signs First Deal to Track Snow Leopards and Prey With GPS Satellite Collars</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/gilgit-baltistan-signs-deal-track-snow-leopards-prey-gps-satellite-collars-conservation-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:54:00+05:00</news:publication_date>
-      <news:title>گلگت بلتستان نے برفانی چیتوں اور شکار کو جی پی ایس کالرز سے ٹریک کرنے کا پہلا معاہدہ کر لیا</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/gilgit-baltistan-signs-deal-track-snow-leopards-prey-gps-satellite-collars-conservation-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:54:00+05:00</news:publication_date>
-      <news:title>गिलगित-बाल्टिस्तान ने हिम तेंदुओं और शिकार को जीपीएस कॉलर से ट्रैक करने का पहला समझौता किया</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/gilgit-baltistan-signs-deal-track-snow-leopards-prey-gps-satellite-collars-conservation-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:54:00+05:00</news:publication_date>
-      <news:title>غلغت بلتستان توقع أول اتفاق لتتبع نمور الثلج وفرائسها بأطواق GPS عبر الأقمار</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/databricks-raises-4-billion-236-billion-valuation-tpg-8-billion-revenue-run-rate-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:26:00+05:00</news:publication_date>
-      <news:title>Databricks Raises $4 Billion at $236 Billion Valuation as AI Revenue Run Rate Passes $8 Billion</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/databricks-raises-4-billion-236-billion-valuation-tpg-8-billion-revenue-run-rate-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:26:00+05:00</news:publication_date>
-      <news:title>ڈیٹا برکس نے 236 ارب ڈالر قدر پر 4 ارب ڈالر حاصل کر لیے، اے آئی آمدنی 8 ارب ڈالر سے تجاوز کر گئی</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/databricks-raises-4-billion-236-billion-valuation-tpg-8-billion-revenue-run-rate-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:26:00+05:00</news:publication_date>
-      <news:title>डेटाब्रिक्स ने 236 अरब डॉलर मूल्यांकन पर 4 अरब डॉलर जुटाए, एआई राजस्व दर 8 अरब डॉलर से ऊपर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/databricks-raises-4-billion-236-billion-valuation-tpg-8-billion-revenue-run-rate-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:26:00+05:00</news:publication_date>
-      <news:title>داتابريكس تجمع 4 مليارات دولار بتقييم 236 مليار دولار وإيرادات الذكاء الاصطناعي تتجاوز 8 مليارات</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/ishaq-dar-departs-berlin-r4-e4-ministerial-meetings-december-17-18-middle-east-foreign-office/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:26:00+05:00</news:publication_date>
-      <news:title>Deputy Prime Minister Ishaq Dar Departs for Berlin to Attend R4 and E4 Ministerial Meetings on Middle East</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/ishaq-dar-departs-berlin-r4-e4-ministerial-meetings-december-17-18-middle-east-foreign-office/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:26:00+05:00</news:publication_date>
-      <news:title>نائب وزیراعظم اسحاق ڈار مشرق وسطیٰ پر آر4 اور ای4 وزارتی اجلاسوں کے لیے برلن روانہ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/ishaq-dar-departs-berlin-r4-e4-ministerial-meetings-december-17-18-middle-east-foreign-office/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:26:00+05:00</news:publication_date>
-      <news:title>उप प्रधानमंत्री इसहाक डार मध्य पूर्व पर आर4 और ई4 मंत्रिस्तरीय बैठकों के लिए बर्लिन रवाना</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/ishaq-dar-departs-berlin-r4-e4-ministerial-meetings-december-17-18-middle-east-foreign-office/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:26:00+05:00</news:publication_date>
-      <news:title>نائب رئيس الوزراء إسحاق دار يغادر إلى برلين لحضور اجتماعات آر4 وإي4 الوزارية حول الشرق الأوسط</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/rohit-sharma-179-off-122-india-397-8-sri-lanka-second-odi-bengaluru-ninth-150-plus-score/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:26:00+05:00</news:publication_date>
-      <news:title>Rohit Sharma Smashes Record 179 as India Post 397 for 8 Against Sri Lanka in Bengaluru ODI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/rohit-sharma-179-off-122-india-397-8-sri-lanka-second-odi-bengaluru-ninth-150-plus-score/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:26:00+05:00</news:publication_date>
-      <news:title>روہت شرما کے ریکارڈ 179 رنز، بھارت نے بنگلورو ون ڈے میں سری لنکا کے خلاف 397/8 بنائے</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/rohit-sharma-179-off-122-india-397-8-sri-lanka-second-odi-bengaluru-ninth-150-plus-score/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:26:00+05:00</news:publication_date>
-      <news:title>रोहित शर्मा के रिकॉर्ड 179 रन, भारत ने बेंगलुरु वनडे में श्रीलंका के खिलाफ 397/8 बनाए</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/rohit-sharma-179-off-122-india-397-8-sri-lanka-second-odi-bengaluru-ninth-150-plus-score/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:26:00+05:00</news:publication_date>
-      <news:title>روهيت شارما يسجل 179 قياسية والهند تضع 397 مقابل 8 أمام سريلانكا في بنغالورو</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/newcastle-united-board-backs-new-stadium-st-james-quarter-66000-capacity-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:57:00+05:00</news:publication_date>
-      <news:title>Newcastle United Board Backs Plan to Explore New Stadium Near St James Park After 134 Years</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/newcastle-united-board-backs-new-stadium-st-james-quarter-66000-capacity-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:57:00+05:00</news:publication_date>
-      <news:title>نیو کیسل یونائیٹڈ بورڈ نے 134 سال بعد سینٹ جیمز پارک کے قریب نئے اسٹیڈیم کے منصوبے کی حمایت کر دی</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/newcastle-united-board-backs-new-stadium-st-james-quarter-66000-capacity-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:57:00+05:00</news:publication_date>
-      <news:title>न्यूकैसल यूनाइटेड बोर्ड ने 134 साल बाद सेंट जेम्स पार्क के पास नए स्टेडियम की योजना का समर्थन किया</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/newcastle-united-board-backs-new-stadium-st-james-quarter-66000-capacity-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:57:00+05:00</news:publication_date>
-      <news:title>مجلس نيوكاسل يونايتد يدعم خطة استكشاف ملعب جديد قرب سانت جيمس بارك بعد 134 عاما</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/supreme-court-fauji-fertiliser-not-entirely-government-owned-cannot-taxed-public-company-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:57:00+05:00</news:publication_date>
-      <news:title>Supreme Court Rules Fauji Fertiliser Not Entirely Government Owned, Cannot Be Taxed as Public Company</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/supreme-court-fauji-fertiliser-not-entirely-government-owned-cannot-taxed-public-company-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:57:00+05:00</news:publication_date>
-      <news:title>سپریم کورٹ کا فیصلہ: فوجی فرٹیلائزر مکمل سرکاری ملکیت نہیں، پبلک کمپنی کے طور پر ٹیکس نہیں لگ سکتا</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/supreme-court-fauji-fertiliser-not-entirely-government-owned-cannot-taxed-public-company-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:57:00+05:00</news:publication_date>
-      <news:title>सुप्रीम कोर्ट का फैसला: फौजी फर्टिलाइजर पूरी तरह सरकारी स्वामित्व वाली नहीं, पब्लिक कंपनी के रूप में कर नहीं लग सकता</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/supreme-court-fauji-fertiliser-not-entirely-government-owned-cannot-taxed-public-company-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:57:00+05:00</news:publication_date>
-      <news:title>المحكمة العليا تقضي بأن فوجي للأسمدة ليست مملوكة بالكامل للحكومة ولا يمكن فرض ضريبة عليها كشركة عامة</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/banksy-confirms-office-party-mural-newport-wales-yellow-balloon-pylons-bbc/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:57:00+05:00</news:publication_date>
-      <news:title>Banksy Confirms The Office Party Mural in Newport, Wales, Showing Yellow Balloon Crashing Into Pylons</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/banksy-confirms-office-party-mural-newport-wales-yellow-balloon-pylons-bbc/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:57:00+05:00</news:publication_date>
-      <news:title>بینکسی نے نیوپورٹ، ویلز میں دی آفس پارٹی دیواری مصوری کی تصدیق کر دی، پیلا غبارہ کھمبوں سے ٹکراتا دکھایا گیا</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/banksy-confirms-office-party-mural-newport-wales-yellow-balloon-pylons-bbc/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:57:00+05:00</news:publication_date>
-      <news:title>बैंक्सी ने न्यूपोर्ट, वेल्स में द ऑफिस पार्टी भित्तिचित्र की पुष्टि की, पीला गुब्बारा खंभों से टकराता दिखा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/banksy-confirms-office-party-mural-newport-wales-yellow-balloon-pylons-bbc/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:57:00+05:00</news:publication_date>
-      <news:title>بانكسي يؤكد جدارية حفلة المكتب في نيوبورت بويلز تظهر بالونا أصفر يصطدم بأبراج كهرباء</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/two-foreign-tankers-targeted-drones-iraqi-territorial-waters-west-basra-port-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:27:00+05:00</news:publication_date>
-      <news:title>Two Foreign Tankers Targeted by Drones in Iraqi Waters West of Basra Port, State Media Says</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/two-foreign-tankers-targeted-drones-iraqi-territorial-waters-west-basra-port-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:27:00+05:00</news:publication_date>
-      <news:title>بصرہ بندرگاہ کے مغرب میں عراقی پانیوں میں دو غیر ملکی ٹینکروں کو ڈرونز نے نشانہ بنایا، سرکاری میڈیا</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/two-foreign-tankers-targeted-drones-iraqi-territorial-waters-west-basra-port-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:27:00+05:00</news:publication_date>
-      <news:title>बसरा बंदरगाह के पश्चिम में इराकी जलक्षेत्र में दो विदेशी टैंकरों को ड्रोन ने निशाना बनाया, राज्य मीडिया</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/two-foreign-tankers-targeted-drones-iraqi-territorial-waters-west-basra-port-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:27:00+05:00</news:publication_date>
-      <news:title>استهداف ناقلتين أجنبيتين بطائرات مسيرة في المياه العراقية غرب ميناء البصرة، بحسب الإعلام الرسمي</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/pakistan-receives-1-2-billion-imf-disbursement-eff-rsf-state-bank-reserves-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:27:00+05:00</news:publication_date>
-      <news:title>Pakistan Receives 1.2 Billion Dollars From the IMF Under EFF and RSF Programmes, State Bank Says</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/pakistan-receives-1-2-billion-imf-disbursement-eff-rsf-state-bank-reserves-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:27:00+05:00</news:publication_date>
-      <news:title>پاکستان کو ای ایف ایف اور آر ایس ایف پروگراموں کے تحت آئی ایم ایف سے 1.2 ارب ڈالر مل گئے، اسٹیٹ بینک</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/pakistan-receives-1-2-billion-imf-disbursement-eff-rsf-state-bank-reserves-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:27:00+05:00</news:publication_date>
-      <news:title>पाकिस्तान को ईएफएफ और आरएसएफ कार्यक्रमों के तहत आईएमएफ से 1.2 अरब डॉलर मिले, स्टेट बैंक</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/pakistan-receives-1-2-billion-imf-disbursement-eff-rsf-state-bank-reserves-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:27:00+05:00</news:publication_date>
-      <news:title>باكستان تتلقى 1.2 مليار دولار من صندوق النقد الدولي بموجب برنامجي التسهيل الممدد والصلابة والاستدامة، بحسب البنك المركزي</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/election-commission-freezes-electoral-rolls-21-punjab-districts-local-government-polls-february-7-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:27:00+05:00</news:publication_date>
-      <news:title>Election Commission Freezes Electoral Rolls in 21 Punjab Districts Until Local Government Polls on February 7</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/election-commission-freezes-electoral-rolls-21-punjab-districts-local-government-polls-february-7-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:27:00+05:00</news:publication_date>
-      <news:title>الیکشن کمیشن نے 7 فروری کے بلدیاتی انتخابات تک پنجاب کے 21 اضلاع میں ووٹر فہرستیں منجمد کر دیں</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/election-commission-freezes-electoral-rolls-21-punjab-districts-local-government-polls-february-7-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:27:00+05:00</news:publication_date>
-      <news:title>चुनाव आयोग ने 7 फरवरी के स्थानीय सरकार चुनावों तक पंजाब के 21 जिलों में मतदाता सूचियां फ्रीज कीं</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/election-commission-freezes-electoral-rolls-21-punjab-districts-local-government-polls-february-7-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:27:00+05:00</news:publication_date>
-      <news:title>مفوضية الانتخابات تجمد القوائم الانتخابية في 21 منطقة بالبنجاب حتى انتخابات الحكومات المحلية في 7 فبراير</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/india-opens-free-trade-developed-world-historic-policy-pivot-modi-western-deals-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:57:00+05:00</news:publication_date>
-      <news:title>India Opens to Free Trade With the Developed World in a Historic Policy Pivot Under Prime Minister Modi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/india-opens-free-trade-developed-world-historic-policy-pivot-modi-western-deals-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:57:00+05:00</news:publication_date>
-      <news:title>وزیراعظم مودی کے تحت بھارت کا تاریخی پالیسی موڑ، ترقی یافتہ دنیا سے آزاد تجارت کی طرف پیش رفت</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/india-opens-free-trade-developed-world-historic-policy-pivot-modi-western-deals-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:57:00+05:00</news:publication_date>
-      <news:title>प्रधानमंत्री मोदी के तहत भारत का ऐतिहासिक नीति मोड़, विकसित दुनिया से मुक्त व्यापार की ओर बढ़त</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/india-opens-free-trade-developed-world-historic-policy-pivot-modi-western-deals-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:57:00+05:00</news:publication_date>
-      <news:title>الهند تنفتح على التجارة الحرة مع العالم المتقدم في تحول تاريخي في السياسة بقيادة رئيس الوزراء مودي</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/argentina-united-states-sign-space-cooperation-declaration-conae-nasa-miami-g20-quirno-rubio/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:57:00+05:00</news:publication_date>
-      <news:title>Argentina and the United States Sign Declaration to Expand Space Cooperation Between CONAE and NASA</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/argentina-united-states-sign-space-cooperation-declaration-conae-nasa-miami-g20-quirno-rubio/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:57:00+05:00</news:publication_date>
-      <news:title>ارجنٹائن اور امریکا نے کونائے اور ناسا کے درمیان خلائی تعاون بڑھانے کے اعلامیے پر دستخط کر دیے</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/argentina-united-states-sign-space-cooperation-declaration-conae-nasa-miami-g20-quirno-rubio/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:57:00+05:00</news:publication_date>
-      <news:title>अर्जेंटीना और अमेरिका ने कोनाए और नासा के बीच अंतरिक्ष सहयोग बढ़ाने के घोषणा पत्र पर हस्ताक्षर किए</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/argentina-united-states-sign-space-cooperation-declaration-conae-nasa-miami-g20-quirno-rubio/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:57:00+05:00</news:publication_date>
-      <news:title>الأرجنتين والولايات المتحدة توقعان إعلانا لتوسيع التعاون الفضائي بين كوناي وناسا</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/european-shares-fall-three-week-low-stoxx-600-631-20-euro-zone-pmi-51-3-ecb-rate-hike-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:57:00+05:00</news:publication_date>
-      <news:title>European Shares Fall to a Three-Week Low as Euro Zone Activity Data and Rate Outlook Weigh</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/european-shares-fall-three-week-low-stoxx-600-631-20-euro-zone-pmi-51-3-ecb-rate-hike-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:57:00+05:00</news:publication_date>
-      <news:title>یورو زون سرگرمی اعداد و شمار اور شرح سود امکانات سے یورپی حصص تین ہفتوں کی کم ترین سطح پر</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/european-shares-fall-three-week-low-stoxx-600-631-20-euro-zone-pmi-51-3-ecb-rate-hike-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:57:00+05:00</news:publication_date>
-      <news:title>यूरो जोन गतिविधि आंकड़ों और दर संभावनाओं से यूरोपीय शेयर तीन सप्ताह के निचले स्तर पर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/european-shares-fall-three-week-low-stoxx-600-631-20-euro-zone-pmi-51-3-ecb-rate-hike-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:57:00+05:00</news:publication_date>
-      <news:title>الأسهم الأوروبية تهبط إلى أدنى مستوى في ثلاثة أسابيع مع بيانات نشاط منطقة اليورو وتوقعات الفائدة</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/spanish-police-seize-100kg-cocaine-hidden-fake-onions-20-tons-real-onions-valencia-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:26:00+05:00</news:publication_date>
-      <news:title>Spanish Police Seize 100 Kilograms of Cocaine Hidden Inside Fake Onions Among 20 Tons of Real Onions</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/spanish-police-seize-100kg-cocaine-hidden-fake-onions-20-tons-real-onions-valencia-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:26:00+05:00</news:publication_date>
-      <news:title>ہسپانوی پولیس نے 20 ٹن اصل پیازوں میں چھپے نقلی پیازوں کے اندر سے 100 کلوگرام کوکین برآمد کر لی</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/spanish-police-seize-100kg-cocaine-hidden-fake-onions-20-tons-real-onions-valencia-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:26:00+05:00</news:publication_date>
-      <news:title>स्पेनिश पुलिस ने 20 टन असली प्याजों में छिपे नकली प्याजों के अंदर से 100 किलोग्राम कोकीन जब्त की</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/spanish-police-seize-100kg-cocaine-hidden-fake-onions-20-tons-real-onions-valencia-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:26:00+05:00</news:publication_date>
-      <news:title>الشرطة الإسبانية تصادر 100 كيلوغرام من الكوكايين مخبأة داخل بصل مزيف بين 20 طنا من البصل الحقيقي</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/lahore-court-sentences-three-men-14-years-drone-heroin-smuggling-rs300000-fine-dunya/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:26:00+05:00</news:publication_date>
-      <news:title>Lahore Court Sentences Three Men to 14 Years Each for Smuggling Heroin by Drone</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/lahore-court-sentences-three-men-14-years-drone-heroin-smuggling-rs300000-fine-dunya/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:26:00+05:00</news:publication_date>
-      <news:title>لاہور عدالت نے ڈرون سے ہیروئن اسمگلنگ پر تین افراد کو 14، 14 سال قید سنا دی</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/lahore-court-sentences-three-men-14-years-drone-heroin-smuggling-rs300000-fine-dunya/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:26:00+05:00</news:publication_date>
-      <news:title>लाहौर अदालत ने ड्रोन से हेरोइन तस्करी पर तीन लोगों को 14-14 साल कैद सुनाई</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/lahore-court-sentences-three-men-14-years-drone-heroin-smuggling-rs300000-fine-dunya/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:26:00+05:00</news:publication_date>
-      <news:title>محكمة لاهور تحكم على ثلاثة رجال بالسجن 14 عاما لكل منهم لتهريب الهيروين بطائرة مسيرة</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/us-stock-futures-rise-ai-stocks-recover-nvidia-intel-micron-federal-reserve-data-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:26:00+05:00</news:publication_date>
-      <news:title>US Stock Futures Rise as AI Stocks Recover With Nvidia, Intel and Micron Higher</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/us-stock-futures-rise-ai-stocks-recover-nvidia-intel-micron-federal-reserve-data-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:26:00+05:00</news:publication_date>
-      <news:title>اینویڈیا، انٹیل اور مائکرون کی بڑھت سے اے آئی اسٹاکس بحال، امریکی اسٹاک فیوچرز اوپر</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/us-stock-futures-rise-ai-stocks-recover-nvidia-intel-micron-federal-reserve-data-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:26:00+05:00</news:publication_date>
-      <news:title>एनवीडिया, इंटेल और माइक्रोन की बढ़त से एआई स्टॉक्स बहाल, अमेरिकी स्टॉक फ्यूचर्स ऊपर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/us-stock-futures-rise-ai-stocks-recover-nvidia-intel-micron-federal-reserve-data-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:26:00+05:00</news:publication_date>
-      <news:title>العقود الآجلة للأسهم الأمريكية ترتفع مع تعافي أسهم الذكاء الاصطناعي وصعود إنفيديا وإنتل وميكرون</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/matheesha-pathirana-most-expensive-ipl-signing-mumbai-indians-28-crore-goa-auction/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:56:00+05:00</news:publication_date>
-      <news:title>Sri Lanka Fast Bowler Matheesha Pathirana Becomes Most Expensive IPL Signing as Mumbai Indians Pay Rs28 Crore in Goa</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/matheesha-pathirana-most-expensive-ipl-signing-mumbai-indians-28-crore-goa-auction/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:56:00+05:00</news:publication_date>
-      <news:title>سری لنکا کے فاسٹ بولر متھیشا پتھیرانا گووا نیلامی میں ممبئی انڈینز کے 28 کروڑ کے ساتھ آئی پی ایل کے مہنگے ترین کھلاڑی بن گئے</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/matheesha-pathirana-most-expensive-ipl-signing-mumbai-indians-28-crore-goa-auction/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:56:00+05:00</news:publication_date>
-      <news:title>श्रीलंका के तेज गेंदबाज मथीशा पथिराना गोवा नीलामी में मुंबई इंडियंस के 28 करोड़ के साथ आईपीएल के सबसे महंगे खिलाड़ी बने</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/matheesha-pathirana-most-expensive-ipl-signing-mumbai-indians-28-crore-goa-auction/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:56:00+05:00</news:publication_date>
-      <news:title>لاعب سريلانكا السريع ماتيشا باثيرانا يصبح أغلى صفقة في الدوري الهندي مع مومباي إنديانز مقابل 28 كرور في غوا</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/rawalpindi-atc-defers-aleema-khan-november-26-protest-verdict-january-16-2027-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:56:00+05:00</news:publication_date>
-      <news:title>Rawalpindi Anti-Terrorism Court Again Defers Verdict in Aleema Khan November 26 Protest Case Until January 16</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/rawalpindi-atc-defers-aleema-khan-november-26-protest-verdict-january-16-2027-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:56:00+05:00</news:publication_date>
-      <news:title>راولپنڈی انسداد دہشت گردی عدالت نے علیمہ خان 26 نومبر احتجاج کیس کا فیصلہ پھر 16 جنوری تک مؤخر کر دیا</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/rawalpindi-atc-defers-aleema-khan-november-26-protest-verdict-january-16-2027-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:56:00+05:00</news:publication_date>
-      <news:title>रावलपिंडी आतंकवाद विरोधी अदालत ने अलीमा खान 26 नवंबर विरोध मामले का फैसला फिर 16 जनवरी तक टाला</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/rawalpindi-atc-defers-aleema-khan-november-26-protest-verdict-january-16-2027-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:56:00+05:00</news:publication_date>
-      <news:title>محكمة مكافحة الإرهاب في راولبندي تؤجل مجددا الحكم في قضية احتجاج 26 نوفمبر لعليمة خان حتى 16 يناير</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/gold-price-pakistan-falls-rs2500-per-tola-rs390236-global-dip-december-16/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:56:00+05:00</news:publication_date>
-      <news:title>Gold Price in Pakistan Falls Rs2,500 Per Tola to Rs390,236 as Global Bullion Slips</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/gold-price-pakistan-falls-rs2500-per-tola-rs390236-global-dip-december-16/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:56:00+05:00</news:publication_date>
-      <news:title>عالمی بلین میں کمی سے پاکستان میں سونے کی قیمت فی تولہ 2500 روپے کم ہو کر 390236 روپے ہو گئی</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/gold-price-pakistan-falls-rs2500-per-tola-rs390236-global-dip-december-16/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:56:00+05:00</news:publication_date>
-      <news:title>वैश्विक बुलियन गिरने से पाकिस्तान में सोने की कीमत प्रति तोला 2500 रुपये गिरकर 390236 रुपये हुई</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/gold-price-pakistan-falls-rs2500-per-tola-rs390236-global-dip-december-16/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:56:00+05:00</news:publication_date>
-      <news:title>سعر الذهب في باكستان ينخفض 2500 روبية للتولة إلى 390236 روبية مع تراجع المعدن عالميا</news:title>
     </news:news>
   </url>
 </urlset>
