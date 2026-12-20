@@ -1,6 +1,666 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://mhtrendscoop.github.io/news/maldives-releases-1560-letter-challenge-uk-mauritius-chagos-handover-bbc/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:58:00+05:00</news:publication_date>
+      <news:title>Maldives Releases 1560 Letter to Challenge Chagos Handover Deal</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/maldives-releases-1560-letter-challenge-uk-mauritius-chagos-handover-bbc/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:58:00+05:00</news:publication_date>
+      <news:title>مالدیپ نے چاگوس حوالگی کو چیلنج کرنے کے لیے 1560 کا خط جاری کر دیا</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/maldives-releases-1560-letter-challenge-uk-mauritius-chagos-handover-bbc/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:58:00+05:00</news:publication_date>
+      <news:title>मालदीव ने चागोस हस्तांतरण को चुनौती देने के लिए 1560 का पत्र जारी किया</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/maldives-releases-1560-letter-challenge-uk-mauritius-chagos-handover-bbc/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:58:00+05:00</news:publication_date>
+      <news:title>المالديف تنشر رسالة من عام 1560 للطعن في تسليم تشاغوس لموريشيوس</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/iran-bans-gta-vi-sale-violence-nudity-sexual-content-reza-ahmadi-afp/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:58:00+05:00</news:publication_date>
+      <news:title>Iran Bans GTA VI Sale Over Violence, Nudity and Sexual Content</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/iran-bans-gta-vi-sale-violence-nudity-sexual-content-reza-ahmadi-afp/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:58:00+05:00</news:publication_date>
+      <news:title>ایران نے تشدد، عریانیت اور جنسی مواد پر GTA VI کی فروخت پر پابندی لگا دی</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/iran-bans-gta-vi-sale-violence-nudity-sexual-content-reza-ahmadi-afp/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:58:00+05:00</news:publication_date>
+      <news:title>ईरान ने हिंसा, नग्नता और यौन सामग्री पर GTA VI की बिक्री पर रोक लगाई</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/iran-bans-gta-vi-sale-violence-nudity-sexual-content-reza-ahmadi-afp/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:58:00+05:00</news:publication_date>
+      <news:title>إيران تحظر بيع GTA VI بسبب العنف والعري والمحتوى الجنسي</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/lebanese-army-arrests-suspected-shooter-hezbollah-rally-beirut-aljazeera/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:58:00+05:00</news:publication_date>
+      <news:title>Lebanese Army Arrests Suspected Shooter After Beirut Rally Gunfire</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/lebanese-army-arrests-suspected-shooter-hezbollah-rally-beirut-aljazeera/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:58:00+05:00</news:publication_date>
+      <news:title>لبنانی فوج نے بیروت ریلی فائرنگ کے بعد مشتبہ شوٹر گرفتار کر لیا</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/lebanese-army-arrests-suspected-shooter-hezbollah-rally-beirut-aljazeera/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:58:00+05:00</news:publication_date>
+      <news:title>लेबनानी सेना ने बेरूत रैली फायरिंग के बाद संदिग्ध शूटर गिरफ्तार किया</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/lebanese-army-arrests-suspected-shooter-hezbollah-rally-beirut-aljazeera/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:58:00+05:00</news:publication_date>
+      <news:title>الجيش اللبناني يعتقل مشتبهاً بإطلاق النار بعد تجمع حزب الله في بيروت</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/four-pakistanis-killed-two-seriously-injured-attack-iran-sistan-baluchestan-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:28:00+05:00</news:publication_date>
+      <news:title>Four Pakistanis Killed, Two Seriously Hurt in Attack in Iran</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/four-pakistanis-killed-two-seriously-injured-attack-iran-sistan-baluchestan-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:28:00+05:00</news:publication_date>
+      <news:title>ایران میں حملے میں چار پاکستانی جاں بحق، دو شدید زخمی: دفتر خارجہ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/four-pakistanis-killed-two-seriously-injured-attack-iran-sistan-baluchestan-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:28:00+05:00</news:publication_date>
+      <news:title>ईरान में हमले में चार पाकिस्तानी मारे गए, दो गंभीर रूप से घायल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/four-pakistanis-killed-two-seriously-injured-attack-iran-sistan-baluchestan-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:28:00+05:00</news:publication_date>
+      <news:title>مقتل أربعة باكستانيين وإصابة اثنين بجروح خطيرة في هجوم بإيران</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/india-u19-women-refuse-asia-cup-trophy-acc-chief-mohsin-naqvi-dubai-sri-lanka-dawn/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:28:00+05:00</news:publication_date>
+      <news:title>India U19 Women Refuse Asia Cup Trophy From ACC Chief Naqvi in Dubai</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/india-u19-women-refuse-asia-cup-trophy-acc-chief-mohsin-naqvi-dubai-sri-lanka-dawn/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:28:00+05:00</news:publication_date>
+      <news:title>بھارت کی انڈر 19 خواتین کا دبئی میں نقوی سے ایشیا کپ ٹرافی لینے سے انکار</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/india-u19-women-refuse-asia-cup-trophy-acc-chief-mohsin-naqvi-dubai-sri-lanka-dawn/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:28:00+05:00</news:publication_date>
+      <news:title>भारत की अंडर-19 महिलाओं ने दुबई में नकवी से एशिया कप ट्रॉफी लेने से इनकार किया</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/india-u19-women-refuse-asia-cup-trophy-acc-chief-mohsin-naqvi-dubai-sri-lanka-dawn/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:28:00+05:00</news:publication_date>
+      <news:title>منتخب الهند للسيدات تحت 19 عاماً يرفض كأس آسيا من نقوي في دبي</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/yemen-forces-say-seized-key-positions-houthi-besieged-taiz-1574-operations-arab-news/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:28:00+05:00</news:publication_date>
+      <news:title>Yemen Forces Say They Seized Key Positions Around Taiz City on Sunday</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/yemen-forces-say-seized-key-positions-houthi-besieged-taiz-1574-operations-arab-news/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:28:00+05:00</news:publication_date>
+      <news:title>یمنی افواج کا کہنا ہے اتوار کو تعز شہر کے گرد اہم مقامات پر قبضہ کر لیا</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/yemen-forces-say-seized-key-positions-houthi-besieged-taiz-1574-operations-arab-news/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:28:00+05:00</news:publication_date>
+      <news:title>यमन बलों का कहना है रविवार को ताइज़ शहर के आसपास प्रमुख ठिकाने कब्ज़ाए</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/yemen-forces-say-seized-key-positions-houthi-besieged-taiz-1574-operations-arab-news/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T21:28:00+05:00</news:publication_date>
+      <news:title>القوات اليمنية تقول إنها سيطرت على مواقع مهمة حول تعز يوم الأحد</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/pakistan-gas-circular-debt-rs3631-billion-imf-report-brecorder/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T20:56:00+05:00</news:publication_date>
+      <news:title>Pakistan Gas Circular Debt Hits Rs3,631 Billion, IMF Report Says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/pakistan-gas-circular-debt-rs3631-billion-imf-report-brecorder/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T20:56:00+05:00</news:publication_date>
+      <news:title>پاکستان: گیس سیکٹر کا گردشی قرضہ 3,631 ارب روپے تک پہنچ گیا، آئی ایم ایف</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/pakistan-gas-circular-debt-rs3631-billion-imf-report-brecorder/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T20:56:00+05:00</news:publication_date>
+      <news:title>पाकिस्तान: गैस क्षेत्र का चक्रीय ऋण 3,631 अरब रुपये पहुंचा, आईएमएफ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/pakistan-gas-circular-debt-rs3631-billion-imf-report-brecorder/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T20:56:00+05:00</news:publication_date>
+      <news:title>باكستان: الدين الدائري لقطاع الغاز يبلغ 3,631 مليار روبية، صندوق النقد</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/physical-intelligence-raises-1-5-billion-20-6-billion-valuation-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T20:56:00+05:00</news:publication_date>
+      <news:title>Physical Intelligence Raises $1.5 Billion at $20.6 Billion Value</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/physical-intelligence-raises-1-5-billion-20-6-billion-valuation-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T20:56:00+05:00</news:publication_date>
+      <news:title>فزیکل انٹیلیجنس نے 20.6 ارب ڈالر قدر پر 1.5 ارب ڈالر اکٹھے کیے</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/physical-intelligence-raises-1-5-billion-20-6-billion-valuation-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T20:56:00+05:00</news:publication_date>
+      <news:title>फिजिकल इंटेलिजेंस ने 20.6 अरब डॉलर मूल्य पर 1.5 अरब जुटाए</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/physical-intelligence-raises-1-5-billion-20-6-billion-valuation-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T20:56:00+05:00</news:publication_date>
+      <news:title>فيزيكال إنتيليجنس تجمع 1.5 مليار دولار بتقييم 20.6 ملياراً</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/connecticut-reemployct-reopen-tuesday-cyberattack-66399-filers/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T20:56:00+05:00</news:publication_date>
+      <news:title>Connecticut Jobless System to Reopen Tuesday After Cyberattack</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/connecticut-reemployct-reopen-tuesday-cyberattack-66399-filers/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T20:56:00+05:00</news:publication_date>
+      <news:title>کنیکٹی کٹ: سائبر حملے کے بعد بے روزگاری نظام منگل کو دوبارہ کھلے گا</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/connecticut-reemployct-reopen-tuesday-cyberattack-66399-filers/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T20:56:00+05:00</news:publication_date>
+      <news:title>कनेक्टिकट: साइबर हमले के बाद बेरोजगारी प्रणाली मंगलवार खुलेगी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/connecticut-reemployct-reopen-tuesday-cyberattack-66399-filers/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T20:56:00+05:00</news:publication_date>
+      <news:title>كونيتيكت: نظام البطالة يعيد الفتح الثلاثاء بعد هجوم سيبراني</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/drone-strike-two-oil-tankers-basra-ports-sht2-ophelia1-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T20:28:00+05:00</news:publication_date>
+      <news:title>Drone Strike Hits Two Oil Tankers at Iraq&#x27;s Basra Ports, Sources Say</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/drone-strike-two-oil-tankers-basra-ports-sht2-ophelia1-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T20:28:00+05:00</news:publication_date>
+      <news:title>عراق: بصرہ بندرگاہوں پر ڈرون حملے میں دو آئل ٹینکر متاثر، ذرائع</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/drone-strike-two-oil-tankers-basra-ports-sht2-ophelia1-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T20:28:00+05:00</news:publication_date>
+      <news:title>इराक: बसरा बंदरगाहों पर ड्रोन हमले में दो तेल टैंकर प्रभावित, सूत्र</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/drone-strike-two-oil-tankers-basra-ports-sht2-ophelia1-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T20:28:00+05:00</news:publication_date>
+      <news:title>العراق: ضربة مسيّرة تصيب ناقلتي نفط في موانئ البصرة، مصادر</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/one-killed-three-wounded-gunfire-after-hezbollah-rally-beirut-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T20:28:00+05:00</news:publication_date>
+      <news:title>One Killed, Three Wounded in Gunfire After Hezbollah Beirut Rally</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/one-killed-three-wounded-gunfire-after-hezbollah-rally-beirut-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T20:28:00+05:00</news:publication_date>
+      <news:title>بیروت: حزب اللہ ریلی کے بعد فائرنگ، ایک ہلاک، تین زخمی</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/one-killed-three-wounded-gunfire-after-hezbollah-rally-beirut-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T20:28:00+05:00</news:publication_date>
+      <news:title>बेरूत: हिज़्बुल्लाह रैली के बाद गोलीबारी, एक मारा गया, तीन घायल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/one-killed-three-wounded-gunfire-after-hezbollah-rally-beirut-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T20:28:00+05:00</news:publication_date>
+      <news:title>بيروت: قتيل وثلاثة جرحى بإطلاق نار بعد مسيرة لحزب الله</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/england-beat-south-africa-218-runs-first-test-wanderers-atkinson-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T20:28:00+05:00</news:publication_date>
+      <news:title>England Beat South Africa by 218 Runs to Win First Test at Wanderers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/england-beat-south-africa-218-runs-first-test-wanderers-atkinson-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T20:28:00+05:00</news:publication_date>
+      <news:title>انگلینڈ نے وانڈررز میں پہلا ٹیسٹ 218 رنز سے جیت لیا</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/england-beat-south-africa-218-runs-first-test-wanderers-atkinson-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T20:28:00+05:00</news:publication_date>
+      <news:title>इंग्लैंड ने वांडरर्स में पहला टेस्ट 218 रन से जीता</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/england-beat-south-africa-218-runs-first-test-wanderers-atkinson-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T20:28:00+05:00</news:publication_date>
+      <news:title>إنجلترا تهزم جنوب أفريقيا بـ218 شوطاً وتفوز بالاختبار الأول</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/ukraine-strikes-halt-all-transport-crimean-bridge-kyiv-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T19:57:00+05:00</news:publication_date>
+      <news:title>Ukraine Says New Strikes Halt All Transport Across Crimean Bridge</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/ukraine-strikes-halt-all-transport-crimean-bridge-kyiv-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T19:57:00+05:00</news:publication_date>
+      <news:title>یوکرین: نئے حملوں سے کریمیا پل پر تمام آمدورفت بند ہو گئی</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/ukraine-strikes-halt-all-transport-crimean-bridge-kyiv-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T19:57:00+05:00</news:publication_date>
+      <news:title>यूक्रेन: नए हमलों से क्रीमिया पुल पर सभी यातायात ठप हो गया</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/ukraine-strikes-halt-all-transport-crimean-bridge-kyiv-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T19:57:00+05:00</news:publication_date>
+      <news:title>أوكرانيا: ضربات جديدة أوقفت كل النقل عبر جسر القرم بالكامل</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/iraq-kurdish-authorities-agree-coordinate-border-security-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T19:57:00+05:00</news:publication_date>
+      <news:title>Iraq and Kurdish Authorities Agree Joint Border Security Command</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/iraq-kurdish-authorities-agree-coordinate-border-security-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T19:57:00+05:00</news:publication_date>
+      <news:title>عراق اور کرد حکام کا مشترکہ سرحدی سیکیورٹی کمانڈ پر اتفاق</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/iraq-kurdish-authorities-agree-coordinate-border-security-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T19:57:00+05:00</news:publication_date>
+      <news:title>इराक और कुर्द अधिकारियों में संयुक्त सीमा सुरक्षा कमान पर सहमति</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/iraq-kurdish-authorities-agree-coordinate-border-security-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T19:57:00+05:00</news:publication_date>
+      <news:title>العراق والسلطات الكردية يتفقان على قيادة مشتركة لأمن الحدود</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/us-senate-confirms-todd-butler-fifth-circuit-51-47-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T19:57:00+05:00</news:publication_date>
+      <news:title>US Senate Confirms Todd Butler to Fifth Circuit in 51-47 Vote</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/us-senate-confirms-todd-butler-fifth-circuit-51-47-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T19:57:00+05:00</news:publication_date>
+      <news:title>امریکی سینیٹ نے ٹوڈ بٹلر کو ففتھ سرکٹ کے لیے 51-47 سے منظور کیا</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/us-senate-confirms-todd-butler-fifth-circuit-51-47-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T19:57:00+05:00</news:publication_date>
+      <news:title>अमेरिकी सीनेट ने टॉड बटलर को फिफ्थ सर्किट के लिए 51-47 से मंजूर किया</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/us-senate-confirms-todd-butler-fifth-circuit-51-47-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T19:57:00+05:00</news:publication_date>
+      <news:title>مجلس الشيوخ الأميركي يقر تود باتلر للدائرة الخامسة بـ51-47</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mhtrendscoop.github.io/news/rubio-hormuz-energy-flows-restored-80-percent-iranian-oil-blocked-aljazeera/</loc>
     <news:news>
       <news:publication>
@@ -10338,666 +10998,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T03:56:00+05:00</news:publication_date>
       <news:title>الأمم المتحدة ستختار رئيساً مؤقتاً بعد فشل اتفاق على أمين عام جديد</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/us-soldier-gannon-van-dyke-convicted-polymarket-maduro-bets-insider-trading-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T03:56:00+05:00</news:publication_date>
-      <news:title>US Soldier Convicted Over Polymarket Bets on Maduro Capture Case</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/us-soldier-gannon-van-dyke-convicted-polymarket-maduro-bets-insider-trading-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T03:56:00+05:00</news:publication_date>
-      <news:title>مادورو کی گرفتاری پر پولی مارکیٹ شرطوں پر امریکی فوجی مجرم قرار</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/us-soldier-gannon-van-dyke-convicted-polymarket-maduro-bets-insider-trading-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T03:56:00+05:00</news:publication_date>
-      <news:title>मादुरो गिरफ्तारी पर पॉलीमार्केट दांव पर अमेरिकी सैनिक दोषी ठहरा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/us-soldier-gannon-van-dyke-convicted-polymarket-maduro-bets-insider-trading-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T03:56:00+05:00</news:publication_date>
-      <news:title>إدانة جندي أمريكي بسبب مراهنات بولي ماركت على اعتقال مادورو</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/southeast-asian-men-duped-jobs-recruited-russia-war-ukraine-500-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T03:56:00+05:00</news:publication_date>
-      <news:title>Southeast Asians Duped Into Fighting Russia&#x27;s War in Ukraine</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/southeast-asian-men-duped-jobs-recruited-russia-war-ukraine-500-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T03:56:00+05:00</news:publication_date>
-      <news:title>جنوب مشرقی ایشیائی باشندے دھوکے سے روس کی جنگ میں بھرتی کیے گئے</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/southeast-asian-men-duped-jobs-recruited-russia-war-ukraine-500-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T03:56:00+05:00</news:publication_date>
-      <news:title>दक्षिण-पूर्व एशियाई लोग धोखे से रूस के युद्ध में भर्ती किए गए</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/southeast-asian-men-duped-jobs-recruited-russia-war-ukraine-500-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T03:56:00+05:00</news:publication_date>
-      <news:title>خداع رجال من جنوب شرق آسيا للقتال في حرب روسيا بأوكرانيا</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/north-korea-kim-jong-un-chairs-workers-party-plenary-meeting-2027-nuclear-kcna-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T03:27:00+05:00</news:publication_date>
-      <news:title>North Korea&#x27;s Kim Jong Un Chairs Key Party Meeting on 2027 Plans</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/north-korea-kim-jong-un-chairs-workers-party-plenary-meeting-2027-nuclear-kcna-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T03:27:00+05:00</news:publication_date>
-      <news:title>شمالی کوریا کے کم جونگ ان کی صدارت میں پارٹی کا اہم اجلاس، 2027 کے منصوبے زیر بحث</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/north-korea-kim-jong-un-chairs-workers-party-plenary-meeting-2027-nuclear-kcna-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T03:27:00+05:00</news:publication_date>
-      <news:title>उत्तर कोरिया के किम जोंग उन की अध्यक्षता में पार्टी की अहम बैठक, 2027 योजनाएं</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/north-korea-kim-jong-un-chairs-workers-party-plenary-meeting-2027-nuclear-kcna-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T03:27:00+05:00</news:publication_date>
-      <news:title>كيم جونغ أون يترأس اجتماعاً حزبياً مهماً في كوريا الشمالية حول خطط 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/quest-diagnostics-data-breach-2-45-million-people-laboratory-system-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T03:27:00+05:00</news:publication_date>
-      <news:title>Quest Diagnostics Data Breach Exposes 2.45 Million People&#x27;s Records</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/quest-diagnostics-data-breach-2-45-million-people-laboratory-system-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T03:27:00+05:00</news:publication_date>
-      <news:title>کوئسٹ ڈائیگناسٹکس کے ڈیٹا کی خلاف ورزی سے 24.5 لاکھ افراد کے ریکارڈ متاثر</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/quest-diagnostics-data-breach-2-45-million-people-laboratory-system-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T03:27:00+05:00</news:publication_date>
-      <news:title>क्वेस्ट डायग्नोस्टिक्स डेटा उल्लंघन से 24.5 लाख लोगों के रिकॉर्ड प्रभावित</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/quest-diagnostics-data-breach-2-45-million-people-laboratory-system-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T03:27:00+05:00</news:publication_date>
-      <news:title>اختراق بيانات كويست دياغنوستكس يعرض سجلات 2.45 مليون شخص للخطر</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/brazil-distributes-mpox-vaccine-doses-requests-127000-more-paho-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T03:27:00+05:00</news:publication_date>
-      <news:title>Brazil Starts Mpox Vaccine Rollout, Seeks 127,000 More Doses</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/brazil-distributes-mpox-vaccine-doses-requests-127000-more-paho-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T03:27:00+05:00</news:publication_date>
-      <news:title>برازیل میں ایم پاکس ویکسین کی تقسیم شروع، مزید 127,000 خوراکوں کی درخواست</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/brazil-distributes-mpox-vaccine-doses-requests-127000-more-paho-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T03:27:00+05:00</news:publication_date>
-      <news:title>ब्राजील में एमपॉक्स टीके का वितरण शुरू, 127,000 और खुराकों का अनुरोध</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/brazil-distributes-mpox-vaccine-doses-requests-127000-more-paho-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T03:27:00+05:00</news:publication_date>
-      <news:title>البرازيل تبدأ توزيع لقاح جدري القردة وتطلب 127 ألف جرعة إضافية</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/aid-groups-gaza-aid-curbs-persist-new-israeli-government-eisenkot-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:57:00+05:00</news:publication_date>
-      <news:title>Aid Groups Say Gaza Aid Curbs Persist Under New Israeli Government</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/aid-groups-gaza-aid-curbs-persist-new-israeli-government-eisenkot-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:57:00+05:00</news:publication_date>
-      <news:title>امدادی گروپوں کے مطابق نئی اسرائیلی حکومت میں بھی غزہ امداد پر پابندیاں برقرار</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/aid-groups-gaza-aid-curbs-persist-new-israeli-government-eisenkot-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:57:00+05:00</news:publication_date>
-      <news:title>सहायता समूहों के अनुसार नई इजरायली सरकार में भी गाजा सहायता पर रोक जारी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/aid-groups-gaza-aid-curbs-persist-new-israeli-government-eisenkot-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:57:00+05:00</news:publication_date>
-      <news:title>جماعات إغاثة: قيود المساعدات إلى غزة مستمرة في ظل الحكومة الإسرائيلية الجديدة</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/ukraine-president-zelenskiy-keep-pushing-us-defence-support-rubio-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:57:00+05:00</news:publication_date>
-      <news:title>Ukraine&#x27;s Zelenskiy Vows to Keep Pushing for US Defence Support</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/ukraine-president-zelenskiy-keep-pushing-us-defence-support-rubio-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:57:00+05:00</news:publication_date>
-      <news:title>یوکرین کے زیلنسکی کا امریکی دفاعی مدد کے لیے دباؤ جاری رکھنے کا عزم</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/ukraine-president-zelenskiy-keep-pushing-us-defence-support-rubio-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:57:00+05:00</news:publication_date>
-      <news:title>यूक्रेन के जेलेंस्की का अमेरिकी रक्षा मदद के लिए दबाव जारी रखने का संकल्प</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/ukraine-president-zelenskiy-keep-pushing-us-defence-support-rubio-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:57:00+05:00</news:publication_date>
-      <news:title>زيلينسكي يتعهد بمواصلة الضغط للحصول على دعم دفاعي أمريكي</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/sudan-seeks-automatic-2030-world-cup-berth-humanitarian-grounds-fifa-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:57:00+05:00</news:publication_date>
-      <news:title>Sudan Seeks Automatic 2030 World Cup Place on Humanitarian Grounds</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/sudan-seeks-automatic-2030-world-cup-berth-humanitarian-grounds-fifa-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:57:00+05:00</news:publication_date>
-      <news:title>سوڈان نے انسانی بنیادوں پر 2030 ورلڈ کپ میں خودکار جگہ مانگ لی</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/sudan-seeks-automatic-2030-world-cup-berth-humanitarian-grounds-fifa-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:57:00+05:00</news:publication_date>
-      <news:title>सूडान ने मानवीय आधार पर 2030 विश्व कप में स्वतः जगह मांगी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/sudan-seeks-automatic-2030-world-cup-berth-humanitarian-grounds-fifa-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:57:00+05:00</news:publication_date>
-      <news:title>السودان يطلب مقعداً تلقائياً في كأس العالم 2030 لأسباب إنسانية</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/us-judge-blocks-trump-policy-holding-migrants-guantanamo-bay-sooknanan-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:31:00+05:00</news:publication_date>
-      <news:title>US Judge Blocks Trump Policy Holding Migrants at Guantanamo Bay</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/us-judge-blocks-trump-policy-holding-migrants-guantanamo-bay-sooknanan-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:31:00+05:00</news:publication_date>
-      <news:title>امریکی جج نے گوانتانامو میں تارکین وطن رکھنے کی ٹرمپ پالیسی روک دی</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/us-judge-blocks-trump-policy-holding-migrants-guantanamo-bay-sooknanan-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:31:00+05:00</news:publication_date>
-      <news:title>अमेरिकी जज ने ग्वांतानामो में प्रवासी रखने की ट्रंप नीति रोकी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/us-judge-blocks-trump-policy-holding-migrants-guantanamo-bay-sooknanan-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:31:00+05:00</news:publication_date>
-      <news:title>قاضية أمريكية توقف سياسة ترامب لاحتجاز مهاجرين في غوانتانامو</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/us-current-account-deficit-widens-361-billion-third-quarter-ai-imports-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:31:00+05:00</news:publication_date>
-      <news:title>US Current Account Deficit Widens Sharply as AI Imports Surge</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/us-current-account-deficit-widens-361-billion-third-quarter-ai-imports-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:31:00+05:00</news:publication_date>
-      <news:title>امریکہ کا کرنٹ اکاؤنٹ خسارہ AI درآمدات بڑھنے سے تیزی سے وسیع</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/us-current-account-deficit-widens-361-billion-third-quarter-ai-imports-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:31:00+05:00</news:publication_date>
-      <news:title>अमेरिका का चालू खाता घाटा AI आयात बढ़ने से तेजी से चौड़ा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/us-current-account-deficit-widens-361-billion-third-quarter-ai-imports-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:31:00+05:00</news:publication_date>
-      <news:title>عجز الحساب الجاري الأمريكي يتسع بشدة مع قفزة واردات الذكاء الاصطناعي</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/us-senate-passes-farm-bill-88-9-year-round-e15-ethanol-gasoline-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:31:00+05:00</news:publication_date>
-      <news:title>US Senate Passes Farm Bill Allowing Year-Round E15 Fuel Sales</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/us-senate-passes-farm-bill-88-9-year-round-e15-ethanol-gasoline-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:31:00+05:00</news:publication_date>
-      <news:title>امریکی سینیٹ نے سال بھر E15 ایندھن فروخت والا فارم بل منظور کیا</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/us-senate-passes-farm-bill-88-9-year-round-e15-ethanol-gasoline-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:31:00+05:00</news:publication_date>
-      <news:title>अमेरिकी सीनेट ने साल भर E15 ईंधन बिक्री वाला कृषि बिल पास किया</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/us-senate-passes-farm-bill-88-9-year-round-e15-ethanol-gasoline-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:31:00+05:00</news:publication_date>
-      <news:title>مجلس الشيوخ الأمريكي يقر مشروع الزراعة ويسمح ببيع وقود E15 طوال العام</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/russia-fuel-subsidies-head-record-high-war-strains-budget-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:02:00+05:00</news:publication_date>
-      <news:title>Russia Fuel Subsidies Head for Record as War Strains Budget Now</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/russia-fuel-subsidies-head-record-high-war-strains-budget-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:02:00+05:00</news:publication_date>
-      <news:title>روس کی ایندھن سبسڈی ریکارڈ کی طرف، جنگ سے بجٹ پر دباؤ بڑھ گیا</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/russia-fuel-subsidies-head-record-high-war-strains-budget-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:02:00+05:00</news:publication_date>
-      <news:title>रूस की ईंधन सब्सिडी रिकॉर्ड की ओर, युद्ध से बजट पर दबाव बढ़ा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/russia-fuel-subsidies-head-record-high-war-strains-budget-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:02:00+05:00</news:publication_date>
-      <news:title>دعم الوقود في روسيا يتجه لرقم قياسي والحرب تضغط على الميزانية</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/pakistan-current-account-158-million-deficit-november-state-bank-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:02:00+05:00</news:publication_date>
-      <news:title>Pakistan Current Account Slips to $158 Million November Deficit</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/pakistan-current-account-158-million-deficit-november-state-bank-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:02:00+05:00</news:publication_date>
-      <news:title>پاکستان کا کرنٹ اکاؤنٹ نومبر میں 158 ملین ڈالر خسارے میں چلا گیا</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/pakistan-current-account-158-million-deficit-november-state-bank-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:02:00+05:00</news:publication_date>
-      <news:title>पाकिस्तान का चालू खाता नवंबर में 158 मिलियन डॉलर घाटे में गया</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/pakistan-current-account-158-million-deficit-november-state-bank-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:02:00+05:00</news:publication_date>
-      <news:title>الحساب الجاري في باكستان يتحول إلى عجز 158 مليون دولار في نوفمبر</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/los-angeles-port-nears-annual-cargo-record-us-china-trade-truce-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:02:00+05:00</news:publication_date>
-      <news:title>Los Angeles Port Nears Cargo Record After US-China Trade Truce</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/los-angeles-port-nears-annual-cargo-record-us-china-trade-truce-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:02:00+05:00</news:publication_date>
-      <news:title>لاس اینجلس بندرگاہ امریکہ چین تجارتی جنگ بندی کے بعد ریکارڈ کے قریب</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/los-angeles-port-nears-annual-cargo-record-us-china-trade-truce-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:02:00+05:00</news:publication_date>
-      <news:title>लॉस एंजिल्स बंदरगाह अमेरिका-चीन व्यापार युद्धविराम के बाद रिकॉर्ड के करीब</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/los-angeles-port-nears-annual-cargo-record-us-china-trade-truce-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:02:00+05:00</news:publication_date>
-      <news:title>ميناء لوس أنجلوس يقترب من رقم قياسي بعد هدنة التجارة الأمريكية الصينية</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/us-lawmakers-press-fifa-netflix-world-cup-broadcast-deal-paywall-access-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T01:27:00+05:00</news:publication_date>
-      <news:title>US Lawmakers Press FIFA Over Netflix World Cup Paywall Deal Now</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/us-lawmakers-press-fifa-netflix-world-cup-broadcast-deal-paywall-access-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T01:27:00+05:00</news:publication_date>
-      <news:title>امریکی قانون سازوں کا فیفا سے نیٹ فلکس ورلڈ کپ معاہدے پر سوال</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/us-lawmakers-press-fifa-netflix-world-cup-broadcast-deal-paywall-access-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T01:27:00+05:00</news:publication_date>
-      <news:title>अमेरिकी सांसदों ने FIFA से नेटफ्लिक्स वर्ल्ड कप डील पर सवाल किए</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/us-lawmakers-press-fifa-netflix-world-cup-broadcast-deal-paywall-access-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T01:27:00+05:00</news:publication_date>
-      <news:title>مشرعون أمريكيون يضغطون على فيفا بشأن صفقة نتفليكس لكأس العالم</news:title>
     </news:news>
   </url>
 </urlset>
