@@ -52,7 +52,56 @@ a{color:#0b57a4}
 .related h2{font-size:22px;margin:8px 0}
 .related li{margin:0 0 8px;font-size:17px}
 .place{font-size:14px;margin:6px 0}
+/* Article dead-end fix (Haroon order 2026-12-26): key points box,
+   photo related cards + latest list so readers open a second page. */
+.keypoints{background:#0d1220;color:#f2f4f8;border-inline-start:5px solid #c8102e;
+border-radius:6px;padding:14px 18px 10px;margin:16px 0}
+.keypoints h2{font-size:15px;margin:0 0 8px;text-transform:uppercase;letter-spacing:1px;color:#e8b13c}
+.keypoints ul{margin:0;padding-inline-start:20px}
+.keypoints li{font-size:16.5px;line-height:1.55;margin:0 0 7px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:10px 0 4px}
+.card{display:block;text-decoration:none;color:#16181d;border:1px solid #e3e3de;
+border-radius:8px;overflow:hidden;background:#fff}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#0d1220}
+.card .ct{display:block;font-size:16.5px;font-weight:bold;line-height:1.35;padding:10px 12px 4px}
+.card .cm{display:block;font-size:12.5px;color:#777;padding:0 12px 10px}
+.latest{border-top:1px solid #ddd;margin-top:22px;padding-top:8px}
+.latest h2{font-size:22px;margin:8px 0}
+.latest a{display:flex;gap:12px;align-items:center;text-decoration:none;color:#16181d;
+padding:8px 0;border-bottom:1px solid #eee}
+.latest img{width:84px;height:56px;object-fit:cover;border-radius:5px;flex:0 0 auto;background:#0d1220}
+.latest .lt{font-size:16.5px;font-weight:bold;line-height:1.35}
+.latest .lm{display:block;font-size:12.5px;color:#777;font-weight:normal;margin-top:2px}
+@media (max-width:560px){.cards{grid-template-columns:1fr 1fr;gap:10px}
+.card .ct{font-size:15px}.latest img{width:72px;height:48px}}
+/* Trust + freshness + follow/share (Haroon order 2026-12-26) */
+.byline{display:flex;gap:12px;align-items:center;border-top:1px solid #ddd;
+border-bottom:1px solid #ddd;padding:10px 0;margin:14px 0}
+.byline img{width:42px;height:42px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.byline .who{font-size:15.5px;font-weight:bold;color:#16181d}
+.byline .when{font-size:13.5px;color:#666;margin-top:2px}
+.byline .reltime{color:#c8102e;font-weight:bold}
+.byline .src{font-size:13.5px;color:#444;margin-top:2px}
+.share{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 6px;font-size:14px}
+.share b{color:#444}
+.share a,.follow a{display:inline-block;color:#fff;text-decoration:none;font-weight:bold;
+font-size:14px;padding:8px 14px;border-radius:20px}
+.s-wa{background:#1faa55}.s-fb{background:#1877f2}.s-x{background:#000}
+.follow{background:#0d1220;border-radius:8px;padding:16px 18px;margin:24px 0 6px}
+.follow h2{color:#fff;font-size:19px;margin:0 0 12px}
+.follow .btns{display:flex;flex-wrap:wrap;gap:10px}
+.f-yt{background:#c8102e}
+.follow .ml-embedded{margin-top:14px;background:#fff;border-radius:8px;overflow:hidden}
 </style>
+<!-- MailerLite Universal -->
+<script>
+    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+    ml('account', '2887668');
+</script>
+<!-- End MailerLite Universal -->
 </head>
 <body>
 <header class="site"><a href="https://mhtrendscoop.github.io/"><img src="/mh-trendscoop-logo.jpg" alt="MH Trend Scoop News logo"></a>
@@ -61,8 +110,9 @@ a{color:#0b57a4}
 <span class="cat">Technology</span><div class="place">More in: <a href="/category/tech/">Technology</a> &middot; <a href="/world/uk/">United Kingdom</a></div>
 <h1>Google DeepMind ने AlphaFold Kinome जारी किया, कोशिकाओं के संकेत भेजने के मानचित्र की 150 मिलियन भविष्यवाणियां</h1>
 <p class="dek">AlphaFold 3 पर बना मॉडल भविष्यवाणी करता है कि कौन से काइनेज एंजाइम प्रोटीन को ऑन और ऑफ करते हैं, छह प्रजातियों की भविष्यवाणियां AlphaFold Database में गैर-वाणिज्यिक शोध के लिए मुफ्त जारी की गईं।</p>
-<div class="meta">प्रकाशित: <time datetime="2026-12-11T21:57:00+05:00">Dec 11, 2026 · 21:57 PKT PKT</time>
- &middot; MH Trend Scoop News — Technology Desk · Editor: Malik Haroon</div>
+<div class="byline"><img src="/mh-trendscoop-logo.jpg" alt="MH Trend Scoop News logo" loading="lazy"><div><div class="who">लेखक MH Trend Scoop News टीम &mdash; Technology Desk &middot; Editor: Malik Haroon</div><div class="when">प्रकाशित: <time class="ltime" datetime="2026-12-11T21:57:00+05:00">Dec 11, 2026 · 21:57 PKT</time> <span class="reltime" data-ts="1797008220"></span></div><div class="src">स्रोत: Google DeepMind / EMBL-EBI — Dec 10, 2026</div></div></div>
+<div class="share"><b>यह खबर शेयर करें:</b><a class="s-wa" href="https://wa.me/?text=Google%20DeepMind%20%E0%A4%A8%E0%A5%87%20AlphaFold%20Kinome%20%E0%A4%9C%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%95%E0%A4%BF%E0%A4%AF%E0%A4%BE%2C%20%E0%A4%95%E0%A5%8B%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%93%E0%A4%82%20%E0%A4%95%E0%A5%87%20%E0%A4%B8%E0%A4%82%E0%A4%95%E0%A5%87%E0%A4%A4%20%E0%A4%AD%E0%A5%87%E0%A4%9C%E0%A4%A8%E0%A5%87%20%E0%A4%95%E0%A5%87%20%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A4%9A%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B0%20%E0%A4%95%E0%A5%80%20150%20%E0%A4%AE%E0%A4%BF%E0%A4%B2%E0%A4%BF%E0%A4%AF%E0%A4%A8%20%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%B5%E0%A4%BE%E0%A4%A3%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%82%20https%3A%2F%2Fmhtrendscoop.github.io%2Fhi%2Fnews%2Fgoogle-deepmind-alphafold-kinome-150-million-kinase-predictions-cell-signaling%2F" target="_blank" rel="noopener">WhatsApp</a><a class="s-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmhtrendscoop.github.io%2Fhi%2Fnews%2Fgoogle-deepmind-alphafold-kinome-150-million-kinase-predictions-cell-signaling%2F" target="_blank" rel="noopener">Facebook</a><a class="s-x" href="https://x.com/intent/tweet?text=Google%20DeepMind%20%E0%A4%A8%E0%A5%87%20AlphaFold%20Kinome%20%E0%A4%9C%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%95%E0%A4%BF%E0%A4%AF%E0%A4%BE%2C%20%E0%A4%95%E0%A5%8B%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%93%E0%A4%82%20%E0%A4%95%E0%A5%87%20%E0%A4%B8%E0%A4%82%E0%A4%95%E0%A5%87%E0%A4%A4%20%E0%A4%AD%E0%A5%87%E0%A4%9C%E0%A4%A8%E0%A5%87%20%E0%A4%95%E0%A5%87%20%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A4%9A%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B0%20%E0%A4%95%E0%A5%80%20150%20%E0%A4%AE%E0%A4%BF%E0%A4%B2%E0%A4%BF%E0%A4%AF%E0%A4%A8%20%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%B5%E0%A4%BE%E0%A4%A3%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%82%20https%3A%2F%2Fmhtrendscoop.github.io%2Fhi%2Fnews%2Fgoogle-deepmind-alphafold-kinome-150-million-kinase-predictions-cell-signaling%2F" target="_blank" rel="noopener">X</a></div>
+<div class="keypoints"><h2>मुख्य बिंदु</h2><ul><li>10 दिसंबर को घोषित डेटासेट छह प्रजातियों पर है — मानव, चूहा, फल मक्खी, नेमाटोड कीड़ा, बडिंग खमीर और फिशन खमीर — और CC-BY-NC लाइसेंस के तहत शैक्षणिक, गैर-वाणिज्यिक उपयोग के लिए मुफ्त उपलब्ध है। मॉडल काइनेज, पूर्ण लक्ष्य प्रोटीन और…</li><li>DeepMind का कहना है कि वैज्ञानिक अब भी नहीं जानते कि प्रजातियों में ज्ञात प्रोटीन फॉस्फोराइलेशन स्थलों के 95 प्रतिशत से अधिक पर फॉस्फेट टैग कौन सा काइनेज लगाता है। यह अंतर भरने से शोधकर्ताओं को अमानचित्रित कोशिकीय मार्ग समझने और…</li><li>DeepMind के अनुसार मॉडल ने परीक्षण किए गए मानव स्थलों पर ज्ञात काइनेज को आम तौर पर 372 उम्मीदवारों में पहले 12 में रखा, वेट-लैब पेप्टाइड स्क्रीन से बेहतर, और जीवित कोशिका सत्यापन के एक उदाहरण में Francis Crick Institute के…</li></ul></div>
 <figure><img src="https://images.pexels.com/photos/4031418/pexels-photo-4031418.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop" alt="A scientist in blue gloves examining a sample under a microscope beside test tubes in a laboratory (file photo)" loading="lazy"><figcaption>File photo: A scientist examines a sample under a microscope in a laboratory. Google DeepMind released AlphaFold Kinome with 150 million predictions mapping how cells send signals. (Pexels — illustrative.)</figcaption></figure>
 <article>
 <p>SUMMARY: Google DeepMind ने AlphaFold Kinome जारी किया है, AlphaFold 3 पर बना मॉडल जो भविष्यवाणी करता है कि कौन से काइनेज एंजाइम प्रोटीन पर फॉस्फेट टैग लगाते हैं, वे स्विच जिनसे कोशिकाएं बढ़ने, विभाजित होने या डीएनए मरम्मत जैसे संकेत भेजती हैं। EMBL के यूरोपीय बायोइंफॉर्मेटिक्स संस्थान के साथ इसने AlphaFold Database में 150 मिलियन से अधिक भविष्यवाणियां प्रकाशित कीं।</p>
@@ -72,12 +122,14 @@ a{color:#0b57a4}
 <p>What happens next: फिलहाल केवल पहले से गणना की गई भविष्यवाणियां सार्वजनिक हैं — मॉडल कोड और वेट्स टीम के प्रीप्रिंट की समकक्ष समीक्षा की प्रतीक्षा में हैं, इसलिए स्वतंत्र लैब अभी रैंकिंग दोबारा नहीं बना सकतीं। ये भविष्यवाणियां शोध परिकल्पनाएं हैं जो प्रयोगों के लिए उम्मीदवार सीमित करती हैं, प्रयोगात्मक रूप से पुष्ट अंतःक्रियाएं नहीं।</p>
 <p>Source: Google DeepMind / EMBL-EBI</p>
 </article>
-
-<nav class="related"><h2>संबंधित खबरें</h2><ul><li><a href="https://mhtrendscoop.github.io/hi/news/japan-mynaportal-cyberattack-may-expose-data-300000-people-digital-agency/">जापान: साइबर हमले से 300,000 लोगों का डेटा उजागर होने का डर</a></li><li><a href="https://mhtrendscoop.github.io/hi/news/softbank-puts-sb-energy-ipo-on-hold-ohio-openai-campus-bloomberg/">सॉफ्टबैंक ने SB एनर्जी का IPO रोका, रिपोर्टें; शेयर गिरे</a></li><li><a href="https://mhtrendscoop.github.io/hi/news/china-vows-retaliation-us-ai-chip-export-controls-chaos-dawn/">चीन ने अमेरिकी AI चिप निर्यात पाबंदियों पर जवाबी कार्रवाई की चेतावनी दी</a></li><li><a href="https://mhtrendscoop.github.io/hi/news/hackers-stole-card-payment-data-italy-nexi-cyber-incident-reuters/">हैकर्स ने इटली की नेक्सी से कार्ड भुगतान डेटा चुराया, कंपनी</a></li></ul></nav>
+<div class="follow"><h2>रोज़ाना अपडेट के लिए MH Trend Scoop News को फॉलो करें</h2><div class="btns"><a class="s-wa" href="https://whatsapp.com/channel/0029VbERaaaAO7RKWQEuZS0f" target="_blank" rel="noopener">WhatsApp चैनल जॉइन करें</a><a class="s-fb" href="https://www.facebook.com/MHTrendScoopNews" target="_blank" rel="noopener">Facebook पर फॉलो करें</a><a class="f-yt" href="https://www.youtube.com/@MHTrendScoopNews" target="_blank" rel="noopener">YouTube पर सब्सक्राइब करें</a></div><div class="ml-embedded" data-form="q6dPaC"></div></div>
+<nav class="related"><h2>संबंधित खबरें</h2><div class="cards"><a class="card" href="https://mhtrendscoop.github.io/hi/news/france-halts-online-fine-payments-hack-claims-2-7-million-records-aa/"><img src="/images/img-003.webp" alt="" loading="lazy"><span class="ct">फ्रांस ने हैक के दावे पर ऑनलाइन जुर्माना भुगतान रोका, 27 लाख रिकॉर्ड</span><span class="cm">Technology &middot; Dec 26, 2026 · 13:42 PKT</span></a><a class="card" href="https://mhtrendscoop.github.io/hi/news/new-york-data-centres-70-percent-renewable-power-2040-hochul-law/"><img src="/images/img-009.webp" alt="" loading="lazy"><span class="ct">न्यूयॉर्क कानून ने बड़े डेटा सेंटरों को 70% नवीकरणीय बिजली पर मजबूर किया</span><span class="cm">Technology &middot; Dec 26, 2026 · 12:10 PKT</span></a><a class="card" href="https://mhtrendscoop.github.io/hi/news/japan-mynaportal-cyberattack-may-expose-data-300000-people-digital-agency/"><img src="/images/img-043.webp" alt="" loading="lazy"><span class="ct">जापान: साइबर हमले से 300,000 लोगों का डेटा उजागर होने का डर</span><span class="cm">Technology &middot; Dec 26, 2026 · 05:01 PKT</span></a><a class="card" href="https://mhtrendscoop.github.io/hi/news/softbank-puts-sb-energy-ipo-on-hold-ohio-openai-campus-bloomberg/"><img src="/images/img-065.webp" alt="" loading="lazy"><span class="ct">सॉफ्टबैंक ने SB एनर्जी का IPO रोका, रिपोर्टें; शेयर गिरे</span><span class="cm">Technology &middot; Dec 26, 2026 · 00:28 PKT</span></a></div></nav>
+<nav class="latest"><h2>ताज़ा खबरें</h2><a href="https://mhtrendscoop.github.io/hi/news/japan-approves-160-trillion-yen-growth-plan-chips-ai-asahi/"><img src="/images/img-002.webp" alt="" loading="lazy"><span class="lt">जापान ने चिप्स, एआई और रोबोट के लिए 160 खरब येन की योजना मंजूर की<span class="lm">Business &middot; Dec 26, 2026 · 13:42 PKT</span></span></a><a href="https://mhtrendscoop.github.io/hi/news/four-terrorists-killed-bannu-lakki-marwat-operations-asi-martyred-dawn/"><img src="/images/img-004.webp" alt="" loading="lazy"><span class="lt">बन्नू और लक्की मरावत अभियानों में चार आतंकवादी मारे गए, एएसआई शहीद<span class="lm">Pakistan &middot; Dec 26, 2026 · 13:42 PKT</span></span></a><a href="https://mhtrendscoop.github.io/hi/news/bangladesh-measles-epidemic-kills-nearly-1400-vaccine-gaps-gavi/"><img src="/images/img-005.webp" alt="" loading="lazy"><span class="lt">बांग्लादेश में खसरा महामारी से करीब 1,400 मौतें, टीकाकरण की कमी उजागर<span class="lm">World &middot; Dec 26, 2026 · 13:10 PKT</span></span></a><a href="https://mhtrendscoop.github.io/hi/news/uk-bans-unlicensed-gambling-sponsors-sport-august-2027-dcms/"><img src="/images/img-006.webp" alt="" loading="lazy"><span class="lt">ब्रिटेन ने अगस्त 2027 से बिना लाइसेंस वाले जुआ प्रायोजकों पर रोक लगाई<span class="lm">Sports &middot; Dec 26, 2026 · 13:10 PKT</span></span></a><a href="https://mhtrendscoop.github.io/hi/news/peshawar-police-repulse-night-attack-mattani-police-station-dawn/"><img src="/images/img-007.webp" alt="" loading="lazy"><span class="lt">पेशावर पुलिस ने मतनी थाने पर रात के हमले को नाकाम किया<span class="lm">Pakistan &middot; Dec 26, 2026 · 13:10 PKT</span></span></a></nav>
 <nav class="langs">Guides &amp; explainers: <a href="/guides/us-election-guide/">US Election Guide</a> &middot; <a href="/guides/pakistan-economy-explained/">Pakistan Economy Explained</a> &middot; <a href="/guides/middle-east-conflict-explained/">Middle East Conflict Explained</a> &middot; <a href="/guides/ai-companies-guide/">AI Companies Guide</a> &middot; <a href="/guides/world-leaders/">World Leaders</a> &middot; <a href="/guides/major-tech-companies/">Major Tech Companies</a> &middot; <a href="/guides/beginners-guide-to-affiliate-marketing/">Beginner&#x27;s Guide to Affiliate Marketing</a> &middot; <a href="/guides/systemeio-review/">Systeme.io Review 2026</a> &middot; <a href="/guides/systemeio-free-plan-explained/">Systeme.io Free Plan Explained</a> &middot; <a href="/guides/systemeio-vs-mailchimp-getresponse/">Systeme.io vs Mailchimp vs GetResponse</a></nav><nav class="langs"><a href="/guides/">MH Tech &amp; Digital Guides</a> &middot; <a href="/guides/how-to-create-a-website/">How to Create a Website</a> &middot; <a href="/guides/domain-vs-web-hosting/">Domain vs Web Hosting</a> &middot; <a href="/guides/what-is-web-hosting/">What Is Web Hosting?</a> &middot; <a href="/guides/why-time-zones-exist-how-date-line-works/">Why Time Zones Exist</a> &middot; <a href="/guides/why-is-wifi-weak-in-some-rooms/">Why Wi-Fi Is Weak in Some Rooms</a> &middot; <a href="/guides/why-world-maps-distort-country-sizes/">Why World Maps Distort Country Sizes</a></nav>
 <nav class="langs"><a href="https://mhtrendscoop.github.io/news/google-deepmind-alphafold-kinome-150-million-kinase-predictions-cell-signaling/">English</a> &middot; <a href="https://mhtrendscoop.github.io/ur/news/google-deepmind-alphafold-kinome-150-million-kinase-predictions-cell-signaling/">اردو</a> &middot; <a href="https://mhtrendscoop.github.io/ar/news/google-deepmind-alphafold-kinome-150-million-kinase-predictions-cell-signaling/">العربية</a></nav>
 <p><a href="https://mhtrendscoop.github.io/">ताज़ा खबरें MH Trend Scoop News होम पेज पर पढ़ें</a></p>
+<script>(function(){var L='hi-IN';document.querySelectorAll('.reltime').forEach(function(e){var d=(Date.now()/1000-+e.dataset.ts),a=Math.abs(d),u,v;if(a<3600){v=Math.max(1,Math.round(a/60));u='minute'}else if(a<86400){v=Math.round(a/3600);u='hour'}else{v=Math.round(a/86400);u='day'}try{e.textContent='('+new Intl.RelativeTimeFormat(L,{numeric:'auto'}).format(-v,u)+')'}catch(x){}});document.querySelectorAll('time.ltime').forEach(function(e){try{e.textContent=new Intl.DateTimeFormat(L,{dateStyle:'medium',timeStyle:'short'}).format(new Date(e.dateTime))}catch(x){}});})();</script>
 </main>
-<footer class="site"><a href="/about/">About Us</a><a href="/authors/">Our Team</a><a href="/editorial-policy/">Editorial Policy</a><a href="/corrections-policy/">Corrections Policy</a><a href="/fact-checking-policy/">Fact-Checking Policy</a><a href="/source-policy/">Source Policy</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-use/">Terms of Use</a><a href="/contact/">Contact Us</a><a href="/advertise-with-us/">Advertise With Us</a><div style="margin-top:10px">&copy; MH Trend Scoop News, Vehari, Punjab, Pakistan</div></footer>
+<footer class="site"><a href="/about/">About Us</a><a href="/authors/">Our Team</a><a href="/editorial-policy/">Editorial Policy</a><a href="/corrections-policy/">Corrections Policy</a><a href="/fact-checking-policy/">Fact-Checking Policy</a><a href="/source-policy/">Source Policy</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-use/">Terms of Use</a><a href="/contact/">Contact Us</a><a href="/advertise-with-us/">Advertise With Us</a><a href="/sponsored-content-policy/">Sponsored Content Policy</a><div style="margin-top:10px">&copy; MH Trend Scoop News, Vehari, Punjab, Pakistan</div></footer>
 </body>
 </html>

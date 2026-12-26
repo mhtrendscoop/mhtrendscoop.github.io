@@ -52,7 +52,56 @@ a{color:#0b57a4}
 .related h2{font-size:22px;margin:8px 0}
 .related li{margin:0 0 8px;font-size:17px}
 .place{font-size:14px;margin:6px 0}
+/* Article dead-end fix (Haroon order 2026-12-26): key points box,
+   photo related cards + latest list so readers open a second page. */
+.keypoints{background:#0d1220;color:#f2f4f8;border-inline-start:5px solid #c8102e;
+border-radius:6px;padding:14px 18px 10px;margin:16px 0}
+.keypoints h2{font-size:15px;margin:0 0 8px;text-transform:uppercase;letter-spacing:1px;color:#e8b13c}
+.keypoints ul{margin:0;padding-inline-start:20px}
+.keypoints li{font-size:16.5px;line-height:1.55;margin:0 0 7px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:10px 0 4px}
+.card{display:block;text-decoration:none;color:#16181d;border:1px solid #e3e3de;
+border-radius:8px;overflow:hidden;background:#fff}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#0d1220}
+.card .ct{display:block;font-size:16.5px;font-weight:bold;line-height:1.35;padding:10px 12px 4px}
+.card .cm{display:block;font-size:12.5px;color:#777;padding:0 12px 10px}
+.latest{border-top:1px solid #ddd;margin-top:22px;padding-top:8px}
+.latest h2{font-size:22px;margin:8px 0}
+.latest a{display:flex;gap:12px;align-items:center;text-decoration:none;color:#16181d;
+padding:8px 0;border-bottom:1px solid #eee}
+.latest img{width:84px;height:56px;object-fit:cover;border-radius:5px;flex:0 0 auto;background:#0d1220}
+.latest .lt{font-size:16.5px;font-weight:bold;line-height:1.35}
+.latest .lm{display:block;font-size:12.5px;color:#777;font-weight:normal;margin-top:2px}
+@media (max-width:560px){.cards{grid-template-columns:1fr 1fr;gap:10px}
+.card .ct{font-size:15px}.latest img{width:72px;height:48px}}
+/* Trust + freshness + follow/share (Haroon order 2026-12-26) */
+.byline{display:flex;gap:12px;align-items:center;border-top:1px solid #ddd;
+border-bottom:1px solid #ddd;padding:10px 0;margin:14px 0}
+.byline img{width:42px;height:42px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.byline .who{font-size:15.5px;font-weight:bold;color:#16181d}
+.byline .when{font-size:13.5px;color:#666;margin-top:2px}
+.byline .reltime{color:#c8102e;font-weight:bold}
+.byline .src{font-size:13.5px;color:#444;margin-top:2px}
+.share{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 6px;font-size:14px}
+.share b{color:#444}
+.share a,.follow a{display:inline-block;color:#fff;text-decoration:none;font-weight:bold;
+font-size:14px;padding:8px 14px;border-radius:20px}
+.s-wa{background:#1faa55}.s-fb{background:#1877f2}.s-x{background:#000}
+.follow{background:#0d1220;border-radius:8px;padding:16px 18px;margin:24px 0 6px}
+.follow h2{color:#fff;font-size:19px;margin:0 0 12px}
+.follow .btns{display:flex;flex-wrap:wrap;gap:10px}
+.f-yt{background:#c8102e}
+.follow .ml-embedded{margin-top:14px;background:#fff;border-radius:8px;overflow:hidden}
 </style>
+<!-- MailerLite Universal -->
+<script>
+    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+    ml('account', '2887668');
+</script>
+<!-- End MailerLite Universal -->
 </head>
 <body>
 <header class="site"><a href="https://mhtrendscoop.github.io/"><img src="/mh-trendscoop-logo.jpg" alt="MH Trend Scoop News logo"></a>
@@ -61,8 +110,9 @@ a{color:#0b57a4}
 <span class="cat">World</span><div class="place">More in: <a href="/category/world/">World</a> &middot; <a href="/world/colombia/">Colombia</a></div>
 <h1>कोलंबिया में हवाई हमले में एंटिओक्विया में गल्फ क्लैन के कम से कम 10 सदस्य मारे गए</h1>
 <p class="dek">कोलंबिया के गल्फ क्लैन के कम से कम 10 कथित सदस्य मंगलवार देर रात एंटिओक्विया प्रांत में सैन्य बमबारी में मारे गए, यह अभियान राष्ट्रपति अबेलार्डो दे ला एस्प्रिएला ने अधिकृत किया था।</p>
-<div class="meta">प्रकाशित: <time datetime="2026-12-10T04:18:00+05:00">Dec 10, 2026 · 04:18 PKT PKT</time>
- &middot; MH Trend Scoop News — World News Desk · Editor: Malik Haroon</div>
+<div class="byline"><img src="/mh-trendscoop-logo.jpg" alt="MH Trend Scoop News logo" loading="lazy"><div><div class="who">लेखक MH Trend Scoop News टीम &mdash; World News Desk &middot; Editor: Malik Haroon</div><div class="when">प्रकाशित: <time class="ltime" datetime="2026-12-10T04:18:00+05:00">Dec 10, 2026 · 04:18 PKT</time> <span class="reltime" data-ts="1796858280"></span></div><div class="src">स्रोत: Reuters</div></div></div>
+<div class="share"><b>यह खबर शेयर करें:</b><a class="s-wa" href="https://wa.me/?text=%E0%A4%95%E0%A5%8B%E0%A4%B2%E0%A4%82%E0%A4%AC%E0%A4%BF%E0%A4%AF%E0%A4%BE%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%B9%E0%A4%B5%E0%A4%BE%E0%A4%88%20%E0%A4%B9%E0%A4%AE%E0%A4%B2%E0%A5%87%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%8F%E0%A4%82%E0%A4%9F%E0%A4%BF%E0%A4%93%E0%A4%95%E0%A5%8D%E0%A4%B5%E0%A4%BF%E0%A4%AF%E0%A4%BE%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%97%E0%A4%B2%E0%A5%8D%E0%A4%AB%20%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A5%88%E0%A4%A8%20%E0%A4%95%E0%A5%87%20%E0%A4%95%E0%A4%AE%20%E0%A4%B8%E0%A5%87%20%E0%A4%95%E0%A4%AE%2010%20%E0%A4%B8%E0%A4%A6%E0%A4%B8%E0%A5%8D%E0%A4%AF%20%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%87%20%E0%A4%97%E0%A4%8F%20https%3A%2F%2Fmhtrendscoop.github.io%2Fhi%2Fnews%2Fcolombia-airstrike-kills-10-gulf-clan-members-antioquia%2F" target="_blank" rel="noopener">WhatsApp</a><a class="s-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmhtrendscoop.github.io%2Fhi%2Fnews%2Fcolombia-airstrike-kills-10-gulf-clan-members-antioquia%2F" target="_blank" rel="noopener">Facebook</a><a class="s-x" href="https://x.com/intent/tweet?text=%E0%A4%95%E0%A5%8B%E0%A4%B2%E0%A4%82%E0%A4%AC%E0%A4%BF%E0%A4%AF%E0%A4%BE%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%B9%E0%A4%B5%E0%A4%BE%E0%A4%88%20%E0%A4%B9%E0%A4%AE%E0%A4%B2%E0%A5%87%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%8F%E0%A4%82%E0%A4%9F%E0%A4%BF%E0%A4%93%E0%A4%95%E0%A5%8D%E0%A4%B5%E0%A4%BF%E0%A4%AF%E0%A4%BE%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%97%E0%A4%B2%E0%A5%8D%E0%A4%AB%20%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A5%88%E0%A4%A8%20%E0%A4%95%E0%A5%87%20%E0%A4%95%E0%A4%AE%20%E0%A4%B8%E0%A5%87%20%E0%A4%95%E0%A4%AE%2010%20%E0%A4%B8%E0%A4%A6%E0%A4%B8%E0%A5%8D%E0%A4%AF%20%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%87%20%E0%A4%97%E0%A4%8F%20https%3A%2F%2Fmhtrendscoop.github.io%2Fhi%2Fnews%2Fcolombia-airstrike-kills-10-gulf-clan-members-antioquia%2F" target="_blank" rel="noopener">X</a></div>
+<div class="keypoints"><h2>मुख्य बिंदु</h2><ul><li>यह बमबारी मंगलवार देर रात की गई और इसने इतुआंगो और वाल्डिविया के क्षेत्रों को निशाना बनाया, यह बात मामले से वाकिफ दो सूत्रों ने बुधवार को रॉयटर्स को बताई। कोलंबियाई मीडिया ने बताया कि 10 से 12 लोग मारे गए, जिनमें समूह की जूलियो…</li><li>सेना ने अभी तक आधिकारिक मृत्यु संख्या जारी नहीं की है, और राष्ट्रपति कार्यालय ने कहा है कि समूह के खिलाफ अभियान जारी रहेंगे। यह हमला एंटिओक्विया में कोका उगाने वाले क्षेत्रों पर नियंत्रण रखने वाले आपराधिक समूहों के खिलाफ अभियान…</li></ul></div>
 <figure><img src="https://images.pexels.com/photos/13766896/pexels-photo-13766896.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Aerial view of lakes and green hills in Guatapé, Antioquia, Colombia" loading="lazy"><figcaption>(File photo: Pexels — illustrative.)</figcaption></figure>
 <article>
 <p>SUMMARY (2 lines): कोलंबिया की सेना ने उत्तर-पश्चिमी प्रांत एंटिओक्विया में बमबारी में गल्फ क्लैन के कम से कम 10 कथित सदस्यों को मार गिराया है। यह हमला कोका उगाने वाले उस क्षेत्र को निशाना बनाकर किया गया जिसका उपयोग देश का सबसे बड़ा आपराधिक समूह कोकीन तस्करी से खुद को वित्तपोषित करने के लिए करता है।</p>
@@ -70,12 +120,14 @@ a{color:#0b57a4}
 <p>Latest developments: सेना ने अभी तक आधिकारिक मृत्यु संख्या जारी नहीं की है, और राष्ट्रपति कार्यालय ने कहा है कि समूह के खिलाफ अभियान जारी रहेंगे। यह हमला एंटिओक्विया में कोका उगाने वाले क्षेत्रों पर नियंत्रण रखने वाले आपराधिक समूहों के खिलाफ अभियान का हिस्सा है।</p>
 <p>Source: Reuters.</p>
 </article>
-
-<nav class="related"><h2>संबंधित खबरें</h2><ul><li><a href="https://mhtrendscoop.github.io/hi/news/ecuador-landslides-heavy-rains-kill-17-esmeraldas-reuters/">इक्वाडोर में भूस्खलन से 17 की मौत, अल नीनो बारिश जारी</a></li><li><a href="https://mhtrendscoop.github.io/hi/news/myanmar-leader-min-aung-hlaing-visit-china-december-27-29-reuters/">म्यांमार नेता मिन आंग ह्लाइंग 27-29 दिसंबर चीन जाएंगे</a></li><li><a href="https://mhtrendscoop.github.io/hi/news/us-warship-hershel-williams-spotted-off-cuba-reuters/">अमेरिकी युद्धपोत क्यूबा तट पर दिखा, हमले का डर बढ़ा</a></li><li><a href="https://mhtrendscoop.github.io/hi/news/singapore-airlines-sq406-delhi-flight-returns-changi-cna/">सिंगापुर एयरलाइंस की दिल्ली उड़ान चांगी लौट गई</a></li></ul></nav>
+<div class="follow"><h2>रोज़ाना अपडेट के लिए MH Trend Scoop News को फॉलो करें</h2><div class="btns"><a class="s-wa" href="https://whatsapp.com/channel/0029VbERaaaAO7RKWQEuZS0f" target="_blank" rel="noopener">WhatsApp चैनल जॉइन करें</a><a class="s-fb" href="https://www.facebook.com/MHTrendScoopNews" target="_blank" rel="noopener">Facebook पर फॉलो करें</a><a class="f-yt" href="https://www.youtube.com/@MHTrendScoopNews" target="_blank" rel="noopener">YouTube पर सब्सक्राइब करें</a></div><div class="ml-embedded" data-form="q6dPaC"></div></div>
+<nav class="related"><h2>संबंधित खबरें</h2><div class="cards"><a class="card" href="https://mhtrendscoop.github.io/hi/news/bangladesh-measles-epidemic-kills-nearly-1400-vaccine-gaps-gavi/"><img src="/images/img-005.webp" alt="" loading="lazy"><span class="ct">बांग्लादेश में खसरा महामारी से करीब 1,400 मौतें, टीकाकरण की कमी उजागर</span><span class="cm">World &middot; Dec 26, 2026 · 13:10 PKT</span></a><a class="card" href="https://mhtrendscoop.github.io/hi/news/israel-reportedly-sets-april-15-2027-deadline-hamas-disarm-gaza-channel13/"><img src="/images/img-008.webp" alt="" loading="lazy"><span class="ct">इज़राइल ने कथित तौर पर हमास को निःशस्त्र करने की 15 अप्रैल की समयसीमा दी</span><span class="cm">World &middot; Dec 26, 2026 · 12:10 PKT</span></a><a class="card" href="https://mhtrendscoop.github.io/hi/news/chad-army-56-soldiers-killed-boko-haram-lake-province-clash-xinhua/"><img src="/images/img-011.webp" alt="" loading="lazy"><span class="ct">चाड सेना ने कहा बोको हराम झड़प में 56 सैनिक मारे गए</span><span class="cm">World &middot; Dec 26, 2026 · 10:37 PKT</span></a><a class="card" href="https://mhtrendscoop.github.io/hi/news/istanbul-court-jails-14-more-municipality-crypto-probe-haberler/"><img src="/images/img-014.webp" alt="" loading="lazy"><span class="ct">इस्तांबुल नगरपालिका क्रिप्टो जांच में 14 और लोग जेल भेजे गए</span><span class="cm">World &middot; Dec 26, 2026 · 09:58 PKT</span></a></div></nav>
+<nav class="latest"><h2>ताज़ा खबरें</h2><a href="https://mhtrendscoop.github.io/hi/news/japan-approves-160-trillion-yen-growth-plan-chips-ai-asahi/"><img src="/images/img-002.webp" alt="" loading="lazy"><span class="lt">जापान ने चिप्स, एआई और रोबोट के लिए 160 खरब येन की योजना मंजूर की<span class="lm">Business &middot; Dec 26, 2026 · 13:42 PKT</span></span></a><a href="https://mhtrendscoop.github.io/hi/news/france-halts-online-fine-payments-hack-claims-2-7-million-records-aa/"><img src="/images/img-003.webp" alt="" loading="lazy"><span class="lt">फ्रांस ने हैक के दावे पर ऑनलाइन जुर्माना भुगतान रोका, 27 लाख रिकॉर्ड<span class="lm">Technology &middot; Dec 26, 2026 · 13:42 PKT</span></span></a><a href="https://mhtrendscoop.github.io/hi/news/four-terrorists-killed-bannu-lakki-marwat-operations-asi-martyred-dawn/"><img src="/images/img-004.webp" alt="" loading="lazy"><span class="lt">बन्नू और लक्की मरावत अभियानों में चार आतंकवादी मारे गए, एएसआई शहीद<span class="lm">Pakistan &middot; Dec 26, 2026 · 13:42 PKT</span></span></a><a href="https://mhtrendscoop.github.io/hi/news/uk-bans-unlicensed-gambling-sponsors-sport-august-2027-dcms/"><img src="/images/img-006.webp" alt="" loading="lazy"><span class="lt">ब्रिटेन ने अगस्त 2027 से बिना लाइसेंस वाले जुआ प्रायोजकों पर रोक लगाई<span class="lm">Sports &middot; Dec 26, 2026 · 13:10 PKT</span></span></a><a href="https://mhtrendscoop.github.io/hi/news/peshawar-police-repulse-night-attack-mattani-police-station-dawn/"><img src="/images/img-007.webp" alt="" loading="lazy"><span class="lt">पेशावर पुलिस ने मतनी थाने पर रात के हमले को नाकाम किया<span class="lm">Pakistan &middot; Dec 26, 2026 · 13:10 PKT</span></span></a></nav>
 <nav class="langs">Guides &amp; explainers: <a href="/guides/us-election-guide/">US Election Guide</a> &middot; <a href="/guides/pakistan-economy-explained/">Pakistan Economy Explained</a> &middot; <a href="/guides/middle-east-conflict-explained/">Middle East Conflict Explained</a> &middot; <a href="/guides/ai-companies-guide/">AI Companies Guide</a> &middot; <a href="/guides/world-leaders/">World Leaders</a> &middot; <a href="/guides/major-tech-companies/">Major Tech Companies</a> &middot; <a href="/guides/beginners-guide-to-affiliate-marketing/">Beginner&#x27;s Guide to Affiliate Marketing</a> &middot; <a href="/guides/systemeio-review/">Systeme.io Review 2026</a> &middot; <a href="/guides/systemeio-free-plan-explained/">Systeme.io Free Plan Explained</a> &middot; <a href="/guides/systemeio-vs-mailchimp-getresponse/">Systeme.io vs Mailchimp vs GetResponse</a></nav><nav class="langs"><a href="/guides/">MH Tech &amp; Digital Guides</a> &middot; <a href="/guides/how-to-create-a-website/">How to Create a Website</a> &middot; <a href="/guides/domain-vs-web-hosting/">Domain vs Web Hosting</a> &middot; <a href="/guides/what-is-web-hosting/">What Is Web Hosting?</a> &middot; <a href="/guides/why-time-zones-exist-how-date-line-works/">Why Time Zones Exist</a> &middot; <a href="/guides/why-is-wifi-weak-in-some-rooms/">Why Wi-Fi Is Weak in Some Rooms</a> &middot; <a href="/guides/why-world-maps-distort-country-sizes/">Why World Maps Distort Country Sizes</a></nav>
 <nav class="langs"><a href="https://mhtrendscoop.github.io/news/colombia-airstrike-kills-10-gulf-clan-members-antioquia/">English</a> &middot; <a href="https://mhtrendscoop.github.io/ur/news/colombia-airstrike-kills-10-gulf-clan-members-antioquia/">اردو</a> &middot; <a href="https://mhtrendscoop.github.io/ar/news/colombia-airstrike-kills-10-gulf-clan-members-antioquia/">العربية</a></nav>
 <p><a href="https://mhtrendscoop.github.io/">ताज़ा खबरें MH Trend Scoop News होम पेज पर पढ़ें</a></p>
+<script>(function(){var L='hi-IN';document.querySelectorAll('.reltime').forEach(function(e){var d=(Date.now()/1000-+e.dataset.ts),a=Math.abs(d),u,v;if(a<3600){v=Math.max(1,Math.round(a/60));u='minute'}else if(a<86400){v=Math.round(a/3600);u='hour'}else{v=Math.round(a/86400);u='day'}try{e.textContent='('+new Intl.RelativeTimeFormat(L,{numeric:'auto'}).format(-v,u)+')'}catch(x){}});document.querySelectorAll('time.ltime').forEach(function(e){try{e.textContent=new Intl.DateTimeFormat(L,{dateStyle:'medium',timeStyle:'short'}).format(new Date(e.dateTime))}catch(x){}});})();</script>
 </main>
-<footer class="site"><a href="/about/">About Us</a><a href="/authors/">Our Team</a><a href="/editorial-policy/">Editorial Policy</a><a href="/corrections-policy/">Corrections Policy</a><a href="/fact-checking-policy/">Fact-Checking Policy</a><a href="/source-policy/">Source Policy</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-use/">Terms of Use</a><a href="/contact/">Contact Us</a><a href="/advertise-with-us/">Advertise With Us</a><div style="margin-top:10px">&copy; MH Trend Scoop News, Vehari, Punjab, Pakistan</div></footer>
+<footer class="site"><a href="/about/">About Us</a><a href="/authors/">Our Team</a><a href="/editorial-policy/">Editorial Policy</a><a href="/corrections-policy/">Corrections Policy</a><a href="/fact-checking-policy/">Fact-Checking Policy</a><a href="/source-policy/">Source Policy</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-use/">Terms of Use</a><a href="/contact/">Contact Us</a><a href="/advertise-with-us/">Advertise With Us</a><a href="/sponsored-content-policy/">Sponsored Content Policy</a><div style="margin-top:10px">&copy; MH Trend Scoop News, Vehari, Punjab, Pakistan</div></footer>
 </body>
 </html>

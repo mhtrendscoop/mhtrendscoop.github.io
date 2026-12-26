@@ -52,7 +52,56 @@ a{color:#0b57a4}
 .related h2{font-size:22px;margin:8px 0}
 .related li{margin:0 0 8px;font-size:17px}
 .place{font-size:14px;margin:6px 0}
+/* Article dead-end fix (Haroon order 2026-12-26): key points box,
+   photo related cards + latest list so readers open a second page. */
+.keypoints{background:#0d1220;color:#f2f4f8;border-inline-start:5px solid #c8102e;
+border-radius:6px;padding:14px 18px 10px;margin:16px 0}
+.keypoints h2{font-size:15px;margin:0 0 8px;text-transform:uppercase;letter-spacing:1px;color:#e8b13c}
+.keypoints ul{margin:0;padding-inline-start:20px}
+.keypoints li{font-size:16.5px;line-height:1.55;margin:0 0 7px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:10px 0 4px}
+.card{display:block;text-decoration:none;color:#16181d;border:1px solid #e3e3de;
+border-radius:8px;overflow:hidden;background:#fff}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#0d1220}
+.card .ct{display:block;font-size:16.5px;font-weight:bold;line-height:1.35;padding:10px 12px 4px}
+.card .cm{display:block;font-size:12.5px;color:#777;padding:0 12px 10px}
+.latest{border-top:1px solid #ddd;margin-top:22px;padding-top:8px}
+.latest h2{font-size:22px;margin:8px 0}
+.latest a{display:flex;gap:12px;align-items:center;text-decoration:none;color:#16181d;
+padding:8px 0;border-bottom:1px solid #eee}
+.latest img{width:84px;height:56px;object-fit:cover;border-radius:5px;flex:0 0 auto;background:#0d1220}
+.latest .lt{font-size:16.5px;font-weight:bold;line-height:1.35}
+.latest .lm{display:block;font-size:12.5px;color:#777;font-weight:normal;margin-top:2px}
+@media (max-width:560px){.cards{grid-template-columns:1fr 1fr;gap:10px}
+.card .ct{font-size:15px}.latest img{width:72px;height:48px}}
+/* Trust + freshness + follow/share (Haroon order 2026-12-26) */
+.byline{display:flex;gap:12px;align-items:center;border-top:1px solid #ddd;
+border-bottom:1px solid #ddd;padding:10px 0;margin:14px 0}
+.byline img{width:42px;height:42px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.byline .who{font-size:15.5px;font-weight:bold;color:#16181d}
+.byline .when{font-size:13.5px;color:#666;margin-top:2px}
+.byline .reltime{color:#c8102e;font-weight:bold}
+.byline .src{font-size:13.5px;color:#444;margin-top:2px}
+.share{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 6px;font-size:14px}
+.share b{color:#444}
+.share a,.follow a{display:inline-block;color:#fff;text-decoration:none;font-weight:bold;
+font-size:14px;padding:8px 14px;border-radius:20px}
+.s-wa{background:#1faa55}.s-fb{background:#1877f2}.s-x{background:#000}
+.follow{background:#0d1220;border-radius:8px;padding:16px 18px;margin:24px 0 6px}
+.follow h2{color:#fff;font-size:19px;margin:0 0 12px}
+.follow .btns{display:flex;flex-wrap:wrap;gap:10px}
+.f-yt{background:#c8102e}
+.follow .ml-embedded{margin-top:14px;background:#fff;border-radius:8px;overflow:hidden}
 </style>
+<!-- MailerLite Universal -->
+<script>
+    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+    ml('account', '2887668');
+</script>
+<!-- End MailerLite Universal -->
 </head>
 <body>
 <header class="site"><a href="https://mhtrendscoop.github.io/"><img src="/mh-trendscoop-logo.jpg" alt="MH Trend Scoop News logo"></a>
@@ -61,8 +110,9 @@ a{color:#0b57a4}
 <span class="cat">Sports</span><div class="place">More in: <a href="/category/sports/">Sports</a> &middot; <a href="/world/india/">India</a></div>
 <h1>Abhishek Sharma&#x27;s 140 powers Punjab to record 582-run T20 match</h1>
 <p class="dek">Abhishek Sharma smashed 140 off 52 balls as Punjab and Mumbai produced 582 runs in Nagpur on Wednesday — the highest match aggregate in men&#x27;s T20 history — with the Punjab captain breaking a string of records along the way.</p>
-<div class="meta">Published: <time datetime="2026-12-03T13:30:00+05:00">Dec 3, 2026 · 13:30 PKT PKT</time>
- &middot; MH Trend Scoop News — Sports Desk · Editor: Malik Haroon</div>
+<div class="byline"><img src="/mh-trendscoop-logo.jpg" alt="MH Trend Scoop News logo" loading="lazy"><div><div class="who">By MH Trend Scoop News Team &mdash; Sports Desk &middot; Editor: Malik Haroon</div><div class="when">Published: <time class="ltime" datetime="2026-12-03T13:30:00+05:00">Dec 3, 2026 · 13:30 PKT</time> <span class="reltime" data-ts="1796286600"></span></div><div class="src">Source: The Times of India / ESPNcricinfo / Sportstar — Dec 3, 2026 · 13:30 PKT</div></div></div>
+<div class="share"><b>Share this story:</b><a class="s-wa" href="https://wa.me/?text=Abhishek%20Sharma%27s%20140%20powers%20Punjab%20to%20record%20582-run%20T20%20match%20https%3A%2F%2Fmhtrendscoop.github.io%2Fnews%2Fabhishek-sharma-140-record-582-run-t20-match%2F" target="_blank" rel="noopener">WhatsApp</a><a class="s-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmhtrendscoop.github.io%2Fnews%2Fabhishek-sharma-140-record-582-run-t20-match%2F" target="_blank" rel="noopener">Facebook</a><a class="s-x" href="https://x.com/intent/tweet?text=Abhishek%20Sharma%27s%20140%20powers%20Punjab%20to%20record%20582-run%20T20%20match%20https%3A%2F%2Fmhtrendscoop.github.io%2Fnews%2Fabhishek-sharma-140-record-582-run-t20-match%2F" target="_blank" rel="noopener">X</a></div>
+<div class="keypoints"><h2>Key Points</h2><ul><li>Punjab captain Abhishek Sharma led the charge in the Syed Mushtaq Ali Trophy Super League clash at the Vidarbha Cricket Association Stadium in Nagpur on Wednesday, 2 December, striking 12 fours and 11 sixes in a 52-ball 140.</li><li>The two sides&#x27; combined 582 runs beat the previous world record of 549, set in the IPL 2024 clash between Sunrisers Hyderabad and Royal Challengers Bengaluru in Bengaluru, by 33 runs.</li><li>The hundred was Abhishek&#x27;s sixth in the Syed Mushtaq Ali Trophy, taking him past Ishan Kishan&#x27;s five as the competition&#x27;s leading century-maker, and his 12th in T20 cricket — the third-most by any batter, behind Chris Gayle&#x27;s 22…</li></ul></div>
 <figure><img src="https://images.pexels.com/photos/28759014/pexels-photo-28759014.jpeg" alt="A cricket batsman in full gear playing a shot on an outdoor field, with the red ball in the air." loading="lazy"><figcaption>A batsman plays a shot during a cricket match. Abhishek Sharma smashed 140 off 52 balls as Punjab and Mumbai produced a record 582 runs in Nagpur. (File photo: Pexels).</figcaption></figure>
 <article>
 <p>What happened: Punjab captain Abhishek Sharma led the charge in the Syed Mushtaq Ali Trophy Super League clash at the Vidarbha Cricket Association Stadium in Nagpur on Wednesday, 2 December, striking 12 fours and 11 sixes in a 52-ball 140. He reached his fifty in 17 balls and his hundred in 38, sharing a 139-run opening stand with Prabhsimran Singh, who made 69 off 29. Punjab piled up 326 for 7 — the second-highest total in the tournament&#x27;s history — before Mumbai were bowled out for 256 in 19.2 overs, giving Punjab a 70-run win.</p>
@@ -71,12 +121,14 @@ a{color:#0b57a4}
 <p>What happens next: Punjab carry the momentum of the record win into the rest of the Super League, while Abhishek — dropped on 104 by Shivam Dube — continues a 2026 in which he has already hit four T20 hundreds, equalling the record for a calendar year.</p>
 <p>Source: The Times of India / ESPNcricinfo / Sportstar.</p>
 </article>
-
-<nav class="related"><h2>Related coverage</h2><ul><li><a href="https://mhtrendscoop.github.io/news/gary-trent-jr-join-blazers-after-bucks-release-reuters/">Gary Trent Jr. to Join Blazers After Bucks Release NBA Guard</a></li><li><a href="https://mhtrendscoop.github.io/news/celtics-rout-heat-131-85-tatum-30-eleventh-straight-win-reuters/">Tatum Scores 30 as Celtics Rout Heat 131-85 for 11th Straight Win</a></li><li><a href="https://mhtrendscoop.github.io/news/chicago-bears-beat-green-bay-packers-21-19-christmas-playoff-reuters/">Bears Beat Packers 21-19 on Christmas to Clinch Playoff Berth</a></li><li><a href="https://mhtrendscoop.github.io/news/eagles-sirianni-regrets-no-targets-zach-ertz-franchise-record-reuters/">Eagles Coach Sirianni Regrets No Targets for Zach Ertz Record</a></li></ul></nav>
+<div class="follow"><h2>Follow MH Trend Scoop News for daily updates</h2><div class="btns"><a class="s-wa" href="https://whatsapp.com/channel/0029VbERaaaAO7RKWQEuZS0f" target="_blank" rel="noopener">Join WhatsApp Channel</a><a class="s-fb" href="https://www.facebook.com/MHTrendScoopNews" target="_blank" rel="noopener">Follow on Facebook</a><a class="f-yt" href="https://www.youtube.com/@MHTrendScoopNews" target="_blank" rel="noopener">Subscribe on YouTube</a></div><div class="ml-embedded" data-form="q6dPaC"></div></div>
+<nav class="related"><h2>Related coverage</h2><div class="cards"><a class="card" href="https://mhtrendscoop.github.io/news/uk-bans-unlicensed-gambling-sponsors-sport-august-2027-dcms/"><img src="/images/img-006.webp" alt="" loading="lazy"><span class="ct">UK Bans Unlicensed Gambling Sponsors From Sport in August 2027</span><span class="cm">Sports &middot; Dec 26, 2026 · 13:10 PKT</span></a><a class="card" href="https://mhtrendscoop.github.io/news/kyle-jamieson-equals-hadlee-fastest-new-zealand-100-test-wickets-mcg/"><img src="/images/img-010.webp" alt="" loading="lazy"><span class="ct">Kyle Jamieson Equals Hadlee as Fastest Kiwi to 100 Test Wickets</span><span class="cm">Sports &middot; Dec 26, 2026 · 12:10 PKT</span></a><a class="card" href="https://mhtrendscoop.github.io/news/shreyanka-patil-record-31-runs-over-womens-list-a-cricket-cricinfo/"><img src="/images/img-013.webp" alt="" loading="lazy"><span class="ct">Shreyanka Patil Smashes World Record 31 Runs in List A Over in Jaipur</span><span class="cm">Sports &middot; Dec 26, 2026 · 10:37 PKT</span></a><a class="card" href="https://mhtrendscoop.github.io/news/sajana-sajeevan-nine-maidens-hat-trick-list-a-record-news18/"><img src="/images/img-016.webp" alt="" loading="lazy"><span class="ct">Sajana Sajeevan Bowls Record Nine Maidens in List A Cricket Match</span><span class="cm">Sports &middot; Dec 26, 2026 · 09:58 PKT</span></a></div></nav>
+<nav class="latest"><h2>Latest News</h2><a href="https://mhtrendscoop.github.io/news/japan-approves-160-trillion-yen-growth-plan-chips-ai-asahi/"><img src="/images/img-002.webp" alt="" loading="lazy"><span class="lt">Japan Approves 160 Trillion Yen Plan for Chips, AI and Robots<span class="lm">Business &middot; Dec 26, 2026 · 13:42 PKT</span></span></a><a href="https://mhtrendscoop.github.io/news/france-halts-online-fine-payments-hack-claims-2-7-million-records-aa/"><img src="/images/img-003.webp" alt="" loading="lazy"><span class="lt">France Halts Online Fine Payments After Hack Claims 2.7m Records<span class="lm">Technology &middot; Dec 26, 2026 · 13:42 PKT</span></span></a><a href="https://mhtrendscoop.github.io/news/four-terrorists-killed-bannu-lakki-marwat-operations-asi-martyred-dawn/"><img src="/images/img-004.webp" alt="" loading="lazy"><span class="lt">Four Terrorists Killed in Bannu, Lakki Operations; ASI Martyred<span class="lm">Pakistan &middot; Dec 26, 2026 · 13:42 PKT</span></span></a><a href="https://mhtrendscoop.github.io/news/bangladesh-measles-epidemic-kills-nearly-1400-vaccine-gaps-gavi/"><img src="/images/img-005.webp" alt="" loading="lazy"><span class="lt">Bangladesh Measles Epidemic Kills Nearly 1,400 After Vaccine Gaps<span class="lm">World &middot; Dec 26, 2026 · 13:10 PKT</span></span></a><a href="https://mhtrendscoop.github.io/news/peshawar-police-repulse-night-attack-mattani-police-station-dawn/"><img src="/images/img-007.webp" alt="" loading="lazy"><span class="lt">Peshawar Police Repulse Night Attack on Mattani Police Station<span class="lm">Pakistan &middot; Dec 26, 2026 · 13:10 PKT</span></span></a></nav>
 <nav class="langs">Guides &amp; explainers: <a href="/guides/us-election-guide/">US Election Guide</a> &middot; <a href="/guides/pakistan-economy-explained/">Pakistan Economy Explained</a> &middot; <a href="/guides/middle-east-conflict-explained/">Middle East Conflict Explained</a> &middot; <a href="/guides/ai-companies-guide/">AI Companies Guide</a> &middot; <a href="/guides/world-leaders/">World Leaders</a> &middot; <a href="/guides/major-tech-companies/">Major Tech Companies</a> &middot; <a href="/guides/beginners-guide-to-affiliate-marketing/">Beginner&#x27;s Guide to Affiliate Marketing</a> &middot; <a href="/guides/systemeio-review/">Systeme.io Review 2026</a> &middot; <a href="/guides/systemeio-free-plan-explained/">Systeme.io Free Plan Explained</a> &middot; <a href="/guides/systemeio-vs-mailchimp-getresponse/">Systeme.io vs Mailchimp vs GetResponse</a></nav><nav class="langs"><a href="/guides/">MH Tech &amp; Digital Guides</a> &middot; <a href="/guides/how-to-create-a-website/">How to Create a Website</a> &middot; <a href="/guides/domain-vs-web-hosting/">Domain vs Web Hosting</a> &middot; <a href="/guides/what-is-web-hosting/">What Is Web Hosting?</a> &middot; <a href="/guides/why-time-zones-exist-how-date-line-works/">Why Time Zones Exist</a> &middot; <a href="/guides/why-is-wifi-weak-in-some-rooms/">Why Wi-Fi Is Weak in Some Rooms</a> &middot; <a href="/guides/why-world-maps-distort-country-sizes/">Why World Maps Distort Country Sizes</a></nav>
 <nav class="langs"><a href="https://mhtrendscoop.github.io/ur/news/abhishek-sharma-140-record-582-run-t20-match/">اردو</a> &middot; <a href="https://mhtrendscoop.github.io/hi/news/abhishek-sharma-140-record-582-run-t20-match/">हिन्दी</a> &middot; <a href="https://mhtrendscoop.github.io/ar/news/abhishek-sharma-140-record-582-run-t20-match/">العربية</a></nav>
 <p><a href="https://mhtrendscoop.github.io/">Read the latest news on the MH Trend Scoop News homepage</a></p>
+<script>(function(){var L='en-GB';document.querySelectorAll('.reltime').forEach(function(e){var d=(Date.now()/1000-+e.dataset.ts),a=Math.abs(d),u,v;if(a<3600){v=Math.max(1,Math.round(a/60));u='minute'}else if(a<86400){v=Math.round(a/3600);u='hour'}else{v=Math.round(a/86400);u='day'}try{e.textContent='('+new Intl.RelativeTimeFormat(L,{numeric:'auto'}).format(-v,u)+')'}catch(x){}});document.querySelectorAll('time.ltime').forEach(function(e){try{e.textContent=new Intl.DateTimeFormat(L,{dateStyle:'medium',timeStyle:'short'}).format(new Date(e.dateTime))}catch(x){}});})();</script>
 </main>
-<footer class="site"><a href="/about/">About Us</a><a href="/authors/">Our Team</a><a href="/editorial-policy/">Editorial Policy</a><a href="/corrections-policy/">Corrections Policy</a><a href="/fact-checking-policy/">Fact-Checking Policy</a><a href="/source-policy/">Source Policy</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-use/">Terms of Use</a><a href="/contact/">Contact Us</a><a href="/advertise-with-us/">Advertise With Us</a><div style="margin-top:10px">&copy; MH Trend Scoop News, Vehari, Punjab, Pakistan</div></footer>
+<footer class="site"><a href="/about/">About Us</a><a href="/authors/">Our Team</a><a href="/editorial-policy/">Editorial Policy</a><a href="/corrections-policy/">Corrections Policy</a><a href="/fact-checking-policy/">Fact-Checking Policy</a><a href="/source-policy/">Source Policy</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-use/">Terms of Use</a><a href="/contact/">Contact Us</a><a href="/advertise-with-us/">Advertise With Us</a><a href="/sponsored-content-policy/">Sponsored Content Policy</a><div style="margin-top:10px">&copy; MH Trend Scoop News, Vehari, Punjab, Pakistan</div></footer>
 </body>
 </html>

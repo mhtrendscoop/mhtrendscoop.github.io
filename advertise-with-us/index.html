@@ -42,6 +42,46 @@ a{color:#0b57a4}
 .related h2{font-size:22px;margin:8px 0}
 .related li{margin:0 0 8px;font-size:17px}
 .place{font-size:14px;margin:6px 0}
+/* Article dead-end fix (Haroon order 2026-12-26): key points box,
+   photo related cards + latest list so readers open a second page. */
+.keypoints{background:#0d1220;color:#f2f4f8;border-inline-start:5px solid #c8102e;
+border-radius:6px;padding:14px 18px 10px;margin:16px 0}
+.keypoints h2{font-size:15px;margin:0 0 8px;text-transform:uppercase;letter-spacing:1px;color:#e8b13c}
+.keypoints ul{margin:0;padding-inline-start:20px}
+.keypoints li{font-size:16.5px;line-height:1.55;margin:0 0 7px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:10px 0 4px}
+.card{display:block;text-decoration:none;color:#16181d;border:1px solid #e3e3de;
+border-radius:8px;overflow:hidden;background:#fff}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#0d1220}
+.card .ct{display:block;font-size:16.5px;font-weight:bold;line-height:1.35;padding:10px 12px 4px}
+.card .cm{display:block;font-size:12.5px;color:#777;padding:0 12px 10px}
+.latest{border-top:1px solid #ddd;margin-top:22px;padding-top:8px}
+.latest h2{font-size:22px;margin:8px 0}
+.latest a{display:flex;gap:12px;align-items:center;text-decoration:none;color:#16181d;
+padding:8px 0;border-bottom:1px solid #eee}
+.latest img{width:84px;height:56px;object-fit:cover;border-radius:5px;flex:0 0 auto;background:#0d1220}
+.latest .lt{font-size:16.5px;font-weight:bold;line-height:1.35}
+.latest .lm{display:block;font-size:12.5px;color:#777;font-weight:normal;margin-top:2px}
+@media (max-width:560px){.cards{grid-template-columns:1fr 1fr;gap:10px}
+.card .ct{font-size:15px}.latest img{width:72px;height:48px}}
+/* Trust + freshness + follow/share (Haroon order 2026-12-26) */
+.byline{display:flex;gap:12px;align-items:center;border-top:1px solid #ddd;
+border-bottom:1px solid #ddd;padding:10px 0;margin:14px 0}
+.byline img{width:42px;height:42px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.byline .who{font-size:15.5px;font-weight:bold;color:#16181d}
+.byline .when{font-size:13.5px;color:#666;margin-top:2px}
+.byline .reltime{color:#c8102e;font-weight:bold}
+.byline .src{font-size:13.5px;color:#444;margin-top:2px}
+.share{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 6px;font-size:14px}
+.share b{color:#444}
+.share a,.follow a{display:inline-block;color:#fff;text-decoration:none;font-weight:bold;
+font-size:14px;padding:8px 14px;border-radius:20px}
+.s-wa{background:#1faa55}.s-fb{background:#1877f2}.s-x{background:#000}
+.follow{background:#0d1220;border-radius:8px;padding:16px 18px;margin:24px 0 6px}
+.follow h2{color:#fff;font-size:19px;margin:0 0 12px}
+.follow .btns{display:flex;flex-wrap:wrap;gap:10px}
+.f-yt{background:#c8102e}
+.follow .ml-embedded{margin-top:14px;background:#fff;border-radius:8px;overflow:hidden}
 
 .adv-hero{text-align:center;padding:10px 0 4px}
 .adv-hero .tagline{font-size:21px;color:#333;line-height:1.5}
@@ -62,6 +102,15 @@ padding:10px;font-size:16px;border:1px solid #bbb;border-radius:6px;font-family:
 padding:13px 26px;border-radius:6px;margin-top:18px;cursor:pointer}
 .adv-note{font-size:15px;color:#555}
 </style>
+<!-- MailerLite Universal -->
+<script>
+    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+    ml('account', '2887668');
+</script>
+<!-- End MailerLite Universal -->
 </head>
 <body>
 <header class="site"><a href="https://mhtrendscoop.github.io/"><img src="/mh-trendscoop-logo.jpg" alt="MH Trend Scoop News logo"></a>
@@ -83,27 +132,38 @@ padding:13px 26px;border-radius:6px;margin-top:18px;cursor:pointer}
 </ul>
 <h2>Our Audience</h2>
 <ul>
-<li>Published articles: 3,781 and growing (as of December 26, 2026)</li>
+<li>Published articles: 3,808 and growing (as of December 26, 2026)</li>
 <li>News editions: English, Urdu, Hindi and Arabic, with a 36-language reader interface</li>
 <li>Coverage: world and Pakistan news, business, technology, sports and science, updated throughout the day</li>
-<li>Facebook: English Page <a href="https://www.facebook.com/MHTrendScoopNews">MH Trend Scoop News</a> (43 followers as of December 18, 2026) and Urdu Page <a href="https://www.facebook.com/MHTrendScoopNewsUrdu">MH Trend Scoop News Urdu</a></li>
-<li>YouTube: <a href="https://www.youtube.com/@MHTrendScoopNews">MH Trend Scoop News</a></li>
-<li>Detailed audience statistics (monthly visitors, page views, top countries, age and device split) are available on request — email us and we will share the latest figures.</li>
+<li>Facebook: English Page <a href="https://www.facebook.com/MHTrendScoopNews">MH Trend Scoop News</a> and Urdu Page <a href="https://www.facebook.com/MHTrendScoopNewsUrdu">MH Trend Scoop News Urdu</a>, posting news, reels and stories daily</li>
+<li>YouTube: <a href="https://www.youtube.com/@MHTrendScoopNews">MH Trend Scoop News</a> — daily news shorts and long-form analysis</li>
+<li>Website audience (Google Analytics, December 2026): roughly 300–350 active users a week, mainly arriving from social media, with our largest reader groups in the United States, Sweden and Ireland, plus Pakistan. We are a growing outlet and we quote our real numbers — part of measured web traffic everywhere is automated, so we would rather understate than oversell. Email us and we will share the latest analytics before you book.</li>
+<li>Newsletter: <strong>The MH Global Brief</strong> — our email newsletter is launching now, with founding sponsorships available as the list grows.</li>
 </ul>
 <h2>Advertising Options</h2>
 <p><strong>Banner Ads</strong><br>Header, sidebar, in-article and footer placements. Available on a monthly basis.</p>
 <p><strong>Sponsored Articles</strong><br>A well-written article about your brand, product or event, published on our site. Clearly labeled "Sponsored."</p>
 <p><strong>Social Media Promotion</strong><br>Featured posts, stories or reels on our Facebook page <a href="https://www.facebook.com/MHTrendScoopNews">MHTrendScoopNews</a>.</p>
-<h2>Packages</h2>
+<h2>Direct Advertising Packages</h2>
+<p>Simple monthly placements on our website, with social promotion on the higher tiers. Every package is a fixed deliverable — what you see below is exactly what you get.</p>
 <table class="pkgs">
 <tr><th></th><th>Basic</th><th>Standard</th><th>Premium</th></tr>
-<tr><td>Banner ad</td><td>1 placement</td><td>2 placements</td><td>3 placements</td></tr>
-<tr><td>Sponsored article</td><td>None</td><td>1</td><td>2</td></tr>
-<tr><td>Social promotion</td><td>None</td><td>1 post</td><td>3 posts</td></tr>
+<tr><td>Website banner placement</td><td>1 placement</td><td>1 placement</td><td>1 placement</td></tr>
+<tr><td>Social media promotion</td><td>—</td><td>1 promotion</td><td>2 promotions</td></tr>
+<tr><td>Monthly performance report</td><td>—</td><td>—</td><td>Included</td></tr>
 <tr><td>Duration</td><td>1 month</td><td>1 month</td><td>1 month</td></tr>
-<tr><td>Price</td><td>PKR 2,000 / month</td><td>PKR 5,000 / month</td><td>PKR 10,000 / month</td></tr>
+<tr><td>Price</td><td>PKR 2,000 / month<br>(about US$7)</td><td>PKR 5,000 / month<br>(about US$18)</td><td>PKR 10,000 / month<br>(about US$36)</td></tr>
 </table>
 <p><em>Need something custom? Contact us for a tailored quote.</em></p>
+<h2>Sponsored Content</h2>
+<p>A clearly labelled article about your business, written to our editorial standards (see our <a href="/sponsored-content-policy/">Sponsored Content Policy</a>). Introductory test rates:</p>
+<table class="pkgs">
+<tr><th>Format</th><th>What you get</th><th>Price</th></tr>
+<tr><td>Business profile</td><td>A sponsored profile article about your business, labelled "Sponsored Content"</td><td>PKR 3,000–5,000<br>(about US$11–18)</td></tr>
+<tr><td>Educational article</td><td>A useful, educational sponsored article for our readers</td><td>PKR 5,000–8,000<br>(about US$18–29)</td></tr>
+<tr><td>Article + social promotion</td><td>Sponsored article plus promotion on our Facebook pages</td><td>PKR 7,000–10,000<br>(about US$25–36)</td></tr>
+</table>
+<p><strong>Honest expectations:</strong> we do not guarantee clicks, sales or any specific results — no honest publisher can. What we guarantee is the deliverable itself: your placement or article, published as agreed, clearly labelled, with real numbers reported to you.</p>
 <h2>How It Works</h2>
 <ol style="font-size:18px;line-height:1.7">
 <li><strong>Send an inquiry</strong> using the form below.</li>
@@ -113,8 +173,9 @@ padding:13px 26px;border-radius:6px;margin-top:18px;cursor:pointer}
 </ol>
 <h2>Advertising Policy</h2>
 <ul>
-<li>All paid content is labeled "Sponsored" or "Advertisement."</li>
-<li>Advertisers do not influence our news coverage or editorial decisions.</li>
+<li>All paid content is labeled "Sponsored Content" or "Advertisement" at the top — see our <a href="/sponsored-content-policy/">Sponsored Content Policy</a>.</li>
+<li>Advertisers do not influence our news coverage or editorial decisions, and cannot change our editorial conclusions.</li>
+<li>Claims in sponsored content are verified before publication; false, misleading or guaranteed-results claims are rejected. Paid links carry rel="sponsored".</li>
 <li>We do not accept ads for adult content, gambling, illegal products, hate content, or misleading or false claims.</li>
 <li>We reserve the right to refuse or remove any ad at our discretion.</li>
 <li>Payment is required in advance unless agreed otherwise.</li>
@@ -180,6 +241,6 @@ document.getElementById('advForm').addEventListener('submit', function (e) {
 </article>
 <p><a href="https://mhtrendscoop.github.io/">Back to the MH Trend Scoop News homepage</a></p>
 </main>
-<footer class="site"><a href="/about/">About Us</a><a href="/authors/">Our Team</a><a href="/editorial-policy/">Editorial Policy</a><a href="/corrections-policy/">Corrections Policy</a><a href="/fact-checking-policy/">Fact-Checking Policy</a><a href="/source-policy/">Source Policy</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-use/">Terms of Use</a><a href="/contact/">Contact Us</a><a href="/advertise-with-us/">Advertise With Us</a><div style="margin-top:10px">&copy; MH Trend Scoop News, Vehari, Punjab, Pakistan</div></footer>
+<footer class="site"><a href="/about/">About Us</a><a href="/authors/">Our Team</a><a href="/editorial-policy/">Editorial Policy</a><a href="/corrections-policy/">Corrections Policy</a><a href="/fact-checking-policy/">Fact-Checking Policy</a><a href="/source-policy/">Source Policy</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-use/">Terms of Use</a><a href="/contact/">Contact Us</a><a href="/advertise-with-us/">Advertise With Us</a><a href="/sponsored-content-policy/">Sponsored Content Policy</a><div style="margin-top:10px">&copy; MH Trend Scoop News, Vehari, Punjab, Pakistan</div></footer>
 </body>
 </html>

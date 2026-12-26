@@ -36,10 +36,59 @@ a{color:#0b57a4}
 .related h2{font-size:22px;margin:8px 0}
 .related li{margin:0 0 8px;font-size:17px}
 .place{font-size:14px;margin:6px 0}
+/* Article dead-end fix (Haroon order 2026-12-26): key points box,
+   photo related cards + latest list so readers open a second page. */
+.keypoints{background:#0d1220;color:#f2f4f8;border-inline-start:5px solid #c8102e;
+border-radius:6px;padding:14px 18px 10px;margin:16px 0}
+.keypoints h2{font-size:15px;margin:0 0 8px;text-transform:uppercase;letter-spacing:1px;color:#e8b13c}
+.keypoints ul{margin:0;padding-inline-start:20px}
+.keypoints li{font-size:16.5px;line-height:1.55;margin:0 0 7px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:10px 0 4px}
+.card{display:block;text-decoration:none;color:#16181d;border:1px solid #e3e3de;
+border-radius:8px;overflow:hidden;background:#fff}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#0d1220}
+.card .ct{display:block;font-size:16.5px;font-weight:bold;line-height:1.35;padding:10px 12px 4px}
+.card .cm{display:block;font-size:12.5px;color:#777;padding:0 12px 10px}
+.latest{border-top:1px solid #ddd;margin-top:22px;padding-top:8px}
+.latest h2{font-size:22px;margin:8px 0}
+.latest a{display:flex;gap:12px;align-items:center;text-decoration:none;color:#16181d;
+padding:8px 0;border-bottom:1px solid #eee}
+.latest img{width:84px;height:56px;object-fit:cover;border-radius:5px;flex:0 0 auto;background:#0d1220}
+.latest .lt{font-size:16.5px;font-weight:bold;line-height:1.35}
+.latest .lm{display:block;font-size:12.5px;color:#777;font-weight:normal;margin-top:2px}
+@media (max-width:560px){.cards{grid-template-columns:1fr 1fr;gap:10px}
+.card .ct{font-size:15px}.latest img{width:72px;height:48px}}
+/* Trust + freshness + follow/share (Haroon order 2026-12-26) */
+.byline{display:flex;gap:12px;align-items:center;border-top:1px solid #ddd;
+border-bottom:1px solid #ddd;padding:10px 0;margin:14px 0}
+.byline img{width:42px;height:42px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.byline .who{font-size:15.5px;font-weight:bold;color:#16181d}
+.byline .when{font-size:13.5px;color:#666;margin-top:2px}
+.byline .reltime{color:#c8102e;font-weight:bold}
+.byline .src{font-size:13.5px;color:#444;margin-top:2px}
+.share{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 6px;font-size:14px}
+.share b{color:#444}
+.share a,.follow a{display:inline-block;color:#fff;text-decoration:none;font-weight:bold;
+font-size:14px;padding:8px 14px;border-radius:20px}
+.s-wa{background:#1faa55}.s-fb{background:#1877f2}.s-x{background:#000}
+.follow{background:#0d1220;border-radius:8px;padding:16px 18px;margin:24px 0 6px}
+.follow h2{color:#fff;font-size:19px;margin:0 0 12px}
+.follow .btns{display:flex;flex-wrap:wrap;gap:10px}
+.f-yt{background:#c8102e}
+.follow .ml-embedded{margin-top:14px;background:#fff;border-radius:8px;overflow:hidden}
 
 .listing{list-style:none;padding:0}
 .listing li{margin:0 0 20px}
 .listing a{font-size:20px;font-weight:bold;text-decoration:none}</style>
+<!-- MailerLite Universal -->
+<script>
+    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+    ml('account', '2887668');
+</script>
+<!-- End MailerLite Universal -->
 </head>
 <body>
 <header class="site"><a href="https://mhtrendscoop.github.io/"><img src="/mh-trendscoop-logo.jpg" alt="MH Trend Scoop News logo"></a>
@@ -48,11 +97,11 @@ a{color:#0b57a4}
 <h1>Chad News</h1>
 <p class="dek">The latest Chad news from MH Trend Scoop News — breaking stories, updates and explainers, newest first.</p>
 <ul class="listing">
-<li><a href="https://mhtrendscoop.github.io/news/chad-exiled-opposition-demands-guarantees-congo-mediation-reuters/">Chad Exiles Demand Security Guarantees Before Congo Mediation</a><div class="meta">Dec 24, 2026 · 18:59 PKT PKT</div><p>Exiled Chad opposition leaders say they are reluctant to join Congo mediation to bring them home unless they are given proper security guarantees.</p></li>
+<li><a href="https://mhtrendscoop.github.io/news/chad-army-56-soldiers-killed-boko-haram-lake-province-clash-xinhua/">Chad Army Says 56 Soldiers Killed in Deadly Boko Haram Clash</a><div class="meta">Dec 26, 2026 · 10:37 PKT PKT</div><p>Chad&#x27;s army said 56 soldiers were killed and 145 wounded in a five-hour clash with Boko Haram in Lake Province, while claiming more than 200 militants died.</p></li><li><a href="https://mhtrendscoop.github.io/news/chad-exiled-opposition-demands-guarantees-congo-mediation-reuters/">Chad Exiles Demand Security Guarantees Before Congo Mediation</a><div class="meta">Dec 24, 2026 · 18:59 PKT PKT</div><p>Exiled Chad opposition leaders say they are reluctant to join Congo mediation to bring them home unless they are given proper security guarantees.</p></li>
 </ul>
 <nav class="langs">Guides &amp; explainers: <a href="/guides/us-election-guide/">US Election Guide</a> &middot; <a href="/guides/pakistan-economy-explained/">Pakistan Economy Explained</a> &middot; <a href="/guides/middle-east-conflict-explained/">Middle East Conflict Explained</a> &middot; <a href="/guides/ai-companies-guide/">AI Companies Guide</a> &middot; <a href="/guides/world-leaders/">World Leaders</a> &middot; <a href="/guides/major-tech-companies/">Major Tech Companies</a> &middot; <a href="/guides/beginners-guide-to-affiliate-marketing/">Beginner&#x27;s Guide to Affiliate Marketing</a> &middot; <a href="/guides/systemeio-review/">Systeme.io Review 2026</a> &middot; <a href="/guides/systemeio-free-plan-explained/">Systeme.io Free Plan Explained</a> &middot; <a href="/guides/systemeio-vs-mailchimp-getresponse/">Systeme.io vs Mailchimp vs GetResponse</a></nav><nav class="langs"><a href="/guides/">MH Tech &amp; Digital Guides</a> &middot; <a href="/guides/how-to-create-a-website/">How to Create a Website</a> &middot; <a href="/guides/domain-vs-web-hosting/">Domain vs Web Hosting</a> &middot; <a href="/guides/what-is-web-hosting/">What Is Web Hosting?</a> &middot; <a href="/guides/why-time-zones-exist-how-date-line-works/">Why Time Zones Exist</a> &middot; <a href="/guides/why-is-wifi-weak-in-some-rooms/">Why Wi-Fi Is Weak in Some Rooms</a> &middot; <a href="/guides/why-world-maps-distort-country-sizes/">Why World Maps Distort Country Sizes</a></nav>
 <p><a href="https://mhtrendscoop.github.io/">Read the latest news on the MH Trend Scoop News homepage</a></p>
 </main>
-<footer class="site"><a href="/about/">About Us</a><a href="/authors/">Our Team</a><a href="/editorial-policy/">Editorial Policy</a><a href="/corrections-policy/">Corrections Policy</a><a href="/fact-checking-policy/">Fact-Checking Policy</a><a href="/source-policy/">Source Policy</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-use/">Terms of Use</a><a href="/contact/">Contact Us</a><a href="/advertise-with-us/">Advertise With Us</a><div style="margin-top:10px">&copy; MH Trend Scoop News, Vehari, Punjab, Pakistan</div></footer>
+<footer class="site"><a href="/about/">About Us</a><a href="/authors/">Our Team</a><a href="/editorial-policy/">Editorial Policy</a><a href="/corrections-policy/">Corrections Policy</a><a href="/fact-checking-policy/">Fact-Checking Policy</a><a href="/source-policy/">Source Policy</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-use/">Terms of Use</a><a href="/contact/">Contact Us</a><a href="/advertise-with-us/">Advertise With Us</a><a href="/sponsored-content-policy/">Sponsored Content Policy</a><div style="margin-top:10px">&copy; MH Trend Scoop News, Vehari, Punjab, Pakistan</div></footer>
 </body>
 </html>
