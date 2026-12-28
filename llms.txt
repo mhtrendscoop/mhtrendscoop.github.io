@@ -1,0 +1,41 @@
+# MH Trend Scoop News
+
+> MH Trend Scoop News is an independent digital news site publishing verified
+> world, Pakistan, politics, business, tech, sports, science and entertainment
+> news in English, Urdu, Hindi and Arabic. Articles are AI-assisted under the
+> editorial oversight of editor Malik Haroon, checked against at least two
+> sources, with background, confirmed vs. unclear facts, and why-it-matters
+> analysis. Site: https://mhtrendscoop.github.io/
+
+## Main sections
+- [Homepage](https://mhtrendscoop.github.io/): latest headlines
+- [World](https://mhtrendscoop.github.io/category/world/)
+- [Pakistan](https://mhtrendscoop.github.io/category/pakistan/)
+- [Politics](https://mhtrendscoop.github.io/category/politics/)
+- [Business](https://mhtrendscoop.github.io/category/business/)
+- [Tech](https://mhtrendscoop.github.io/category/tech/)
+- [Sports](https://mhtrendscoop.github.io/category/sports/)
+- [Science](https://mhtrendscoop.github.io/category/science/)
+- [Entertainment](https://mhtrendscoop.github.io/category/entertainment/)
+- [Guides](https://mhtrendscoop.github.io/guides/): evergreen explainers
+
+## Editions
+- [Urdu](https://mhtrendscoop.github.io/ur/)
+- [Hindi](https://mhtrendscoop.github.io/hi/)
+- [Arabic](https://mhtrendscoop.github.io/ar/)
+
+## About and policies
+- [About](https://mhtrendscoop.github.io/about/)
+- [Editorial Policy](https://mhtrendscoop.github.io/editorial-policy/)
+- [Fact-Checking Policy](https://mhtrendscoop.github.io/fact-checking-policy/)
+- [Corrections Policy](https://mhtrendscoop.github.io/corrections-policy/)
+- [Source Policy](https://mhtrendscoop.github.io/source-policy/)
+- [Advertise With Us](https://mhtrendscoop.github.io/advertise-with-us/)
+- [Contact](https://mhtrendscoop.github.io/contact/)
+
+## Contact
+- Email: malikikramg51@gmail.com
+
+## Sitemaps
+- [Sitemap](https://mhtrendscoop.github.io/sitemap.xml)
+- [News sitemap](https://mhtrendscoop.github.io/news-sitemap.xml)
