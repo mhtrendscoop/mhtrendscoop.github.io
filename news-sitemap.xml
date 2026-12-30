@@ -1,6 +1,270 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://mhtrendscoop.github.io/news/houthis-claim-saudi-energy-strikes-warn-seven-red-sea-ports-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:27:00+05:00</news:publication_date>
+      <news:title>Houthis Claim Saudi Energy Strikes, Warn Seven Red Sea Ports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/houthis-claim-saudi-energy-strikes-warn-seven-red-sea-ports-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:27:00+05:00</news:publication_date>
+      <news:title>حوثیوں کا سعودی توانائی تنصیبات پر حملوں کا دعویٰ، سات بندرگاہوں کو انخلا کی وارننگ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/houthis-claim-saudi-energy-strikes-warn-seven-red-sea-ports-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:27:00+05:00</news:publication_date>
+      <news:title>हूतियों का सऊदी ऊर्जा ठिकानों पर हमले का दावा, सात बंदरगाहों को चेतावनी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/houthis-claim-saudi-energy-strikes-warn-seven-red-sea-ports-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T07:27:00+05:00</news:publication_date>
+      <news:title>الحوثيون يدعون ضرب منشآت طاقة سعودية ويحذرون سبعة موانئ في البحر الأحمر</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/nigeria-overloaded-truck-crash-kills-41-injures-71-niger-state-ap/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T05:25:00+05:00</news:publication_date>
+      <news:title>Overloaded Truck Crash in Nigeria Kills 41, Injures 71 People</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/nigeria-overloaded-truck-crash-kills-41-injures-71-niger-state-ap/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T05:25:00+05:00</news:publication_date>
+      <news:title>نائیجیریا میں اوورلوڈ ٹرک حادثہ، 41 ہلاک، 71 زخمی</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/nigeria-overloaded-truck-crash-kills-41-injures-71-niger-state-ap/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T05:25:00+05:00</news:publication_date>
+      <news:title>नाइजीरिया में ओवरलोड ट्रक हादसा, 41 मरे, 71 घायल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/nigeria-overloaded-truck-crash-kills-41-injures-71-niger-state-ap/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T05:25:00+05:00</news:publication_date>
+      <news:title>حادث شاحنة محملة فوق طاقتها في نيجيريا يقتل 41 ويصيب 71</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/google-hacker-stole-gemini-4-hydrogen-carbon-code-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T03:25:00+05:00</news:publication_date>
+      <news:title>Hacker Stole Google Gemini 4 Hydrogen and Carbon Code, Firm Says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/google-hacker-stole-gemini-4-hydrogen-carbon-code-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T03:25:00+05:00</news:publication_date>
+      <news:title>ہیکر نے گوگل جیمنی 4 ہائیڈروجن اور کاربن کا کوڈ چرایا، کمپنی</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/google-hacker-stole-gemini-4-hydrogen-carbon-code-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T03:25:00+05:00</news:publication_date>
+      <news:title>हैकर ने Google Gemini 4 Hydrogen और Carbon का कोड चुराया</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/google-hacker-stole-gemini-4-hydrogen-carbon-code-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T03:25:00+05:00</news:publication_date>
+      <news:title>مخترق سرق شيفرة جوجل جيميني 4 هيدروجين وكربون، تقول الشركة</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/pakistan-bank-deposits-safe-cyberattack-reports-easypaisa-jazzcash-dawn/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T01:26:00+05:00</news:publication_date>
+      <news:title>Easypaisa, JazzCash Disruptions: Pakistan Says Deposits Safe</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/pakistan-bank-deposits-safe-cyberattack-reports-easypaisa-jazzcash-dawn/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T01:26:00+05:00</news:publication_date>
+      <news:title>ایزی پیسہ، جاز کیش میں تعطل: پاکستان نے ڈپازٹ محفوظ قرار دیے</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/pakistan-bank-deposits-safe-cyberattack-reports-easypaisa-jazzcash-dawn/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T01:26:00+05:00</news:publication_date>
+      <news:title>ईज़ीपैसा, जैज़कैश बाधा: पाकिस्तान ने जमा सुरक्षित बताया</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/pakistan-bank-deposits-safe-cyberattack-reports-easypaisa-jazzcash-dawn/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T01:26:00+05:00</news:publication_date>
+      <news:title>تعطل إيزي بيسا وجاز كاش: باكستان تقول الودائع آمنة</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/russia-ukraine-exchange-1400-prisoners-war-belarus-december-30-31-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T23:27:00+05:00</news:publication_date>
+      <news:title>Russia, Ukraine to Exchange 1,400 Prisoners of War in Belarus</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/russia-ukraine-exchange-1400-prisoners-war-belarus-december-30-31-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T23:27:00+05:00</news:publication_date>
+      <news:title>روس اور یوکرین بیلاروس میں 1,400 جنگی قیدیوں کا تبادلہ کریں گے</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/russia-ukraine-exchange-1400-prisoners-war-belarus-december-30-31-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T23:27:00+05:00</news:publication_date>
+      <news:title>रूस और यूक्रेन बेलारूस में 1,400 युद्धबंदियों का आदान-प्रदान करेंगे</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/russia-ukraine-exchange-1400-prisoners-war-belarus-december-30-31-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T23:27:00+05:00</news:publication_date>
+      <news:title>روسيا وأوكرانيا تتبادلان 1,400 أسير حرب في بيلاروس</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/un-chief-condemns-us-cuba-strikes-security-council-usatoday/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T21:26:00+05:00</news:publication_date>
+      <news:title>UN Chief Condemns US Cuba Strikes as Illegal at Emergency Meet</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/un-chief-condemns-us-cuba-strikes-security-council-usatoday/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T21:26:00+05:00</news:publication_date>
+      <news:title>اقوام متحدہ کے سربراہ کی کیوبا پر امریکی حملوں کی مذمت</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/un-chief-condemns-us-cuba-strikes-security-council-usatoday/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T21:26:00+05:00</news:publication_date>
+      <news:title>संयुक्त राष्ट्र प्रमुख ने क्यूबा पर अमेरिकी हमलों की निंदा की</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/un-chief-condemns-us-cuba-strikes-security-council-usatoday/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T21:26:00+05:00</news:publication_date>
+      <news:title>الأمين العام للأمم المتحدة يدين الضربات الأمريكية على كوبا</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mhtrendscoop.github.io/news/pakistan-cuts-industrial-power-tariff-rs2520-january-dawn/</loc>
     <news:news>
       <news:publication>
@@ -614,226 +878,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T09:25:00+05:00</news:publication_date>
       <news:title>مقتل ستة في فوضى الثلوج في كشمير الحرة وغيلغيت بلتستان</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/hasina-reaches-kolkata-supporters-head-bangladesh-border-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T07:25:00+05:00</news:publication_date>
-      <news:title>Hasina Reaches Kolkata, Supporters Head to Bangladesh Border</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/hasina-reaches-kolkata-supporters-head-bangladesh-border-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T07:25:00+05:00</news:publication_date>
-      <news:title>حسینہ کولکتہ پہنچ گئیں، حامی بنگلہ دیش سرحد کی طرف روانہ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/hasina-reaches-kolkata-supporters-head-bangladesh-border-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T07:25:00+05:00</news:publication_date>
-      <news:title>हसीना कोलकाता पहुंचीं, समर्थक बांग्लादेश सीमा की ओर बढ़े</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/hasina-reaches-kolkata-supporters-head-bangladesh-border-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T07:25:00+05:00</news:publication_date>
-      <news:title>حسينة تصل كولكاتا وأنصارها يتجهون إلى حدود بنغلاديش</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/sudan-recalls-ambassador-ethiopia-aggressor-state-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T05:25:00+05:00</news:publication_date>
-      <news:title>Sudan Recalls Ambassador From Ethiopia, Calls It Aggressor State</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/sudan-recalls-ambassador-ethiopia-aggressor-state-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T05:25:00+05:00</news:publication_date>
-      <news:title>سوڈان نے ایتھوپیا سے سفیر واپس بلایا، جارح ریاست قرار دیا</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/sudan-recalls-ambassador-ethiopia-aggressor-state-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T05:25:00+05:00</news:publication_date>
-      <news:title>सूडान ने इथियोपिया से राजदूत बुलाया, आक्रामक राज्य कहा</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/sudan-recalls-ambassador-ethiopia-aggressor-state-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T05:25:00+05:00</news:publication_date>
-      <news:title>السودان يستدعي سفيره من إثيوبيا ويصفها بالدولة المعتدية</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/cameroon-concert-crush-kills-21-before-tiakola-show-yaounde-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T03:25:00+05:00</news:publication_date>
-      <news:title>At Least 21 Killed in Cameroon Crush Before Tiakola Concert in Yaounde</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/cameroon-concert-crush-kills-21-before-tiakola-show-yaounde-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T03:25:00+05:00</news:publication_date>
-      <news:title>کیمرون: ٹیاکولا کنسرٹ سے پہلے بھگدڑ میں کم از کم 21 افراد ہلاک</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/cameroon-concert-crush-kills-21-before-tiakola-show-yaounde-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T03:25:00+05:00</news:publication_date>
-      <news:title>कैमरून: टियाकोला कॉन्सर्ट से पहले भगदड़ में कम से कम 21 मरे</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/cameroon-concert-crush-kills-21-before-tiakola-show-yaounde-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T03:25:00+05:00</news:publication_date>
-      <news:title>الكاميرون: مقتل 21 على الأقل في تدافع قبل حفل تياكولا</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/serbia-saicic-wins-presidency-83-7-percent-crta-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T02:25:00+05:00</news:publication_date>
-      <news:title>Student-Backed Saicic Wins Serbia Presidency With 83.7 Percent</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/serbia-saicic-wins-presidency-83-7-percent-crta-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T02:25:00+05:00</news:publication_date>
-      <news:title>سربیا: طلبہ حمایت یافتہ سائیچک 83.7 فیصد ووٹ لے کر صدر منتخب</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/serbia-saicic-wins-presidency-83-7-percent-crta-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T02:25:00+05:00</news:publication_date>
-      <news:title>सर्बिया: छात्र-समर्थित साइचिच 83.7 प्रतिशत वोट से राष्ट्रपति चुने गए</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/serbia-saicic-wins-presidency-83-7-percent-crta-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T02:25:00+05:00</news:publication_date>
-      <news:title>صربيا: سايتشيتش المدعوم طلابياً يفوز بالرئاسة بنسبة 83.7 بالمئة</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/us-lawmakers-warn-trump-military-action-cuba-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T00:26:00+05:00</news:publication_date>
-      <news:title>Democrats and Some Republicans Warn Trump Against Cuba Strike</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/us-lawmakers-warn-trump-military-action-cuba-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T00:26:00+05:00</news:publication_date>
-      <news:title>ڈیموکریٹس اور بعض ریپبلکنز کی ٹرمپ کو کیوبا پر حملے سے خبردار رہنے کی تنبیہ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/us-lawmakers-warn-trump-military-action-cuba-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T00:26:00+05:00</news:publication_date>
-      <news:title>डेमोक्रेट्स और कुछ रिपब्लिकनों ने ट्रंप को क्यूबा हमले पर चेताया</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/us-lawmakers-warn-trump-military-action-cuba-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T00:26:00+05:00</news:publication_date>
-      <news:title>الديمقراطيون وبعض الجمهوريين يحذرون ترامب من ضرب كوبا</news:title>
     </news:news>
   </url>
 </urlset>
