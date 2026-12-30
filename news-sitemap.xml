@@ -1,6 +1,138 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://mhtrendscoop.github.io/news/bangladesh-nationwide-security-operation-hasina-unrest-17-killed-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T13:56:00+05:00</news:publication_date>
+      <news:title>Bangladesh Launches Nationwide Security Operation After 17 Die</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/bangladesh-nationwide-security-operation-hasina-unrest-17-killed-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T13:56:00+05:00</news:publication_date>
+      <news:title>17 ہلاکتوں کے بعد بنگلہ دیش میں ملک گیر سیکیورٹی آپریشن شروع</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/bangladesh-nationwide-security-operation-hasina-unrest-17-killed-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T13:56:00+05:00</news:publication_date>
+      <news:title>17 मौतों के बाद बांग्लादेश में देशव्यापी सुरक्षा अभियान शुरू</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/bangladesh-nationwide-security-operation-hasina-unrest-17-killed-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T13:56:00+05:00</news:publication_date>
+      <news:title>بنغلاديش تطلق عملية أمنية على مستوى البلاد بعد مقتل 17 في اضطرابات حسينة</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/russia-strikes-kyiv-before-new-year-truce-one-killed-boryspil-afp/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T11:25:00+05:00</news:publication_date>
+      <news:title>Russian Missiles Hit Kyiv Before Truce, One Killed in Boryspil</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/russia-strikes-kyiv-before-new-year-truce-one-killed-boryspil-afp/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T11:25:00+05:00</news:publication_date>
+      <news:title>نئے سال جنگ بندی سے پہلے کیف پر روسی میزائل، بوریسپل میں ایک ہلاک</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/russia-strikes-kyiv-before-new-year-truce-one-killed-boryspil-afp/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T11:25:00+05:00</news:publication_date>
+      <news:title>नए साल युद्धविराम से पहले कीव पर रूसी मिसाइलें, बोरीस्पिल में एक मारा गया</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/russia-strikes-kyiv-before-new-year-truce-one-killed-boryspil-afp/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T11:25:00+05:00</news:publication_date>
+      <news:title>صواريخ روسية تضرب كييف قبل هدنة رأس السنة ومقتل شخص في بوريسبيل</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/seven-nagas-killed-manipur-kamjong-ambush-police-hunt-thehindu/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T09:26:00+05:00</news:publication_date>
+      <news:title>Seven Nagas Killed in Manipur Ambush as Police Hunt Attackers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/seven-nagas-killed-manipur-kamjong-ambush-police-hunt-thehindu/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T09:26:00+05:00</news:publication_date>
+      <news:title>منی پور گھات حملے میں سات ناگا ہلاک، پولیس حملہ آوروں کی تلاش میں</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/seven-nagas-killed-manipur-kamjong-ambush-police-hunt-thehindu/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T09:26:00+05:00</news:publication_date>
+      <news:title>मणिपुर घात हमले में सात नागा मारे गए, पुलिस हमलावरों की तलाश में</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/seven-nagas-killed-manipur-kamjong-ambush-police-hunt-thehindu/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T09:26:00+05:00</news:publication_date>
+      <news:title>مقتل سبعة من الناغا في كمين بمانيبور والشرطة تبحث عن المهاجمين</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mhtrendscoop.github.io/news/houthis-claim-saudi-energy-strikes-warn-seven-red-sea-ports-reuters/</loc>
     <news:news>
       <news:publication>
@@ -746,138 +878,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T14:55:00+05:00</news:publication_date>
       <news:title>انهيار مبنى في ليفركوزن: إنقاذ عدة أشخاص والبحث مستمر</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/trump-says-us-strike-destroyed-cuba-drone-facility-havana-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:58:00+05:00</news:publication_date>
-      <news:title>Trump Says US Strike Destroyed Cuba Drone Facility in Havana</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/trump-says-us-strike-destroyed-cuba-drone-facility-havana-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:58:00+05:00</news:publication_date>
-      <news:title>ٹرمپ کا دعویٰ: امریکی حملے میں ہوانا کی ڈرون تنصیب تباہ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/trump-says-us-strike-destroyed-cuba-drone-facility-havana-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:58:00+05:00</news:publication_date>
-      <news:title>ट्रम्प का दावा: अमेरिकी हमले में हवाना ड्रोन सुविधा तबाह</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/trump-says-us-strike-destroyed-cuba-drone-facility-havana-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:58:00+05:00</news:publication_date>
-      <news:title>ترامب: ضربة أمريكية دمرت منشأة مسيرات كوبية في هافانا</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/sheikh-hasina-crosses-into-bangladesh-28-months-exile-hindu/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T11:26:00+05:00</news:publication_date>
-      <news:title>Hasina Denied Entry to Bangladesh, Vows to Try Again Next Month</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/sheikh-hasina-crosses-into-bangladesh-28-months-exile-hindu/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T11:26:00+05:00</news:publication_date>
-      <news:title>شیخ حسینہ کو بنگلہ دیش میں داخلے سے روک دیا گیا، اگلے ماہ پھر کوشش کا اعلان</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/sheikh-hasina-crosses-into-bangladesh-28-months-exile-hindu/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T11:26:00+05:00</news:publication_date>
-      <news:title>शेख हसीना को बांग्लादेश में प्रवेश से रोका गया, अगले महीने फिर कोशिश का ऐलान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/sheikh-hasina-crosses-into-bangladesh-28-months-exile-hindu/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T11:26:00+05:00</news:publication_date>
-      <news:title>منع الشيخة حسينة من دخول بنغلادش وتعهدها بالمحاولة مجددا الشهر المقبل</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/six-killed-snow-havoc-azad-kashmir-gilgit-baltistan-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T09:25:00+05:00</news:publication_date>
-      <news:title>Six Killed as Snow Havoc Hits Azad Kashmir and Gilgit-Baltistan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/six-killed-snow-havoc-azad-kashmir-gilgit-baltistan-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T09:25:00+05:00</news:publication_date>
-      <news:title>آزاد کشمیر اور گلگت بلتستان میں برفباری سے چھ افراد جاں بحق</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/six-killed-snow-havoc-azad-kashmir-gilgit-baltistan-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T09:25:00+05:00</news:publication_date>
-      <news:title>आज़ाद कश्मीर और गिलगित-बाल्टिस्तान में बर्फबारी से छह की मौत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/six-killed-snow-havoc-azad-kashmir-gilgit-baltistan-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T09:25:00+05:00</news:publication_date>
-      <news:title>مقتل ستة في فوضى الثلوج في كشمير الحرة وغيلغيت بلتستان</news:title>
     </news:news>
   </url>
 </urlset>

@@ -14,6 +14,9 @@ https://mhtrendscoop.github.io/about/
 https://mhtrendscoop.github.io/authors/
 https://mhtrendscoop.github.io/editorial-policy/
 https://mhtrendscoop.github.io/contact/
+https://mhtrendscoop.github.io/news/bangladesh-nationwide-security-operation-hasina-unrest-17-killed-reuters/
+https://mhtrendscoop.github.io/news/russia-strikes-kyiv-before-new-year-truce-one-killed-boryspil-afp/
+https://mhtrendscoop.github.io/news/seven-nagas-killed-manipur-kamjong-ambush-police-hunt-thehindu/
 https://mhtrendscoop.github.io/news/houthis-claim-saudi-energy-strikes-warn-seven-red-sea-ports-reuters/
 https://mhtrendscoop.github.io/news/nigeria-overloaded-truck-crash-kills-41-injures-71-niger-state-ap/
 https://mhtrendscoop.github.io/news/google-hacker-stole-gemini-4-hydrogen-carbon-code-reuters/
@@ -211,6 +214,3 @@ https://mhtrendscoop.github.io/news/china-heps-photon-source-full-operation-glob
 https://mhtrendscoop.github.io/news/christmas-island-red-crab-migration-late-el-nino-wilson-sams/
 https://mhtrendscoop.github.io/news/missiles-strike-kyiv-moments-after-christmas-ceasefire-ends-klitschko/
 https://mhtrendscoop.github.io/news/japan-mynaportal-cyberattack-may-expose-data-300000-people-digital-agency/
-https://mhtrendscoop.github.io/news/kim-jong-un-opens-samjiyon-ski-resort-daughter-ju-ae-kcna-reuters/
-https://mhtrendscoop.github.io/news/coinbase-confirms-corporate-cash-stolen-deposit-bug-christmas/
-https://mhtrendscoop.github.io/news/celtics-rout-heat-131-85-tatum-30-eleventh-straight-win-reuters/
