@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://mhtrendscoop.github.io/news/five-policemen-martyred-di-khan-police-van-attack-dawn-geo/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T18:25:00+05:00</news:publication_date>
+      <news:title>Five Policemen Martyred in DI Khan Police Van Attack, Officials Say</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/five-policemen-martyred-di-khan-police-van-attack-dawn-geo/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T18:25:00+05:00</news:publication_date>
+      <news:title>ڈیرہ اسماعیل خان میں پولیس وین پر حملہ، پانچ اہلکار شہید</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/five-policemen-martyred-di-khan-police-van-attack-dawn-geo/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T18:25:00+05:00</news:publication_date>
+      <news:title>डेरा इस्माइल खान में पुलिस वैन पर हमला, पांच पुलिसकर्मी शहीद</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/five-policemen-martyred-di-khan-police-van-attack-dawn-geo/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T18:25:00+05:00</news:publication_date>
+      <news:title>استشهاد خمسة من عناصر الشرطة في هجوم على مركبة في ديرة إسماعيل خان</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/ten-killed-ukrainian-drone-strike-lgov-kursk-governor-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T16:26:00+05:00</news:publication_date>
+      <news:title>Ten Killed in Ukrainian Drone Strike on Kursk Town, Governor Says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/ten-killed-ukrainian-drone-strike-lgov-kursk-governor-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T16:26:00+05:00</news:publication_date>
+      <news:title>کرسک قصبے پر یوکرینی ڈرون حملے میں 10 ہلاک، گورنر کا دعویٰ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/ten-killed-ukrainian-drone-strike-lgov-kursk-governor-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T16:26:00+05:00</news:publication_date>
+      <news:title>कुर्स्क कस्बे पर यूक्रेनी ड्रोन हमले में 10 की मौत, गवर्नर का दावा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/ten-killed-ukrainian-drone-strike-lgov-kursk-governor-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T16:26:00+05:00</news:publication_date>
+      <news:title>مقتل 10 في هجوم بمسيرة أوكرانية على بلدة في كورسك، يقول الحاكم</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mhtrendscoop.github.io/news/bangladesh-nationwide-security-operation-hasina-unrest-17-killed-reuters/</loc>
     <news:news>
       <news:publication>
@@ -790,94 +878,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T22:26:00+05:00</news:publication_date>
       <news:title>إصابة ناقلة بمقذوف قبالة عمان وإصابة أحد أفراد الطاقم</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/iran-rejects-us-talks-unless-sanctions-blockade-lifted-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T17:25:00+05:00</news:publication_date>
-      <news:title>Iran Rejects US Talks Unless Sanctions and Blockade Are Lifted</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/iran-rejects-us-talks-unless-sanctions-blockade-lifted-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T17:25:00+05:00</news:publication_date>
-      <news:title>ایران کا امریکا سے مذاکرات سے انکار، پابندیاں اور ناکہ بندی ختم کرنے کا مطالبہ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/iran-rejects-us-talks-unless-sanctions-blockade-lifted-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T17:25:00+05:00</news:publication_date>
-      <news:title>ईरान ने अमेरिका से वार्ता ठुकराई, प्रतिबंध और नाकेबंदी खत्म करने की मांग</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/iran-rejects-us-talks-unless-sanctions-blockade-lifted-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T17:25:00+05:00</news:publication_date>
-      <news:title>إيران ترفض محادثات أمريكا ما لم ترفع العقوبات وينته الحصار</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/several-rescued-leverkusen-flats-collapse-germany-reuters-dpa/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T14:55:00+05:00</news:publication_date>
-      <news:title>Leverkusen Flats Collapse: Several Rescued, Search Continues</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/several-rescued-leverkusen-flats-collapse-germany-reuters-dpa/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T14:55:00+05:00</news:publication_date>
-      <news:title>لیورکوزن میں عمارت گر گئی: کئی افراد بچا لیے گئے، تلاش جاری</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/several-rescued-leverkusen-flats-collapse-germany-reuters-dpa/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T14:55:00+05:00</news:publication_date>
-      <news:title>लेवरकुज़ेन में इमारत गिरी: कई लोग बचाए गए, तलाश जारी</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/several-rescued-leverkusen-flats-collapse-germany-reuters-dpa/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T14:55:00+05:00</news:publication_date>
-      <news:title>انهيار مبنى في ليفركوزن: إنقاذ عدة أشخاص والبحث مستمر</news:title>
     </news:news>
   </url>
 </urlset>

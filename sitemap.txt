@@ -14,6 +14,8 @@ https://mhtrendscoop.github.io/about/
 https://mhtrendscoop.github.io/authors/
 https://mhtrendscoop.github.io/editorial-policy/
 https://mhtrendscoop.github.io/contact/
+https://mhtrendscoop.github.io/news/five-policemen-martyred-di-khan-police-van-attack-dawn-geo/
+https://mhtrendscoop.github.io/news/ten-killed-ukrainian-drone-strike-lgov-kursk-governor-reuters/
 https://mhtrendscoop.github.io/news/bangladesh-nationwide-security-operation-hasina-unrest-17-killed-reuters/
 https://mhtrendscoop.github.io/news/russia-strikes-kyiv-before-new-year-truce-one-killed-boryspil-afp/
 https://mhtrendscoop.github.io/news/seven-nagas-killed-manipur-kamjong-ambush-police-hunt-thehindu/
@@ -212,5 +214,3 @@ https://mhtrendscoop.github.io/news/uk-mildest-christmas-morning-record-topcliff
 https://mhtrendscoop.github.io/news/pakistan-power-division-rejects-rise-load-management-two-hours/
 https://mhtrendscoop.github.io/news/china-heps-photon-source-full-operation-global-users-xinhua/
 https://mhtrendscoop.github.io/news/christmas-island-red-crab-migration-late-el-nino-wilson-sams/
-https://mhtrendscoop.github.io/news/missiles-strike-kyiv-moments-after-christmas-ceasefire-ends-klitschko/
-https://mhtrendscoop.github.io/news/japan-mynaportal-cyberattack-may-expose-data-300000-people-digital-agency/
