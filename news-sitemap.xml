@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://mhtrendscoop.github.io/news/tour-bus-plunges-icy-turkiye-road-23-dead-25-injured-erzurum/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T18:27:00+05:00</news:publication_date>
+      <news:title>Tour Bus Plunges Off Icy Turkiye Road, 23 Dead and 25 Injured</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/tour-bus-plunges-icy-turkiye-road-23-dead-25-injured-erzurum/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T18:27:00+05:00</news:publication_date>
+      <news:title>ترکیہ میں سیاحتی بس برفانی سڑک سے گر گئی، 23 ہلاک، 25 زخمی</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/tour-bus-plunges-icy-turkiye-road-23-dead-25-injured-erzurum/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T18:27:00+05:00</news:publication_date>
+      <news:title>तुर्किये में बर्फीली सड़क से टूर बस गिरी, 23 मृत, 25 घायल</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/tour-bus-plunges-icy-turkiye-road-23-dead-25-injured-erzurum/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T18:27:00+05:00</news:publication_date>
+      <news:title>حافلة سياحية تسقط عن طريق جليدي في تركيا، 23 قتيلا و25 جريحا</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/gurez-avalanche-buries-village-28-dead-63-missing-kashmir/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T16:25:00+05:00</news:publication_date>
+      <news:title>Avalanche Buries Gurez Village, 28 Dead and 63 Missing in Snow</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/gurez-avalanche-buries-village-28-dead-63-missing-kashmir/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T16:25:00+05:00</news:publication_date>
+      <news:title>گریز میں برفانی تودے سے گاؤں دفن، 28 ہلاک، 63 لاپتہ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/gurez-avalanche-buries-village-28-dead-63-missing-kashmir/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T16:25:00+05:00</news:publication_date>
+      <news:title>गुरेज में हिमस्खलन से गांव दबा, 28 मृत, 63 लापता</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/gurez-avalanche-buries-village-28-dead-63-missing-kashmir/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T16:25:00+05:00</news:publication_date>
+      <news:title>انهيار ثلجي يدفن قرية في غوريز، 28 قتيلا و63 مفقودا</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mhtrendscoop.github.io/news/magnitude-60-earthquake-off-east-java-damages-buildings-no-casualties/</loc>
     <news:news>
       <news:publication>
@@ -834,94 +922,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T21:26:00+05:00</news:publication_date>
       <news:title>الأمين العام للأمم المتحدة يدين الضربات الأمريكية على كوبا</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/pakistan-cuts-industrial-power-tariff-rs2520-january-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T18:27:00+05:00</news:publication_date>
-      <news:title>Shehbaz Announces Rs25.20 Industrial Power Tariff for Pakistan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/pakistan-cuts-industrial-power-tariff-rs2520-january-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T18:27:00+05:00</news:publication_date>
-      <news:title>شہباز شریف کا صنعتوں کے لیے 25.20 روپے فی یونٹ بجلی کا اعلان</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/pakistan-cuts-industrial-power-tariff-rs2520-january-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T18:27:00+05:00</news:publication_date>
-      <news:title>शहबाज़ ने पाकिस्तान के लिए 25.20 रुपये औद्योगिक बिजली दर घोषित की</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/pakistan-cuts-industrial-power-tariff-rs2520-january-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T18:27:00+05:00</news:publication_date>
-      <news:title>شهباز يعلن تعرفة كهرباء صناعية 25.20 روبية لباكستان</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/shaukat-khanum-opens-third-largest-cancer-hospital-karachi-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T16:27:00+05:00</news:publication_date>
-      <news:title>Shaukat Khanum Opens Third, Largest Cancer Hospital in Karachi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/shaukat-khanum-opens-third-largest-cancer-hospital-karachi-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T16:27:00+05:00</news:publication_date>
-      <news:title>شوکت خانم کا تیسرا، سب سے بڑا کینسر ہسپتال کراچی میں کھل گیا</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/shaukat-khanum-opens-third-largest-cancer-hospital-karachi-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T16:27:00+05:00</news:publication_date>
-      <news:title>शौकत ख़ानम का तीसरा, सबसे बड़ा कैंसर अस्पताल कराची में खुला</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/shaukat-khanum-opens-third-largest-cancer-hospital-karachi-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T16:27:00+05:00</news:publication_date>
-      <news:title>افتتاح ثالث وأكبر مستشفى شوكت خانم للسرطان في كراتشي</news:title>
     </news:news>
   </url>
 </urlset>

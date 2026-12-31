@@ -14,6 +14,8 @@ https://mhtrendscoop.github.io/about/
 https://mhtrendscoop.github.io/authors/
 https://mhtrendscoop.github.io/editorial-policy/
 https://mhtrendscoop.github.io/contact/
+https://mhtrendscoop.github.io/news/tour-bus-plunges-icy-turkiye-road-23-dead-25-injured-erzurum/
+https://mhtrendscoop.github.io/news/gurez-avalanche-buries-village-28-dead-63-missing-kashmir/
 https://mhtrendscoop.github.io/news/magnitude-60-earthquake-off-east-java-damages-buildings-no-casualties/
 https://mhtrendscoop.github.io/news/trump-signs-law-banning-chinese-cars-us-until-at-least-2042-reuters/
 https://mhtrendscoop.github.io/news/al-jazeera-cameraman-eltayib-hassan-killed-sudan-hotel-drone-strike/
@@ -212,5 +214,3 @@ https://mhtrendscoop.github.io/news/ecuador-landslides-heavy-rains-kill-17-esmer
 https://mhtrendscoop.github.io/news/myanmar-leader-min-aung-hlaing-visit-china-december-27-29-reuters/
 https://mhtrendscoop.github.io/news/gary-trent-jr-join-blazers-after-bucks-release-reuters/
 https://mhtrendscoop.github.io/news/us-warship-hershel-williams-spotted-off-cuba-reuters/
-https://mhtrendscoop.github.io/news/singapore-airlines-sq406-delhi-flight-returns-changi-cna/
-https://mhtrendscoop.github.io/news/houthis-capture-mount-al-arous-taiz-peak-100-killed-afp/
