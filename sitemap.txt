@@ -14,6 +14,11 @@ https://mhtrendscoop.github.io/about/
 https://mhtrendscoop.github.io/authors/
 https://mhtrendscoop.github.io/editorial-policy/
 https://mhtrendscoop.github.io/contact/
+https://mhtrendscoop.github.io/news/explosion-heard-riyadh-houthis-threaten-majdoul-tower-reuters-afp/
+https://mhtrendscoop.github.io/news/us-names-p256-encryption-at-risk-ai-lab-discoveries-reuters/
+https://mhtrendscoop.github.io/news/kremlin-ukraine-peace-talks-abu-dhabi-january-trump-putin-reuters/
+https://mhtrendscoop.github.io/news/uae-orders-trial-flydubai-copilot-hijacking-attempted-murder-aljazeera/
+https://mhtrendscoop.github.io/news/saudi-cabinet-authorises-signing-pakistan-gcc-free-trade-agreement-dawn/
 https://mhtrendscoop.github.io/news/five-policemen-martyred-di-khan-police-van-attack-dawn-geo/
 https://mhtrendscoop.github.io/news/ten-killed-ukrainian-drone-strike-lgov-kursk-governor-reuters/
 https://mhtrendscoop.github.io/news/bangladesh-nationwide-security-operation-hasina-unrest-17-killed-reuters/
@@ -209,8 +214,3 @@ https://mhtrendscoop.github.io/news/houthis-capture-mount-al-arous-taiz-peak-100
 https://mhtrendscoop.github.io/news/india-adds-record-5169-gw-renewable-capacity-2026-mnre/
 https://mhtrendscoop.github.io/news/kp-governor-kundi-rules-out-talks-terrorists-khyber-blast-tribune/
 https://mhtrendscoop.github.io/news/us-christmas-storm-cancels-420-flights-power-140000-maine-cnn/
-https://mhtrendscoop.github.io/news/indonesia-closes-mount-rinjani-trails-three-months-2027-weather/
-https://mhtrendscoop.github.io/news/uk-mildest-christmas-morning-record-topcliffe-155c-met-office/
-https://mhtrendscoop.github.io/news/pakistan-power-division-rejects-rise-load-management-two-hours/
-https://mhtrendscoop.github.io/news/china-heps-photon-source-full-operation-global-users-xinhua/
-https://mhtrendscoop.github.io/news/christmas-island-red-crab-migration-late-el-nino-wilson-sams/
