@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://mhtrendscoop.github.io/news/magnitude-60-earthquake-off-east-java-damages-buildings-no-casualties/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T13:57:00+05:00</news:publication_date>
+      <news:title>Magnitude 6.0 Quake Off Java Damages Buildings, No Casualties</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/magnitude-60-earthquake-off-east-java-damages-buildings-no-casualties/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T13:57:00+05:00</news:publication_date>
+      <news:title>جاوا کے ساحل پر 6.0 شدت کا زلزلہ، عمارتیں متاثر، جانی نقصان نہیں</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/magnitude-60-earthquake-off-east-java-damages-buildings-no-casualties/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T13:57:00+05:00</news:publication_date>
+      <news:title>जावा तट पर 6.0 तीव्रता का भूकंप, इमारतें क्षतिग्रस्त, कोई हताहत नहीं</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/magnitude-60-earthquake-off-east-java-damages-buildings-no-casualties/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T13:57:00+05:00</news:publication_date>
+      <news:title>زلزال بقوة 6.0 قبالة جاوة يلحق أضرارا بمبان ولا ضحايا</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mhtrendscoop.github.io/news/trump-signs-law-banning-chinese-cars-us-until-at-least-2042-reuters/</loc>
     <news:news>
       <news:publication>
@@ -922,50 +966,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T14:27:00+05:00</news:publication_date>
       <news:title>وفيات العنف في باكستان تبلغ أعلى مستوى منذ 2015: تقرير</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/south-korea-extends-cheonghae-naval-mission-closer-hormuz-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T12:27:00+05:00</news:publication_date>
-      <news:title>South Korea Extends Naval Mission Closer to Strait of Hormuz</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/south-korea-extends-cheonghae-naval-mission-closer-hormuz-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T12:27:00+05:00</news:publication_date>
-      <news:title>جنوبی کوریا نے آبنائے ہرمز کے قریب بحری مشن میں توسیع کر دی</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/south-korea-extends-cheonghae-naval-mission-closer-hormuz-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T12:27:00+05:00</news:publication_date>
-      <news:title>दक्षिण कोरिया ने होर्मुज़ के पास नौसेना मिशन बढ़ाया</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/south-korea-extends-cheonghae-naval-mission-closer-hormuz-reuters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T12:27:00+05:00</news:publication_date>
-      <news:title>كوريا الجنوبية تمدد مهمتها البحرية قرب مضيق هرمز</news:title>
     </news:news>
   </url>
 </urlset>
