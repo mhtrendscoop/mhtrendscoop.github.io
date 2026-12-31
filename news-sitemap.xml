@@ -1,6 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://mhtrendscoop.github.io/news/trump-signs-law-banning-chinese-cars-us-until-at-least-2042-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T11:57:00+05:00</news:publication_date>
+      <news:title>Trump Signs Law Banning Chinese Cars in US Until at Least 2042</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/trump-signs-law-banning-chinese-cars-us-until-at-least-2042-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T11:57:00+05:00</news:publication_date>
+      <news:title>ٹرمپ نے امریکا میں چینی کاروں پر 2042 تک پابندی کے قانون پر دستخط کر دیے</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/trump-signs-law-banning-chinese-cars-us-until-at-least-2042-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T11:57:00+05:00</news:publication_date>
+      <news:title>ट्रंप ने अमेरिका में चीनी कारों पर 2042 तक प्रतिबंध के कानून पर हस्ताक्षर किए</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/trump-signs-law-banning-chinese-cars-us-until-at-least-2042-reuters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T11:57:00+05:00</news:publication_date>
+      <news:title>ترامب يوقع قانونا يحظر السيارات الصينية في أمريكا حتى 2042 على الأقل</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/news/al-jazeera-cameraman-eltayib-hassan-killed-sudan-hotel-drone-strike/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T09:28:00+05:00</news:publication_date>
+      <news:title>Al Jazeera Cameraman Eltayib Hassan Killed in Sudan Drone Strike</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ur/news/al-jazeera-cameraman-eltayib-hassan-killed-sudan-hotel-drone-strike/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ur</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T09:28:00+05:00</news:publication_date>
+      <news:title>سوڈان ہوٹل ڈرون حملے میں الجزیرہ کیمرہ مین الطیب حسن شہید</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/hi/news/al-jazeera-cameraman-eltayib-hassan-killed-sudan-hotel-drone-strike/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T09:28:00+05:00</news:publication_date>
+      <news:title>सूडान होटल ड्रोन हमले में अल जज़ीरा कैमरामैन अल्तैयब हसन मारे गए</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mhtrendscoop.github.io/ar/news/al-jazeera-cameraman-eltayib-hassan-killed-sudan-hotel-drone-strike/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>MH Trend Scoop News</news:name>
+        <news:language>ar</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T09:28:00+05:00</news:publication_date>
+      <news:title>مقتل مصور الجزيرة الطيب حسن في هجوم بمسيرات على فندق بالسودان</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mhtrendscoop.github.io/news/explosion-heard-riyadh-houthis-threaten-majdoul-tower-reuters-afp/</loc>
     <news:news>
       <news:publication>
@@ -878,94 +966,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T12:27:00+05:00</news:publication_date>
       <news:title>كوريا الجنوبية تمدد مهمتها البحرية قرب مضيق هرمز</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/one-dead-five-injured-california-sikh-temple-shooting-cnn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T10:26:00+05:00</news:publication_date>
-      <news:title>California Sikh Temple Shooting Leaves One Dead, Five Injured</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/one-dead-five-injured-california-sikh-temple-shooting-cnn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T10:26:00+05:00</news:publication_date>
-      <news:title>کیلیفورنیا کے سکھ مندر میں فائرنگ، ایک ہلاک، پانچ زخمی</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/one-dead-five-injured-california-sikh-temple-shooting-cnn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T10:26:00+05:00</news:publication_date>
-      <news:title>कैलिफोर्निया सिख मंदिर गोलीबारी में एक मृत, पांच घायल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/one-dead-five-injured-california-sikh-temple-shooting-cnn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T10:26:00+05:00</news:publication_date>
-      <news:title>مقتل شخص وإصابة خمسة في إطلاق نار بمعبد سيخي بكاليفورنيا</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/father-eight-children-missing-chenab-surge-chiniot-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T08:26:00+05:00</news:publication_date>
-      <news:title>Father, Eight Children Missing as Chenab Surge Sweeps Hut in Chiniot</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/father-eight-children-missing-chenab-surge-chiniot-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T08:26:00+05:00</news:publication_date>
-      <news:title>چنیوٹ میں دریائے چناب کے ریلے سے باپ اور آٹھ بچے لاپتہ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/father-eight-children-missing-chenab-surge-chiniot-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T08:26:00+05:00</news:publication_date>
-      <news:title>चिनियोट में चेनाब के उफान से पिता और आठ बच्चे लापता</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/father-eight-children-missing-chenab-surge-chiniot-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T08:26:00+05:00</news:publication_date>
-      <news:title>فقدان أب وثمانية أطفال بعد موجة في نهر تشيناب في تشينيوت</news:title>
     </news:news>
   </url>
 </urlset>

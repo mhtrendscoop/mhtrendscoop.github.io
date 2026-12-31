@@ -14,6 +14,8 @@ https://mhtrendscoop.github.io/about/
 https://mhtrendscoop.github.io/authors/
 https://mhtrendscoop.github.io/editorial-policy/
 https://mhtrendscoop.github.io/contact/
+https://mhtrendscoop.github.io/news/trump-signs-law-banning-chinese-cars-us-until-at-least-2042-reuters/
+https://mhtrendscoop.github.io/news/al-jazeera-cameraman-eltayib-hassan-killed-sudan-hotel-drone-strike/
 https://mhtrendscoop.github.io/news/explosion-heard-riyadh-houthis-threaten-majdoul-tower-reuters-afp/
 https://mhtrendscoop.github.io/news/us-names-p256-encryption-at-risk-ai-lab-discoveries-reuters/
 https://mhtrendscoop.github.io/news/kremlin-ukraine-peace-talks-abu-dhabi-january-trump-putin-reuters/
@@ -212,5 +214,3 @@ https://mhtrendscoop.github.io/news/us-warship-hershel-williams-spotted-off-cuba
 https://mhtrendscoop.github.io/news/singapore-airlines-sq406-delhi-flight-returns-changi-cna/
 https://mhtrendscoop.github.io/news/houthis-capture-mount-al-arous-taiz-peak-100-killed-afp/
 https://mhtrendscoop.github.io/news/india-adds-record-5169-gw-renewable-capacity-2026-mnre/
-https://mhtrendscoop.github.io/news/kp-governor-kundi-rules-out-talks-terrorists-khyber-blast-tribune/
-https://mhtrendscoop.github.io/news/us-christmas-storm-cancels-420-flights-power-140000-maine-cnn/
