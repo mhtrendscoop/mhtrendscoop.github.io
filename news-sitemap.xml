@@ -924,48 +924,4 @@
       <news:title>افتتاح ثالث وأكبر مستشفى شوكت خانم للسرطان في كراتشي</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/news/pakistan-violence-deaths-highest-since-2015-crss-report-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T14:27:00+05:00</news:publication_date>
-      <news:title>Pakistan Violence Deaths Hit Highest Level Since 2015: Report</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ur/news/pakistan-violence-deaths-highest-since-2015-crss-report-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ur</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T14:27:00+05:00</news:publication_date>
-      <news:title>پاکستان میں تشدد سے ہلاکتیں 2015 کے بعد بلند ترین سطح پر: رپورٹ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/hi/news/pakistan-violence-deaths-highest-since-2015-crss-report-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T14:27:00+05:00</news:publication_date>
-      <news:title>पाकिस्तान में हिंसा से मौतें 2015 के बाद सबसे अधिक: रिपोर्ट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mhtrendscoop.github.io/ar/news/pakistan-violence-deaths-highest-since-2015-crss-report-dawn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>MH Trend Scoop News</news:name>
-        <news:language>ar</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T14:27:00+05:00</news:publication_date>
-      <news:title>وفيات العنف في باكستان تبلغ أعلى مستوى منذ 2015: تقرير</news:title>
-    </news:news>
-  </url>
 </urlset>
