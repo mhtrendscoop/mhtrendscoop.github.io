@@ -14,6 +14,11 @@ https://mhtrendscoop.github.io/about/
 https://mhtrendscoop.github.io/authors/
 https://mhtrendscoop.github.io/editorial-policy/
 https://mhtrendscoop.github.io/contact/
+https://mhtrendscoop.github.io/news/trump-raises-tariffs-canadian-cars-parts-35-percent-2027/
+https://mhtrendscoop.github.io/news/storm-eric-halts-trains-western-france-new-years-day-2027/
+https://mhtrendscoop.github.io/news/greece-bans-social-media-accounts-under-15s-january-1-2027/
+https://mhtrendscoop.github.io/news/us-starts-15-percent-tariff-refined-copper-imports-january-1-2027/
+https://mhtrendscoop.github.io/news/pakistan-cancels-109-conventional-syringes-safety-type-january-1/
 https://mhtrendscoop.github.io/news/tour-bus-plunges-icy-turkiye-road-23-dead-25-injured-erzurum/
 https://mhtrendscoop.github.io/news/gurez-avalanche-buries-village-28-dead-63-missing-kashmir/
 https://mhtrendscoop.github.io/news/magnitude-60-earthquake-off-east-java-damages-buildings-no-casualties/
@@ -209,8 +214,3 @@ https://mhtrendscoop.github.io/news/45-karachi-tourists-rescued-avalanche-neelum
 https://mhtrendscoop.github.io/news/india-10-6-million-hpv-vaccine-doses-girls-10-months-nie/
 https://mhtrendscoop.github.io/news/yemen-ras-isa-as-salif-ports-air-strikes-dawn-saturday-aljazeera/
 https://mhtrendscoop.github.io/news/palestine-rejects-milei-terrorism-argentina-bombings-claims-aa/
-https://mhtrendscoop.github.io/news/australia-50-2-rain-boxing-day-test-new-zealand-mcg-cna/
-https://mhtrendscoop.github.io/news/ecuador-landslides-heavy-rains-kill-17-esmeraldas-reuters/
-https://mhtrendscoop.github.io/news/myanmar-leader-min-aung-hlaing-visit-china-december-27-29-reuters/
-https://mhtrendscoop.github.io/news/gary-trent-jr-join-blazers-after-bucks-release-reuters/
-https://mhtrendscoop.github.io/news/us-warship-hershel-williams-spotted-off-cuba-reuters/
